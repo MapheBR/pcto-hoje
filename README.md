@@ -1,5 +1,8 @@
 # Central Inteligente de Preparação PCTO — Oficial Investigador (PC/TO)
 
+**App online (GitHub Pages):** https://maphebr.github.io/pcto-hoje/  
+**Repositório:** https://github.com/MapheBR/pcto-hoje
+
 Projeto em duas partes:
 
 1. **Pesquisa concluída e auditada** — 10 documentos em `pesquisa/documentos/` (edital, mapa de conhecimento, banca/questões, materiais, metodologia, cronograma, arquitetura de agentes, especificação e auditoria) + **Documento 11** (relatório de verificação da apostila e atualização legislativa 2025/2026). Índice: `pesquisa/documentos/00-INDICE.md`. Dados em `pesquisa/dados/`; fontes em `pesquisa/fontes-primarias/`; scripts em `pesquisa/scripts/` e `app/scripts/`; registro de fontes em `pesquisa/registro-fontes.md`.

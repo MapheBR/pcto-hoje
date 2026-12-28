@@ -1,5 +1,8 @@
 # PCTO Hoje — aplicativo de preparação (Oficial Investigador / PC-TO)
 
+**App online:** https://maphebr.github.io/pcto-hoje/  
+**Repositório:** https://github.com/MapheBR/pcto-hoje
+
 Aplicativo **local-first (PWA)** que responde "o que eu preciso fazer hoje?" e acompanha o plano de 17 semanas até a prova (25/04/2027, provável), com base nos Documentos 1–10 de `pesquisa/documentos/` e em fontes oficiais verificadas.
 
 ## Como abrir
