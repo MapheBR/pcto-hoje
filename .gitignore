@@ -1,0 +1,16 @@
+# Sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporários
+*.tmp
+*.bak

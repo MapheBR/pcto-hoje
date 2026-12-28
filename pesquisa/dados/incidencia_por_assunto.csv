@@ -1,0 +1,71 @@
+disciplina,assunto,n,n_disciplina,pct_dentro_disciplina,ic95_inf_pct,ic95_sup_pct
+Noções de Direito Penal,Crimes contra a pessoa,4,16,25.0,10.2,49.5
+Língua Portuguesa,Correspondência oficial (MRPR),3,10,30.0,10.8,60.3
+Estatística,Probabilidade,2,4,50.0,15.0,85.0
+Estatística,Técnicas de amostragem,2,4,50.0,15.0,85.0
+Noções de Direito Constitucional,Direitos e garantias fundamentais,2,7,28.6,8.2,64.1
+Noções de Direito Penal,Crimes contra a administração pública,2,16,12.5,3.5,36.0
+Noções de Direito Penal,Crimes contra o patrimônio,2,16,12.5,3.5,36.0
+Noções de Direito Processual Penal,Prova,2,9,22.2,6.3,54.7
+Contabilidade Geral,Atos e fatos administrativos,1,6,16.7,3.0,56.4
+Contabilidade Geral,Balanço patrimonial,1,6,16.7,3.0,56.4
+Contabilidade Geral,Contabilização de operações,1,6,16.7,3.0,56.4
+Contabilidade Geral,Contas e escrituração,1,6,16.7,3.0,56.4
+Contabilidade Geral,Demonstração do resultado do exercício,1,6,16.7,3.0,56.4
+Contabilidade Geral,Patrimônio,1,6,16.7,3.0,56.4
+Direitos Humanos,Direitos humanos na CF/1988,1,5,20.0,3.6,62.4
+Direitos Humanos,Segurança pública e direitos humanos,1,5,20.0,3.6,62.4
+Direitos Humanos,Sistema global de proteção,1,5,20.0,3.6,62.4
+Direitos Humanos,Sistemas global e interamericano,1,5,20.0,3.6,62.4
+Direitos Humanos,Teoria geral dos direitos humanos,1,5,20.0,3.6,62.4
+Informática,Criptoativos,1,12,8.3,1.5,35.4
+Informática,Dados e inteligência artificial,1,12,8.3,1.5,35.4
+Informática,Legislação aplicada (LGPD),1,12,8.3,1.5,35.4
+Informática,Preservação de evidências digitais,1,12,8.3,1.5,35.4
+Informática,Redes e Internet (IPv6),1,12,8.3,1.5,35.4
+Informática,Redes e Internet (busca),1,12,8.3,1.5,35.4
+Informática,Redes e Internet (e-mail),1,12,8.3,1.5,35.4
+Informática,Redes e Internet (nuvem),1,12,8.3,1.5,35.4
+Informática,Redes e Internet / segurança,1,12,8.3,1.5,35.4
+Informática,Segurança da informação / malware,1,12,8.3,1.5,35.4
+Informática,Sistemas operacionais (Windows 10/11),1,12,8.3,1.5,35.4
+Informática,Windows 10/11,1,12,8.3,1.5,35.4
+Legislação Especial,Lei 14.735/2023 (LONPC),1,1,100.0,20.7,100.0
+Língua Portuguesa,Coesão textual,1,10,10.0,1.8,40.4
+Língua Portuguesa,Compreensão e interpretação de textos,1,10,10.0,1.8,40.4
+Língua Portuguesa,Morfossintaxe e aspectos linguísticos,1,10,10.0,1.8,40.4
+Língua Portuguesa,Morfossintaxe e pontuação,1,10,10.0,1.8,40.4
+Língua Portuguesa,Reescrita de frases e parágrafos,1,10,10.0,1.8,40.4
+Língua Portuguesa,Semântica e reescrita,1,10,10.0,1.8,40.4
+Língua Portuguesa,Tipos e gêneros textuais,1,10,10.0,1.8,40.4
+Matemática e Raciocínio Lógico,Lógica de primeira ordem,1,6,16.7,3.0,56.4
+Matemática e Raciocínio Lógico,Lógica sentencial (proposicional),1,6,16.7,3.0,56.4
+Matemática e Raciocínio Lógico,Princípios de contagem,1,6,16.7,3.0,56.4
+Matemática e Raciocínio Lógico,Probabilidade,1,6,16.7,3.0,56.4
+Matemática e Raciocínio Lógico,Problemas geométricos,1,6,16.7,3.0,56.4
+Matemática e Raciocínio Lógico,Razões e proporções,1,6,16.7,3.0,56.4
+Noções de Direito Administrativo,Atos administrativos e poder de polícia,1,5,20.0,3.6,62.4
+Noções de Direito Administrativo,Improbidade administrativa,1,5,20.0,3.6,62.4
+Noções de Direito Administrativo,Licitações e contratos (Lei 14.133/2021),1,5,20.0,3.6,62.4
+Noções de Direito Administrativo,Poderes da administração,1,5,20.0,3.6,62.4
+Noções de Direito Administrativo,Responsabilidade civil do Estado,1,5,20.0,3.6,62.4
+Noções de Direito Constitucional,Administração pública,1,7,14.3,2.6,51.3
+Noções de Direito Constitucional,CF/1988 — características,1,7,14.3,2.6,51.3
+Noções de Direito Constitucional,Organização político-administrativa,1,7,14.3,2.6,51.3
+Noções de Direito Constitucional,Princípios fundamentais,1,7,14.3,2.6,51.3
+Noções de Direito Constitucional,Segurança pública,1,7,14.3,2.6,51.3
+Noções de Direito Penal,Crimes contra a dignidade sexual,1,16,6.2,1.1,28.3
+Noções de Direito Penal,ECA (Lei 8.069/1990),1,16,6.2,1.1,28.3
+Noções de Direito Penal,Estatuto do Desarmamento (Lei 10.826/2003),1,16,6.2,1.1,28.3
+Noções de Direito Penal,Lei de Drogas (Lei 11.343/2006),1,16,6.2,1.1,28.3
+Noções de Direito Penal,Organizações criminosas (Lei 12.850/2013),1,16,6.2,1.1,28.3
+Noções de Direito Penal,Racismo (Lei 7.716/1989),1,16,6.2,1.1,28.3
+Noções de Direito Penal,Teoria do crime / culpabilidade,1,16,6.2,1.1,28.3
+Noções de Direito Penal,Violência doméstica (Lei 11.340/2006),1,16,6.2,1.1,28.3
+Noções de Direito Processual Penal,Aplicação da lei processual e princípios,1,9,11.1,2.0,43.5
+Noções de Direito Processual Penal,Inquérito policial,1,9,11.1,2.0,43.5
+Noções de Direito Processual Penal,Inquérito policial e prova,1,9,11.1,2.0,43.5
+Noções de Direito Processual Penal,Juizados especiais criminais (Lei 9.099/1995),1,9,11.1,2.0,43.5
+Noções de Direito Processual Penal,Medidas cautelares diversas da prisão,1,9,11.1,2.0,43.5
+Noções de Direito Processual Penal,Prisão e liberdade provisória,1,9,11.1,2.0,43.5
+Noções de Direito Processual Penal,Prisão temporária (Lei 7.960/1989),1,9,11.1,2.0,43.5

@@ -1,0 +1,1548 @@
+{
+ "meta": {
+  "gerado_em": "2026-12-28",
+  "capitulos": 12,
+  "secoes": 123,
+  "aviso": "Apostila de apoio elaborada pela equipe com base no edital (item 19.2) e em fontes oficiais verificadas. Não substitui a leitura da lei seca, do edital nem dos materiais indicados; em caso de divergência, prevalecem as fontes oficiais. Legislação e entendimentos jurisprudenciais podem mudar: confira a redação vigente."
+ },
+ "capitulos": [
+  {
+   "disciplina": "Informática",
+   "secoes": [
+    {
+     "topico_id": "info-1",
+     "titulo": "Windows 10/11",
+     "texto": "O Windows 10/11 organiza arquivos em pastas e unidades, com a área de trabalho, a barra de tarefas e o Explorador de Arquivos. As Configurações concentram contas, atualizações, dispositivos, rede e privacidade. Em prova, foque em atalhos, gerenciamento de arquivos e permissões de acesso.",
+     "pontos": [
+      "Atalhos comuns: Win+E (Explorador), Win+L (bloquear), Alt+Tab (alternar janelas), Ctrl+C/X/V (copiar/recortar/colar), Ctrl+Z (desfazer).",
+      "Permissões NTFS controlam leitura, gravação e execução por usuário/grupo; a Lixeira permite restaurar arquivos excluídos comuns."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "info-2",
+     "titulo": "Microsoft 365 (Word, Excel, PowerPoint)",
+     "texto": "O Microsoft 365 reúne Word, Excel, PowerPoint e serviços em nuvem. No Excel, a referência relativa (A1) muda ao copiar a fórmula, enquanto a absoluta ($A$1) permanece fixa. No Word, estilos e sumário automático organizam o documento; no PowerPoint, slides, layouts e transições.",
+     "pontos": [
+      "Funções frequentes do Excel: SOMA, MÉDIA, SE, CONT.SE, SOMASE, PROCV, MÁXIMO, MÍNIMO e ARREDONDAR.",
+      "Word: quebra de página, cabeçalho/rodapé, controle de alterações e comentários. PowerPoint: F5 inicia a apresentação; layouts e lista de tópicos organizam o conteúdo.",
+      "OneDrive/SharePoint: armazenamento em nuvem, sincronização, compartilhamento e edição colaborativa com histórico de versões."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "info-3",
+     "titulo": "Redes e Internet — conceitos",
+     "texto": "Redes conectam dispositivos para compartilhar dados e recursos. Classificam-se por abrangência (LAN, MAN, WAN), topologia (estrela, barramento, anel, malha) e meio (cabo, fibra, sem fio). O modelo TCP/IP sustenta a Internet: IP identifica o host; TCP e UDP transportam dados.",
+     "pontos": [
+      "IPv4 tem 32 bits (ex.: 192.168.0.1); IPv6 tem 128 bits (ex.: 2001:db8::1). DNS traduz nomes em IPs; DHCP distribui configurações automaticamente; NAT permite compartilhar um IP público; CGNAT faz a tradução em escala de operadora, compartilhando um IPv4 público entre muitos assinantes.",
+      "Portas usuais: HTTP 80, HTTPS 443, FTP 21, SSH 22, SMTP 25/587, POP3 110, IMAP 143, DNS 53, RDP 3389.",
+      "LAN é local; WAN abrange longas distâncias; intranet é rede privada corporativa com serviços internos; extranet estende o acesso a parceiros; VPN cria túnel criptografado sobre a Internet; proxy intermedeia requisições; firewall filtra tráfego.",
+      "Deep web é o conteúdo não indexado pelos buscadores (bancos, áreas restritas, e-mails); dark web é uma parte da deep web acessível por redes de anonimização, como o Tor, e pode abrigar atividades ilícitas. Nem toda deep web é ilegal."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "info-4",
+     "titulo": "Redes/Internet aplicadas à investigação",
+     "texto": "Na investigação, redes e Internet deixam rastros: endereço IP, portas, horários, logs de acesso, cookies, histórico e cabeçalhos de e-mail. O navegador registra histórico, cache e downloads. Provedores de conexão e de aplicação guardam registros em prazos legais distintos, conforme o Marco Civil da Internet.",
+     "pontos": [
+      "Marco Civil (Lei 12.965/2014): registros de conexão por 1 ano (art. 13) e registros de acesso a aplicações por 6 meses (art. 15), em ambiente controlado e de segurança. O registro deve identificar IP, data, hora (fuso horário/UTC) e porta lógica.",
+      "Cabeçalho de e-mail: remetente, destinatários, assunto, data e servidores por onde a mensagem passou (campos Received). SMTP é usado no envio; IMAP e POP3 no recebimento (IMAP sincroniza pastas no servidor; POP3 costuma baixar mensagens).",
+      "CGNAT (Carrier-Grade NAT) compartilha um IPv4 público entre vários assinantes; por isso, a identificação do usuário pode exigir os logs de conexão e de acesso da operadora, com porta lógica e horário.",
+      "HTTPS protege o conteúdo em trânsito com TLS, mas não torna o usuário anônimo; VPN e Tor dificultam, mas não eliminam, a atribuição de autoria."
+     ],
+     "fonte": "Lei nº 12.965/2014 — Marco Civil da Internet (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm"
+    },
+    {
+     "topico_id": "info-5",
+     "titulo": "Segurança da informação",
+     "texto": "Segurança da informação preserva a tríade CID: confidencialidade, integridade e disponibilidade. A criptografia simétrica usa a mesma chave para cifrar e decifrar; a assimétrica usa par de chaves (pública e privada). Hash é um resumo de tamanho fixo, não reversível, usado para verificar integridade. Certificado e assinatura digital vinculam identidade e autenticidade.",
+     "pontos": [
+      "MFA combina fatores de conhecimento, posse e biometria. Firewall filtra tráfego; IDS/IPS detecta e previne intrusões; antivírus e EDR combatem malware.",
+      "Malware: vírus (depende de hospedeiro), worm (autorreplicante), trojan (disfarçado), ransomware (sequestra dados), spyware/keylogger (espiona).",
+      "Backup segue a lógica 3-2-1: três cópias, dois meios diferentes, uma fora do ambiente. Engenharia social explora a confiança humana; phishing simula comunicação legítima."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "info-6",
+     "titulo": "Crimes cibernéticos e fraudes",
+     "texto": "Crimes cibernéticos podem ser próprios (previstos em lei específica) ou impróprios (crimes comuns praticados por meio digital). O Código Penal tipifica a invasão de dispositivo informático (art. 154-A), a intercepção de comunicações telemáticas e o estelionato eletrônico (art. 171, § 2º-A).",
+     "pontos": [
+      "Lei 12.737/2012 incluiu o art. 154-A no CP; Lei 14.155/2021 tornou mais graves fraudes eletrônicas e aumentou penas em casos de invasão qualificada.",
+      "Fraudes comuns: phishing, spoofing (falsificação de remetente/número), SIM swap, falsa central de atendimento, deepfake e engenharia social.",
+      "A investigação exige preservar logs, identificar IPs e contas, rastrear transações e manter cadeia de custódia; não se deve acessar sistemas de terceiros sem autorização judicial."
+     ],
+     "fonte": "Código Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+     "topico_id": "info-7",
+     "titulo": "Preservação de evidências digitais",
+     "texto": "Evidência digital é todo dado armazenado ou transmitido em meio eletrônico com valor probatório. Sua preservação segue a cadeia de custódia do CPP (arts. 158-A a 158-F), que registra o caminho do vestígio desde o reconhecimento até o descarte, garantindo autenticidade e integridade.",
+     "pontos": [
+      "Etapas do art. 158-B: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.",
+      "Boas práticas: documentar o estado inicial, usar bloqueadores de escrita ou imagem forense (bit a bit), calcular hash antes e depois e registrar toda movimentação.",
+      "Ordem de volatilidade orienta a coleta: dados em memória RAM e conexões ativas primeiro; depois disco, logs e backups. A quebra injustificada da cadeia pode levar à nulidade ou à redução do valor probatório."
+     ],
+     "fonte": "Código de Processo Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+    },
+    {
+     "topico_id": "info-8",
+     "titulo": "Dispositivos móveis",
+     "texto": "Dispositivos móveis (smartphones, tablets) guardam dados pessoais, comunicações, localização e aplicativos. Elementos técnicos úteis: IMEI (identificador do aparelho), IMSI (identificador do assinante), número telefônico, SIM/eSIM, estação rádio base (ERB), GPS, Wi-Fi e Bluetooth. A preservação deve considerar bloqueio de tela, criptografia e risco de apagamento remoto.",
+     "pontos": [
+      "Antes da coleta, isolar o aparelho de redes (modo avião ou gaiola de Faraday), documentar o estado da tela e registrar a cadeia de custódia.",
+      "Fontes de prova: mensagens, chamadas, contatos, galeria, localização, navegador, aplicativos de banco e nuvem. A extração deve ser feita por ferramenta forense e periciada.",
+      "A LGPD e o sigilo das comunicações impõem base legal e autorização judicial quando cabível; dados de terceiros devem ser tratados com minimização."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "info-9",
+     "titulo": "OSINT",
+     "texto": "OSINT (Open Source Intelligence) é a coleta e análise de informações disponíveis publicamente: sites, redes sociais, registros públicos, imagens, vídeos, domínios, metadados e bases abertas. Na investigação, apoia a identificação de pessoas, locais, empresas e vínculos, sem substituir a prova pericial.",
+     "pontos": [
+      "Técnicas: operadores de busca (aspas, site:, filetype:, OR, -), busca reversa de imagens, consulta a diários oficiais, WHOIS/DNS, geolocalização por imagens e análise de metadados.",
+      "Todo achado deve ser documentado com URL, data/hora e captura (hash ou PDF), preservando a origem para virar prova.",
+      "Limites: respeitar privacidade, LGPD, direitos autorais e não praticar engenharia social nem acesso indevido; fontes abertas podem conter desinformação e exigem verificação cruzada."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "info-10",
+     "titulo": "Dados e inteligência artificial",
+     "texto": "Dados podem ser estruturados (tabelas e bancos relacionais), semiestruturados (JSON, XML) ou não estruturados (textos, imagens, áudios). Big data envolve volume, velocidade, variedade, veracidade e valor. Bancos de dados relacionais organizam informações em tabelas ligadas por chaves; cruzamento de informações e análise de vínculos (pessoas, contas, locais, transações) são técnicas centrais de inteligência investigativa. Inteligência artificial é o campo que cria sistemas capazes de perceber, aprender e decidir; aprendizado de máquina é uma de suas abordagens.",
+     "pontos": [
+      "Aprendizado supervisionado usa dados rotulados; não supervisionado busca padrões sem rótulos (agrupamento); por reforço aprende por recompensa e punição.",
+      "IA generativa produz texto, imagem ou áudio a partir de padrões estatísticos e pode alucinar (inventar fatos), reproduzir vieses e vazar dados.",
+      "Na rotina administrativa, IA generativa pode apoiar minutas, resumos e busca; na investigação, apoia triagem e análise de grandes volumes. O resultado precisa de validação humana, não vira prova automática e exige cuidado com sigilo, segurança da informação, vieses e proteção de dados."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "info-11",
+     "titulo": "Criptoativos",
+     "texto": "Criptoativos são ativos digitais registrados em blockchain, um livro-razão distribuído e encadeado por hash. Bitcoin usa o modelo UTXO (saídas não gastas); Ethereum usa contas e contratos inteligentes. Chaves públicas recebem ativos; chaves privadas autorizam gastos. Carteiras custodiais e exchanges intermediam negociações e podem cumprir obrigações de identificação (KYC).",
+     "pontos": [
+      "Blockchain não é automaticamente anônimo: o histórico de transações é público e pode ser rastreado por análise de grafos, padrões e cruzamento com dados de exchanges.",
+      "Técnicas de ocultação incluem mixers/tumblers, privacy coins e pontes entre redes; stablecoins e NFTs também podem ser usados para lavagem.",
+      "Na investigação: preservar endereços, hashes de transação, logs de exchange e mensagens; compreender que a apreensão de criptoativos exige controle da chave privada ou ordem judicial a terceiros."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "info-12",
+     "titulo": "Legislação aplicada",
+     "texto": "A legislação aplicada à informática inclui o Marco Civil da Internet (Lei 12.965/2014), a LGPD (Lei 13.709/2018), a Lei 12.737/2012 (crimes informáticos), o Decreto 8.771/2016 e a Convenção de Budapeste (Decreto 11.491/2023). O Marco Civil fixa direitos dos usuários, neutralidade de rede e guarda de registros; a LGPD disciplina o tratamento de dados pessoais.",
+     "pontos": [
+      "LGPD: controlador decide o tratamento; operador trata em nome do controlador; encarregado (DPO) é o canal de comunicação. Dados sensíveis incluem origem racial/étnica, religião, opinião política, saúde, biometria e vida sexual. O tratamento para fins exclusivos de segurança pública, defesa, segurança do Estado e investigação/repressão penal tem regras específicas (art. 4º, §§ 1º e 2º, da LGPD), sem afastar os princípios e garantias dos titulares.",
+      "Marco Civil (Lei 12.965/2014 e Decreto 8.771/2016): neutralidade de rede (art. 9º), guarda de registros de conexão (1 ano) e de acesso (6 meses), proteção da privacidade e responsabilidade dos provedores.",
+      "Lei 12.737/2012: invasão de dispositivo informático (art. 154-A CP). Convenção de Budapeste (Decreto 11.491/2023): cooperação internacional e obtenção de evidências eletrônicas."
+     ],
+     "fonte": "Lei nº 12.965/2014 — Marco Civil da Internet (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm"
+    }
+   ]
+  },
+  {
+   "disciplina": "Língua Portuguesa",
+   "secoes": [
+    {
+     "topico_id": "lp-1",
+     "titulo": "Compreensão e interpretação de textos",
+     "texto": "Interpretar é reconstruir sentidos autorizados pelo texto, sem extrapolar. Identifique a ideia central, o objetivo do autor, os argumentos e as relações entre partes. Inferência é uma conclusão apoiada em evidências textuais; paráfrase reescreve o conteúdo sem mudar o sentido essencial.",
+     "pontos": [
+      "Pergunte: qual é a tese? quais argumentos a sustentam? qual é o tom (crítico, irônico, informativo)?",
+      "Cuidado com alternativas que generalizam, trazem juízo de valor, invertem causa e efeito ou apresentam informação ausente do texto.",
+      "Distinga fato de opinião e sentido denotativo de conotativo; palavras podem mudar de sentido conforme o contexto."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "lp-2",
+     "titulo": "Tipos e gêneros textuais",
+     "texto": "Tipos textuais descrevem a estrutura predominante: narração (fatos em sequência), descrição (características), dissertação/exposição (ideias e argumentos), injunção (ordens/instruções) e diálogo. Gêneros são formas concretas de comunicação (notícia, artigo, ofício, e-mail, receita, charge), ligadas a contexto e função social.",
+     "pontos": [
+      "Um mesmo gênero pode combinar tipos: uma notícia narra e descreve; um artigo de opinião disserta; um manual injeta instruções.",
+      "Gêneros oficiais (ofício, memorando, aviso, circular) seguem o MRPR e a formalidade administrativa.",
+      "Na prova, identifique a função predominante e não confunda tipo textual (estrutura) com gênero (prática social)."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "lp-3",
+     "titulo": "Ortografia oficial",
+     "texto": "A ortografia oficial segue o Acordo Ortográfico vigente. Estude emprego de hífen, acentuação gráfica, uso de porquês, homônimos e parônimos, além de maiúsculas e minúsculas. A banca costuma cobrar a grafia correta em propostas de reescrita e em questões de correspondência oficial.",
+     "pontos": [
+      "Porquê (substantivo = motivo), porque (conjunção causal/explicativa), por que (pergunta ou por qual razão; finalidade = por que + verbo no infinitivo) e por quê (no fim da frase/pergunta).",
+      "Hífen: regras dependem de prefixo, palavra seguinte e acento; consulte o Acordo e o Vocabulário Ortográfico da Língua Portuguesa (VOLP).",
+      "Atenção a palavras frequentemente erradas em textos oficiais: \"a fim de\" (finalidade), \"afim\" (semelhança), \"há\" (tempo passado), \"a\" (distância/futuro)."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "lp-4",
+     "titulo": "Coesão textual",
+     "texto": "Coesão é a amarração entre as partes do texto por meio de referência, substituição, elipse, conjunção e repetição controlada. Coerência é a unidade de sentido, sem contradições. Na prova, verifique a que termo cada pronome se refere e qual relação lógica o conector estabelece.",
+     "pontos": [
+      "Referência anafórica retoma termo anterior; catafórica antecipa termo seguinte. Evite ambiguidade: \"ele\" deve ter referente claro.",
+      "Conectores: adição (e, além disso), oposição (mas, porém, entretanto), causa (porque, pois), consequência (portanto, logo), concessão (embora, ainda que), condição (se).",
+      "Repetição desnecessária pode ser substituída por sinônimos ou pronomes, sem prejuízo do sentido."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "lp-5",
+     "titulo": "Morfossintaxe",
+     "texto": "Morfossintaxe estuda classes de palavras e funções sintáticas. Revise sujeito, predicado, objetos, complementos, adjuntos, orações coordenadas e subordinadas, concordância verbal/nominal, regência, crase, pontuação e colocação pronominal. A banca cobra a relação entre sentido e correção gramatical.",
+     "pontos": [
+      "Concordância verbal: o verbo concorda com o sujeito; com \"haver\" impessoal (sentido de existir), fica no singular. Concordância nominal: artigo, adjetivo e numeral concordam com o substantivo.",
+      "Crase: preposição \"a\" + artigo \"a(s)\" ou pronome demonstrativo; teste trocando por \"ao\". Não ocorre antes de verbo, palavra masculina ou pronome pessoal.",
+      "Vírgula: separa adjuntos deslocados, orações coordenadas e explicativas; não separa sujeito de verbo nem verbo de complemento direto."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "lp-6",
+     "titulo": "Reescrita de frases e parágrafos",
+     "texto": "Reescrever sem prejuízo de sentido exige preservar informações, relações lógicas, referentes e registro adequado. Nas alternativas, elimine as que mudam o sentido, criam ambiguidade, trocam o referente, quebram a norma culta ou alteram o tempo verbal.",
+     "pontos": [
+      "Checklist: sentido original preservado? referentes claros? conectores adequados? concordância e regência corretas? pontuação mantida?",
+      "Cuidado com trocas de voz ativa/passiva e com deslocamento de advérbios que alteram o alcance do sentido.",
+      "Na correspondência oficial, reescreva também para ganhar clareza e concisão, evitando jargão e frases feitas."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "lp-7",
+     "titulo": "Correspondência oficial",
+     "texto": "O MRPR (3ª edição, 2018) orienta a redação oficial com os atributos de clareza, concisão, formalidade, impessoalidade e uso do padrão culto. Estude tipos de expediente (ofício, memorando, aviso, circular, e-mail), pronomes de tratamento, vocativos, fechos e a estrutura de cada documento.",
+     "pontos": [
+      "Pronomes de tratamento: Vossa Excelência (altas autoridades), Vossa Senhoria (demais autoridades e particulares); o pronome é usado no corpo do texto, e não no vocativo.",
+      "Fecho: \"Respeitosamente\" para autoridade superior; \"Atenciosamente\" para autoridade de mesma hierarquia ou inferior. Vocativo seguido de vírgula.",
+      "Evite jargão burocrático, frases feitas, adjetivos desnecessários e ambiguidades. Impessoalidade: o documento trata do interesse público, não da pessoa do remetente."
+     ],
+     "fonte": "Manual de Redação da Presidência da República (3ª ed., PDF oficial)",
+     "fonte_url": "https://portaldalegislacao.presidencia.gov.br/assets/docs/manual-de-redacao.pdf"
+    }
+   ]
+  },
+  {
+   "disciplina": "Matemática e Raciocínio Lógico",
+   "secoes": [
+    {
+     "topico_id": "mrl-1",
+     "titulo": "Conjuntos numéricos",
+     "texto": "Conjuntos numéricos: naturais (N), inteiros (Z), racionais (Q), reais (R) e complexos (C), com N ⊂ Z ⊂ Q ⊂ R ⊂ C. Revise operações com frações, números decimais, potências, radicais, intervalos reais e representação na reta numérica.",
+     "pontos": [
+      "Entre dois racionais sempre existe outro racional (densidade); números irracionais não podem ser escritos como fração de inteiros (ex.: √2, π).",
+      "Intervalos: aberto (a, b), fechado [a, b], mistos; interseção e união são frequentes em questões de conjuntos e desigualdades.",
+      "Cuidado com sinal em potências de base negativa: (−2)² = 4; −2² = −4."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-2",
+     "titulo": "Sistema legal de medidas",
+     "texto": "O Sistema Internacional de Unidades (SI) padroniza grandezas e unidades. Estude comprimento (m), massa (kg), tempo (s), área (m²), volume (m³), capacidade (litro), temperatura (kelvin) e suas conversões. Na prova, o segredo é converter tudo para a mesma unidade antes de calcular.",
+     "pontos": [
+      "Comprimento: 1 km = 1.000 m; 1 m = 100 cm; 1 cm = 10 mm. Massa: 1 t = 1.000 kg; 1 kg = 1.000 g.",
+      "Área: 1 km² = 100 ha; 1 ha = 10.000 m². Volume: 1 m³ = 1.000 L; 1 L = 1.000 cm³.",
+      "Tempo: 1 h = 60 min = 3.600 s. Velocidade em km/h para m/s: dividir por 3,6; de m/s para km/h: multiplicar por 3,6."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-3",
+     "titulo": "Razões e proporções",
+     "texto": "Razão compara duas grandezas (a/b); proporção iguala duas razões (a/b = c/d). Propriedade fundamental: o produto dos meios é igual ao produto dos extremos. A regra de três resolve proporções diretas e inversas; a divisão proporcional reparte um valor em partes proporcionais. Porcentagem é razão de base 100.",
+     "pontos": [
+      "Regra de três direta: grandezas aumentam juntas; inversa: quando uma aumenta, a outra diminui (inverta a razão).",
+      "Aumentos/reduções sucessivos: use fatores multiplicativos (ex.: +20% → ×1,2; −10% → ×0,9), não some percentuais.",
+      "Divisão proporcional: divida pelo total das partes e multiplique cada parte pelo quociente. Juros simples: J = C·i·t."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-4",
+     "titulo": "Equações e inequações de 1º e 2º graus",
+     "texto": "Equações do 1º grau isolam a incógnita; do 2º grau (ax² + bx + c = 0, a ≠ 0) usam discriminante Δ = b² − 4ac e fórmula de Bhaskara. As raízes também podem ser obtidas por soma (S = −b/a) e produto (P = c/a). Inequações seguem os mesmos princípios, invertendo o sinal da desigualdade ao multiplicar ou dividir por número negativo.",
+     "pontos": [
+      "Δ > 0: duas raízes reais distintas; Δ = 0: uma raiz real dupla; Δ < 0: nenhuma raiz real.",
+      "Inequação do 2º grau: estude o sinal da parábola (concavidade para cima se a > 0) e o intervalo pedido.",
+      "Sempre verifique se a solução atende às condições do problema (ex.: medidas positivas)."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-5",
+     "titulo": "Sistemas lineares",
+     "texto": "Sistemas lineares reúnem equações lineares com as mesmas incógnitas. Resolva por substituição, adição, escalonamento ou regra de Cramer (determinantes). Classificação: possível determinado (uma solução), possível indeterminado (infinitas) ou impossível (nenhuma, quando há contradição).",
+     "pontos": [
+      "Sistema 2×2: escalone ou multiplique equações para eliminar uma incógnita; na regra de Cramer, x = Dx/D e y = Dy/D, com D ≠ 0.",
+      "Na análise de um sistema escalonado, linha do tipo 0 = 0 indica variável livre (indeterminado); linha 0 = c com c ≠ 0 indica impossível.",
+      "Problemas de mistura, custo e produção costumam virar sistemas lineares."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-6",
+     "titulo": "Funções e gráficos",
+     "texto": "Função relaciona cada elemento do domínio a um único elemento da imagem. Estude domínio, contradomínio, imagem, gráficos e funções afim (f(x) = ax + b), quadrática (f(x) = ax² + bx + c), exponencial (f(x) = aˣ) e logarítmica (f(x) = logₐ x).",
+     "pontos": [
+      "Função afim: a é a taxa de variação (coeficiente angular); b é o valor inicial (corte no eixo y). Gráfico é uma reta.",
+      "Função quadrática: parábola; vértice em xv = −b/(2a); raízes são os cortes no eixo x; a > 0 concavidade para cima.",
+      "Exponencial: crescimento se a > 1 e decaimento se 0 < a < 1. Logaritmo: logₐ x = y ⇔ aʸ = x, com a > 0, a ≠ 1 e x > 0."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-7",
+     "titulo": "Princípios de contagem",
+     "texto": "O princípio fundamental da contagem (multiplicativo) diz que escolhas independentes se multiplicam. Permutação organiza todos os elementos (P(n) = n!); arranjo escolhe e ordena parte deles (A(n,p) = n!/(n−p)!); combinação escolhe sem ordem (C(n,p) = n!/[p!(n−p)!]).",
+     "pontos": [
+      "Use combinação quando a ordem não importa (comissões, jogos, apertos de mão); arranjo/permutação quando importa (senhas, pódios, filas).",
+      "Permutação com repetição: n!/(a!·b!·…). Permutação circular: (n−1)!.",
+      "Princípio da casa dos pombos e inclusão-exclusão aparecem em problemas de contagem e lógica."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-8",
+     "titulo": "Progressões aritméticas e geométricas",
+     "texto": "Progressão aritmética (PA) tem razão constante r (soma); termo geral an = a1 + (n−1)r; soma Sn = n(a1 + an)/2. Progressão geométrica (PG) tem razão constante q (multiplicação); termo geral an = a1·q^(n−1); soma finita Sn = a1(qⁿ − 1)/(q − 1), para q ≠ 1; soma infinita S = a1/(1 − q), para |q| < 1.",
+     "pontos": [
+      "Na PA, média aritmética entre termos equidistantes é constante; na PG, o produto (ou média geométrica) é constante.",
+      "Identifique a natureza do crescimento: diferenças constantes indicam PA; quocientes constantes indicam PG.",
+      "Cuidado com q negativo (termos alternam sinal) e com |q| ≥ 1 (não há soma infinita convergente)."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-9",
+     "titulo": "Compreensão de estruturas lógicas",
+     "texto": "Estruturas lógicas são problemas de raciocínio que envolvem proposições, condições, ordens, associações e verdades/mentiras. Organize os dados em tabelas ou quadros, elimine possibilidades e use hipóteses controladas. Não presuma informação ausente: trabalhe apenas com o que o enunciado garante.",
+     "pontos": [
+      "Problemas de associação: monte tabela pessoas × atributos e marque possibilidades; cada pista elimina alternativas.",
+      "Verdades e mentiras: teste hipóteses e verifique contradição; frases autorreferentes exigem atenção.",
+      "Sequências lógicas: procure padrão de diferenças, somas, alternância ou operações entre termos."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-10",
+     "titulo": "Lógica de argumentação",
+     "texto": "Argumento é um conjunto de premissas que sustenta uma conclusão. Um argumento é válido se, sempre que as premissas forem verdadeiras, a conclusão também for verdadeira. Validade não é o mesmo que verdade das premissas: um argumento válido pode ter premissas falsas. Estude contrapositiva, modus ponens, modus tollens, silogismos e equivalências.",
+     "pontos": [
+      "Modus ponens: p → q; p; logo q. Modus tollens: p → q; ¬q; logo ¬p. Contrapositiva: p → q ≡ ¬q → ¬p.",
+      "Falácias comuns: afirmar o consequente (p → q; q; logo p) e negar o antecedente (p → q; ¬p; logo ¬q).",
+      "Para testar validade, tente construir uma situação com premissas verdadeiras e conclusão falsa; se for impossível, o argumento é válido."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-11",
+     "titulo": "Lógica sentencial (proposicional)",
+     "texto": "Lógica proposicional estuda proposições e conectivos: negação (¬), conjunção (∧), disjunção (∨), disjunção exclusiva (⊕), condicional (→) e bicondicional (↔). Tabela-verdade mostra todos os valores possíveis; com n proposições simples, há 2ⁿ linhas. Tautologia é sempre verdadeira; contradição, sempre falsa; contingência depende dos valores.",
+     "pontos": [
+      "Condicional p → q só é falsa quando p é verdadeira e q é falsa. Bicondicional é verdadeira quando p e q têm o mesmo valor.",
+      "Equivalências: p → q ≡ ¬p ∨ q ≡ ¬q → ¬p. Leis de Morgan: ¬(p ∧ q) ≡ ¬p ∨ ¬q; ¬(p ∨ q) ≡ ¬p ∧ ¬q.",
+      "Negação de \"todo\", \"algum\" e \"nenhum\" aparece na lógica de primeira ordem (tópico seguinte)."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-12",
+     "titulo": "Lógica de primeira ordem",
+     "texto": "A lógica de primeira ordem usa predicados e quantificadores: universal (∀, \"todo\") e existencial (∃, \"existe pelo menos um\"). Negar \"todo A é B\" resulta em \"existe A que não é B\"; negar \"algum A é B\" resulta em \"nenhum A é B\". Cuidado com o escopo dos quantificadores e com a ordem em relações (ex.: \"todos amam alguém\" ≠ \"existe alguém que todos amam\").",
+     "pontos": [
+      "¬(∀x P(x)) ≡ ∃x ¬P(x); ¬(∃x P(x)) ≡ ∀x ¬P(x).",
+      "Condicional categórico \"todo A é B\" equivale a \"se x é A, então x é B\"; sua negação é \"existe x que é A e não é B\".",
+      "Treine traduzir frases do português para a notação lógica e voltar para o português."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-13",
+     "titulo": "Contagem e probabilidade",
+     "texto": "Probabilidade mede a chance de um evento: P(A) = número de casos favoráveis / número de casos possíveis (espaço amostral equiprovável). Estude união (P(A∪B) = P(A) + P(B) − P(A∩B)), complementar (1 − P(A)), condicional (P(A|B) = P(A∩B)/P(B)) e independência (P(A∩B) = P(A)·P(B)).",
+     "pontos": [
+      "Eventos mutuamente exclusivos têm interseção vazia: P(A∩B) = 0 e P(A∪B) = P(A) + P(B).",
+      "Probabilidade condicional reduz o espaço amostral ao evento B; em independência, a ocorrência de um não altera a do outro.",
+      "Problemas com dados, moedas, urnas e sorteios costumam usar contagem (tópico 7) para achar casos favoráveis e possíveis."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-14",
+     "titulo": "Operações com conjuntos",
+     "texto": "Operações com conjuntos: união (A∪B), interseção (A∩B), diferença (A−B), complemento (Aᶜ) e produto cartesiano (A×B). Propriedades: comutativa, associativa, distributiva e Leis de Morgan: (A∪B)ᶜ = Aᶜ∩Bᶜ e (A∩B)ᶜ = Aᶜ∪Bᶜ. O diagrama de Venn ajuda a visualizar e calcular cardinalidades.",
+     "pontos": [
+      "Cardinalidade: n(A∪B) = n(A) + n(B) − n(A∩B). Para três conjuntos, subtraia as interseções duplas e some a tripla.",
+      "A−B contém elementos de A que não estão em B; não confunda com B−A.",
+      "Conjuntos podem ser representados por intervalos na reta real; interseção e união seguem as mesmas regras."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "mrl-15",
+     "titulo": "Problemas aritméticos, geométricos e matriciais",
+     "texto": "Problemas aritméticos, geométricos e matriciais integram porcentagem, razão, regra de três, sistemas, áreas, volumes, teorema de Pitágoras, semelhança e matrizes. Em matrizes, estude ordem, operações (adição, multiplicação por escalar, produto), transposta, determinante (2×2 e 3×3) e sistemas lineares.",
+     "pontos": [
+      "Geometria plana: área do retângulo (b·h), triângulo (b·h/2), círculo (πr²), trapézio ((B+b)h/2); perímetro é a soma dos lados.",
+      "Volumes: paralelepípedo (a·b·c), cubo (a³), cilindro (πr²h), cone (πr²h/3), esfera (4πr³/3).",
+      "Matrizes: produto exige que o número de colunas da primeira seja igual ao número de linhas da segunda; determinante 2×2 = ad − bc."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    }
+   ]
+  },
+  {
+   "disciplina": "Noções de Direito Penal",
+   "secoes": [
+    {
+     "topico_id": "pen-1",
+     "titulo": "Princípios básicos",
+     "texto": "Princípios penais limitam o poder de punir: legalidade (art. 1º CP), anterioridade da lei, irretroatividade da lei mais gravosa (retroatividade da benéfica), intervenção mínima, fragmentariedade, culpabilidade, lesividade/ofensividade, individualização da pena, pessoalidade, intranscendência e proporcionalidade.",
+     "pontos": [
+      "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal (art. 1º CP; art. 5º, XXXIX, CF).",
+      "Lei penal mais benéfica retroage sempre; a mais gravosa nunca atinge fato anterior.",
+      "Princípio da culpabilidade impede responsabilidade objetiva; a responsabilidade penal é pessoal e a pena não passa da pessoa condenada."
+     ],
+     "fonte": "Código Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+     "topico_id": "pen-2",
+     "titulo": "Crime e contravenção",
+     "texto": "Crime é toda infração penal a que se comina pena de reclusão ou detenção, isolada, alternativa ou cumulativamente com multa; contravenção é infração punida com prisão simples ou multa (art. 1º da Lei de Introdução ao CP). Conceito analítico de crime: fato típico + ilicitude (antijuridicidade) + culpabilidade. Elementos do fato típico: conduta, resultado, nexo causal e tipicidade.",
+     "pontos": [
+      "Tempo do crime: teoria da atividade (momento da ação ou omissão), art. 4º CP. Lugar do crime: teoria da ubiquidade (ação ou resultado), art. 6º CP.",
+      "Dolo (art. 18, I): vontade ou assunção do risco de produzir o resultado. Culpa (art. 18, II): imprudência, negligência ou imperícia.",
+      "Excludentes: estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito (ilicitude); inimputabilidade, erro de proibição inevitável e coação irresistível (culpabilidade)."
+     ],
+     "fonte": "Código Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+     "topico_id": "pen-3",
+     "titulo": "Aplicação da lei penal",
+     "texto": "Aplica-se a lei penal ao crime cometido no território nacional (territorialidade temperada, art. 5º), incluindo embarcações e aeronaves brasileiras públicas ou a serviço do Brasil, e ao crime fora do território em hipóteses de extraterritorialidade (art. 7º). A lei temporária e a excepcional têm ultratividade. O prazo penal conta-se incluindo o dia do começo (art. 10).",
+     "pontos": [
+      "Território por extensão: mar territorial, espaço aéreo, embarcações/aeronaves brasileiras públicas ou a serviço do Brasil (art. 5º, § 1º).",
+      "Extraterritorialidade incondicionada (art. 7º, I) x condicionada (art. 7º, II); a lei brasileira também se aplica ao crime cometido no exterior quando o agente é brasileiro ou estrangeiro em condições legais.",
+      "Lei penal no tempo: lex gravior não retroage; lex mitior retroage (art. 2º). A lei nova que descriminaliza ou reduz pena alcança fatos anteriores."
+     ],
+     "fonte": "Código Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+     "topico_id": "pen-4",
+     "titulo": "Crimes contra a pessoa",
+     "texto": "Crimes contra a pessoa protegem vida, integridade física, honra e liberdade. Estude homicídio (simples, privilegiado, qualificado), lesões corporais (leves, graves, gravíssimas, seguidas de morte), aborto, abandono de incapaz, maus-tratos, sequestro/cárcere privado, ameaça e crimes contra a honra (calúnia, difamação, injúria).",
+     "pontos": [
+      "Homicídio qualificado (art. 121, § 2º): motivo fútil/torpe, meio cruel, veneno, fogo, traição, emboscada, dissimulação, recurso que dificulte a defesa, feminicídio (art. 121-A), contra menor de 14 anos etc.; em regra, hediondo. O vicaricídio (art. 121-B, incluído pela Lei 15.384/2026) é matar descendente, ascendente, dependente, enteado ou pessoa sob guarda da mulher para causar-lhe sofrimento, punição ou controle.",
+      "Lesão grave (art. 129, § 1º): incapacidade para as ocupações habituais por mais de 30 dias, perigo de vida, debilidade permanente de membro/sentido/função, aceleração do parto. Gravísima (§ 2º): incapacidade permanente, enfermidade incurável, perda/amputação de membro, deformidade permanente, aborto.",
+      "Honra: calúnia imputa fato criminoso falso; difamação imputa fato ofensivo à reputação; injúria ofende a dignidade. Injúria racial (art. 140, § 3º) é imprescritível e inafiançável (STF, ADO 26)."
+     ],
+     "fonte": "Código Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+     "topico_id": "pen-5",
+     "titulo": "Crimes contra o patrimônio",
+     "texto": "Crimes contra o patrimônio protegem a propriedade e a posse. Estude furto (art. 155), roubo (art. 157), extorsão (art. 158), extorsão mediante sequestro (art. 159), apropriação indébita (art. 168), estelionato (art. 171), receptação (art. 180) e dano (art. 163).",
+     "pontos": [
+      "Furto: subtrair coisa móvel alheia sem violência/grave ameaça. Roubo: subtrair com violência ou grave ameaça, ou depois de reduzi-la a impossibilidade de resistência.",
+      "Diferenças: furto é crime comum; roubo é hediondo quando qualificado por emprego de arma de fogo (art. 157, § 2º-A) ou por restrição de liberdade; extorsão exige participação da vítima; estelionato obtém vantagem ilícita com artifício/ardil.",
+      "Estelionato: ação penal pública condicionada à representação, em regra (art. 171, § 5º); exceções legais. Receptação dolosa x culposa."
+     ],
+     "fonte": "Código Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+     "topico_id": "pen-6",
+     "titulo": "Crimes contra a dignidade sexual",
+     "texto": "Crimes contra a dignidade sexual tutelam a liberdade e a formação sexual. Estude estupro (art. 213), violação sexual mediante fraude (art. 215), importunação sexual (art. 215-A), assédio sexual (art. 216-A), exploração sexual (arts. 218 a 218-C) e corrupção de menores. A Lei 13.718/2018 tornou a ação penal pública incondicionada para os crimes contra a dignidade sexual.",
+     "pontos": [
+      "Estupro: constranger alguém, mediante violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso; pena de 6 a 10 anos (art. 213).",
+      "Estupro de vulnerável (art. 217-A): menor de 14 anos ou pessoa com enfermidade/deficiência intelectual sem discernimento; crime hediondo.",
+      "Importunação sexual (art. 215-A): praticar ato libidinoso contra alguém sem consentimento, sem violência ou grave ameaça. Assédio sexual (art. 216-A): exige superioridade hierárquica ou ascendência funcional."
+     ],
+     "fonte": "Código Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+     "topico_id": "pen-7",
+     "titulo": "Crimes contra a administração pública",
+     "texto": "Crimes contra a administração pública protegem a legalidade, moralidade e patrimônio público. Estude peculato (art. 312), concussão (art. 316), corrupção passiva (art. 317), corrupção ativa (art. 333), prevaricação (art. 319), resistência (art. 329), desobediência (art. 330) e tráfico de influência (art. 332).",
+     "pontos": [
+      "Funcionário público (art. 327): quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração; equipara-se quem exerce função em entidade paraestatal.",
+      "Peculato: apropriar-se ou desviar dinheiro/valor público ou particular de que tem posse em razão do cargo; corrupção passiva: solicitar, receber ou aceitar vantagem indevida; corrupção ativa: oferecer ou prometer vantagem a funcionário público.",
+      "Prevaricação: deixar de praticar ato de ofício ou praticá-lo contra disposição legal para satisfazer interesse ou sentimento pessoal. Resistência: opor-se à execução de ato legal mediante violência ou ameaça."
+     ],
+     "fonte": "Código Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+     "topico_id": "pen-8",
+     "titulo": "Crimes hediondos (Lei 8.072/1990)",
+     "texto": "A Lei 8.072/1990 define os crimes hediondos e equiparados. São insuscetíveis de anistia, graça, indulto e fiança, e a liberdade provisória é vedada nos termos da lei. A progressão de regime segue requisitos objetivos e subjetivos mais rigorosos, com percentuais superiores aos crimes comuns (art. 112 da LEP).",
+     "pontos": [
+      "Rol do art. 1º: homicídio qualificado ou praticado por grupo de extermínio, latrocínio, extorsão qualificada pela morte, extorsão mediante sequestro, estupro e estupro de vulnerável, epidemia com resultado morte, falsificação de medicamentos, entre outros. A Lei 15.358/2026 incluiu no rol os crimes de domínio social estruturado e de favorecimento ao domínio social estruturado.",
+      "Equiparados: tortura (Lei 9.455/1997), tráfico de drogas (Lei 11.343/2006) e terrorismo (Lei 13.260/2016).",
+      "A hediondez é aferida pela lei; o juiz deve fundamentar individualmente a fixação do regime e a progressão, conforme a jurisprudência do STF e do STJ. Leis recentes alteraram o rol e as consequências (ex.: Leis 15.134/2025, 15.159/2025 e 15.358/2026): confira a redação vigente."
+     ],
+     "fonte": "Lei nº 8.072/1990 — Crimes Hediondos (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"
+    },
+    {
+     "topico_id": "pen-9",
+     "titulo": "Racismo (Lei 7.716/1989)",
+     "texto": "A Lei 7.716/1989 tipifica os crimes resultantes de preconceito de raça, cor, etnia, religião ou procedência nacional. O racismo é crime imprescritível e inafiançável (art. 5º, XLII, CF). A Lei 14.532/2023 incluiu expressamente cor, etnia e procedência nacional e reforçou a punição da injúria racial.",
+     "pontos": [
+      "Condutas típicas: impedir acesso a cargo público, emprego, escola, hospedagem, transporte, estabelecimento comercial, entre outras; prática de racismo em redes sociais também pode configurar crime (art. 20, § 2º).",
+      "Injúria racial (art. 140, § 3º, CP): ofender a dignidade de alguém em razão de raça, cor, etnia, religião ou procedência nacional. O STF a equiparou ao racismo para fins de imprescritibilidade e inafiançabilidade (ADO 26).",
+      "Ação penal pública incondicionada. Não confunda racismo (atinge coletividade/dignidade da igualdade) com injúria racial (atinge pessoa determinada)."
+     ],
+     "fonte": "Lei nº 7.716/1989 — Racismo (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm"
+    },
+    {
+     "topico_id": "pen-10",
+     "titulo": "Abuso de autoridade (Lei 13.869/2019)",
+     "texto": "A Lei 13.869/2019 tipifica o abuso de autoridade e revogou a Lei 4.898/1965. Exige sujeito ativo agente público e dolo específico: finalidade de prejudicar outrem, beneficiar a si ou a terceiro, ou agir por mero capricho ou satisfação pessoal. As penas variam conforme a conduta (detenção, reclusão e multa), além de efeitos como inabilitação para cargo público.",
+     "pontos": [
+      "Sujeito ativo: agente público (servidor, militar, membro de Poder, Ministério Público, Tribunal de Contas etc.), ainda que em cargo temporário.",
+      "Condutas frequentes: constranger alguém a confessar crime, impedir acesso a advogado, prolongar ilegalmente a prisão, omitir identificação, fotografar/expor pessoa presa sem consentimento.",
+      "A lei prevê agravantes, causas de aumento e atenuação; não se pune mero erro administrativo sem o dolo específico."
+     ],
+     "fonte": "Lei nº 13.869/2019 — Abuso de Autoridade (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm"
+    },
+    {
+     "topico_id": "pen-11",
+     "titulo": "Tortura (Lei 9.455/1997)",
+     "texto": "A Lei 9.455/1997 define o crime de tortura, equiparado a hediondo (CF, art. 5º, XLIII; Lei 8.072/1990, art. 2º). Espécies do art. 1º: I - constranger alguém com violência ou grave ameaça, causando sofrimento físico ou mental para obter informação, declaração ou confissão, para provocar ação ou omissão criminosa ou em razão de discriminação racial ou religiosa; II - submeter pessoa sob guarda, poder ou autoridade a intenso sofrimento como castigo ou medida preventiva; III - submeter mulher, reiteradamente, a intenso sofrimento físico ou mental no contexto de violência doméstica e familiar (incluído pela Lei 15.410/2026). Há ainda a tortura por omissão (§ 2º).",
+     "pontos": [
+      "Pode ser praticada por qualquer pessoa; se cometida por agente público, a pena é aumentada (§ 4º, I). O crime é inafiançável e insuscetível de graça ou anistia (art. 1º, § 6º; CF, art. 5º, XLIII), mas não consta do rol constitucional de crimes imprescritíveis (racismo e ação de grupos armados).",
+      "Pena: reclusão de 2 a 8 anos (art. 1º, caput), aumentada de 1/6 a 1/3 nas hipóteses do § 4º; se resulta lesão grave/gravíssima, 4 a 10 anos; se resulta morte, 8 a 16 anos (§ 3º).",
+      "Efeitos da condenação: perda do cargo, função ou emprego público e interdição para exercício pelo dobro do prazo da pena (§ 5º). A ação penal é pública incondicionada; o consentimento da vítima não afasta o crime."
+     ],
+     "fonte": "Lei nº 9.455/1997 — Tortura (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"
+    },
+    {
+     "topico_id": "pen-12",
+     "titulo": "ECA (Lei 8.069/1990)",
+     "texto": "O ECA (Lei 8.069/1990) adota a doutrina da proteção integral e a prioridade absoluta de crianças e adolescentes. Criança: até 12 anos incompletos; adolescente: 12 a 18 anos. Praticado ato infracional, aplicam-se medidas de proteção, medidas socioeducativas (art. 112) ou medidas pertinentes aos pais, conforme a gravidade e a capacidade do adolescente.",
+     "pontos": [
+      "Medidas socioeducativas: advertência, obrigação de reparar o dano, prestação de serviços à comunidade, liberdade assistida, inserção em regime de semiliberdade, internação em estabelecimento educacional e medidas do art. 101, I a VI.",
+      "Internação: hipóteses restritivas do art. 122 (ato infracional mediante grave ameaça/violência ou reincidência), prazo máximo de 3 anos, avaliação semestral.",
+      "Conselhos Tutelares e Conselhos de Direitos atuam na rede de proteção; crimes contra criança/adolescente têm penas agravadas e ação penal pública incondicionada."
+     ],
+     "fonte": "Lei nº 8.069/1990 — ECA (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"
+    },
+    {
+     "topico_id": "pen-13",
+     "titulo": "Organizações criminosas (Lei 12.850/2013)",
+     "texto": "A Lei 12.850/2013 define organização criminosa como associação de 4 ou mais pessoas, estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter vantagem de qualquer natureza mediante prática de infrações penais com penas máximas superiores a 4 anos, ou de caráter transnacional (art. 1º, § 1º). Distingue-se da associação criminosa do art. 288 do CP (3 ou mais pessoas, para crimes específicos, sem estrutura organizada).",
+     "pontos": [
+      "Meios de obtenção de prova: colaboração premiada (art. 4º), ação controlada (art. 8º), infiltração de agentes (art. 10), acesso a registros de conexão e comunicações (art. 17 e ss.) e apreensão de bens. A Lei 15.245/2025 incluiu o art. 21-A (obstrução de ações contra o crime organizado) e ajustou o art. 2º, § 1º.",
+      "Colaboração premiada: acordo homologado judicialmente, com benefícios conforme resultados; exige voluntariedade, legalidade e direito de retratação.",
+      "Organização criminosa é crime autônomo (art. 2º), punido com reclusão de 3 a 8 anos e multa, com causas de aumento (emprego de arma, comando, participação de criança/adolescente etc.). A Lei 15.358/2026 (Marco Legal do Combate ao Crime Organizado) criou os crimes de domínio social estruturado e favorecimento (art. 2º e 3º da Lei 15.358) e a figura da organização criminosa ultraviolenta (3 ou mais pessoas, com violência para impor controle territorial/social), com penas próprias e reflexos em todo o sistema penal."
+     ],
+     "fonte": "Lei nº 12.850/2013 — Organizações Criminosas (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm"
+    },
+    {
+     "topico_id": "pen-14",
+     "titulo": "Crimes de trânsito (Lei 9.503/1997)",
+     "texto": "O Código de Trânsito Brasileiro (Lei 9.503/1997) tipifica crimes de trânsito nos arts. 291 a 312. Estude homicídio culposo (art. 302), lesão corporal culposa (art. 303), embriaguez ao volante (art. 306), direção sem habilitação (art. 309), fuga do local (art. 305), participação em competição não autorizada (art. 308) e fraude em prova ou processo (art. 311).",
+     "pontos": [
+      "Embriaguez (art. 306): dirigir com capacidade psicomotora alterada por álcool ou substância psicoativa; a lei fixa 0,3 mg/L de ar alveolar ou 6 dg/L de sangue, mas a alteração pode ser provada por outros meios.",
+      "Homicídio culposo na direção (art. 302): pena de detenção de 2 a 4 anos, além de suspensão/proibição de obter CNH; causa de aumento se o veículo é usado em transporte remunerado ou se o condutor não possui CNH.",
+      "Crimes de trânsito são, em regra, de ação penal pública incondicionada; lesão culposa admite composição civil e transação penal nos termos da Lei 9.099/1995."
+     ],
+     "fonte": "Lei nº 9.503/1997 — Código de Trânsito Brasileiro (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    },
+    {
+     "topico_id": "pen-15",
+     "titulo": "Violência doméstica contra a mulher (Lei 11.340/2006)",
+     "texto": "A Lei Maria da Penha (Lei 11.340/2006) busca coibir a violência doméstica e familiar contra a mulher, com base em gênero. O art. 7º lista as formas de violência: física, psicológica, sexual, patrimonial, moral e, após a Lei 15.384/2026, a violência vicária (praticada contra descendente, ascendente, dependente, enteado ou pessoa da rede de apoio da mulher, para atingi-la). A violência doméstica é agravante genérica (art. 61, II, f, CP). A Lei 15.384/2026 também incluiu o art. 121-B no CP (vicaricídio: matar descendente, ascendente, dependente, enteado ou pessoa sob guarda da mulher para causar-lhe sofrimento, punição ou controle), classificado como hediondo (Lei 8.072, art. 1º, I-C).",
+     "pontos": [
+      "Âmbito (art. 5º): unidade doméstica, família ou relação íntima de afeto, independentemente de coabitação e de orientação sexual. Não se exige que o agressor seja homem ou que a vítima seja casada.",
+      "Medidas protetivas: afastamento do lar, proibição de aproximação/contato, restrição de visitas, alimentos provisionais, monitoração eletrônica do agressor com alerta à vítima (art. 22, VIII, incluído pela Lei 15.383/2026), entre outras (arts. 22 a 24). Em risco atual ou iminente, o delegado pode determinar o afastamento (art. 12-C) ou a monitoração eletrônica (art. 12-D) quando o município não for sede de comarca, comunicando o juiz em 24h.",
+      "Descumprimento de medida protetiva é crime (art. 24-A). Nos crimes de lesão corporal, inclusive leve, a ação penal é pública incondicionada (STF, ADI 4424); nos demais crimes, aplica-se a natureza do tipo, com a decadência de 12 meses para queixa/representação (art. 16-A, incluído pela Lei 15.438/2026)."
+     ],
+     "fonte": "Lei nº 11.340/2006 — Maria da Penha (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+    },
+    {
+     "topico_id": "pen-16",
+     "titulo": "Lei de drogas (Lei 11.343/2006)",
+     "texto": "A Lei de Drogas (Lei 11.343/2006) distingue usuário (art. 28) e traficante (art. 33). O usuário não recebe pena privativa de liberdade, mas medidas educativas e advertência; o tráfico tem pena de reclusão de 5 a 15 anos e multa, com causas de diminuição (art. 33, § 4º) e aumento (art. 40).",
+     "pontos": [
+      "Art. 28: adquirir, guardar, ter em depósito, transportar ou trazer consigo drogas para consumo pessoal; penas: advertência, prestação de serviços à comunidade e medida educativa.",
+      "Art. 33, § 4º: causas de diminuição de pena (1/6 a 2/3) para quem é primário, de bons antecedentes, não se dedica a atividade criminosa nem integra organização criminosa; o tráfico privilegiado não é hediondo (STF).",
+      "Equiparam-se a hediondos os crimes dos arts. 33, caput e § 1º, e 34 a 37 (art. 44). Associação para o tráfico (art. 35) exige estabilidade e permanência. A Lei 15.358/2026 incluiu o art. 40-A: as penas dos arts. 33 a 37 são aplicadas em dobro se o crime for praticado por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada; o emprego de arma de fogo também gera exasperação."
+     ],
+     "fonte": "Lei nº 11.343/2006 — Lei de Drogas (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm"
+    },
+    {
+     "topico_id": "pen-17",
+     "titulo": "Violência doméstica contra criança/adolescente (Lei 14.344/2022)",
+     "texto": "A Lei 14.344/2022 (Lei Henry Borel) cria mecanismos de prevenção e enfrentamento à violência doméstica e familiar contra a criança e o adolescente. Altera o ECA, o Código Penal, a Lei de Execução Penal e a Lei Maria da Penha, prevendo medidas protetivas de urgência específicas e atendimento prioritário.",
+     "pontos": [
+      "Aplica-se à violência física, psicológica, sexual, patrimonial e moral contra criança/adolescente no âmbito doméstico, familiar ou de relação íntima de afeto.",
+      "Prevê medidas protetivas como afastamento do agressor, suspensão de visitas, prestação de alimentos e acompanhamento psicossocial, além de políticas de prevenção e rede de proteção.",
+      "Integra o sistema de garantia de direitos do ECA; o Estatuto da Criança e do Adolescente permanece como norma geral."
+     ],
+     "fonte": "Lei nº 14.344/2022 — Lei Henry Borel (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14344.htm"
+    },
+    {
+     "topico_id": "pen-18",
+     "titulo": "Crimes ambientais (Lei 9.605/1998)",
+     "texto": "A Lei 9.605/1998 tipifica crimes contra o meio ambiente, contra a fauna, a flora, o ordenamento urbano e o patrimônio cultural, e a poluição. Prevê responsabilidade penal da pessoa jurídica (art. 3º) quando a infração é cometida em seu interesse ou benefício, por decisão de seu representante legal ou contratual.",
+     "pontos": [
+      "Crimes contra a fauna (arts. 29 a 37): matar, perseguir, caçar, apreender, utilizar espécimes da fauna silvestre sem autorização; maus-tratos a animais (art. 32).",
+      "Crimes contra a flora (arts. 38 a 53): destruir/ danificar floresta, provocar incêndio em mata ou floresta (art. 41), extrair madeira sem licença.",
+      "Poluição (art. 54): causar poluição em níveis que resultem em danos à saúde humana, mortandade de animais ou destruição da flora. A responsabilidade administrativa, civil e penal é independente (art. 225, § 3º, CF)."
+     ],
+     "fonte": "Lei nº 9.605/1998 — Crimes Ambientais (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+    },
+    {
+     "topico_id": "pen-19",
+     "titulo": "Estatuto do Desarmamento (Lei 10.826/2003)",
+     "texto": "O Estatuto do Desarmamento (Lei 10.826/2003) regula registro, posse, porte e comércio de armas de fogo. Distingue posse (arma no interior da residência ou local de trabalho, mediante registro) de porte (autorização para portar fora desses locais). Tipifica posse/porte irregular (art. 14), disparo (art. 15), comércio ilegal (art. 17) e tráfico internacional (art. 18).",
+     "pontos": [
+      "Posse irregular (art. 14): possuir ou manter sob sua guarda arma de fogo, acessório ou munição, de uso permitido, em desacordo com determinação legal, no interior de residência ou dependência deste, ou no local de trabalho.",
+      "Porte irregular: portar arma fora da residência/local de trabalho sem autorização; penas variam conforme o tipo de arma (uso permitido ou restrito).",
+      "Disparo de arma em lugar público ou via pública (art. 15) e comércio ilegal/tráfico internacional (arts. 17 e 18) têm penas próprias. O Estatuto foi alterado por leis posteriores; consulte a redação vigente."
+     ],
+     "fonte": "Lei nº 10.826/2003 — Estatuto do Desarmamento (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm"
+    },
+    {
+     "topico_id": "pen-20",
+     "titulo": "Estatuto da Juventude (Lei 12.852/2013)",
+     "texto": "O Estatuto da Juventude (Lei 12.852/2013) considera jovem a pessoa de 15 a 29 anos. Estabelece direitos (educação, profissionalização, saúde, cultura, esporte, lazer, mobilidade, participação social, entre outros) e princípios, sem substituir o ECA para menores de 18 anos.",
+     "pontos": [
+      "Diretrizes: promoção da autonomia, participação social, diversidade, igualdade de gênero, respeito à orientação sexual e à identidade de gênero.",
+      "Conselhos de Juventude e políticas públicas integradas compõem o sistema de garantia de direitos dos jovens.",
+      "Para fins penais, a maioridade continua aos 18 anos; o Estatuto não altera a inimputabilidade do menor de 18."
+     ],
+     "fonte": "Lei nº 12.852/2013 — Estatuto da Juventude (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm"
+    },
+    {
+     "topico_id": "pen-21",
+     "titulo": "Disposições constitucionais aplicáveis",
+     "texto": "As disposições constitucionais aplicáveis ao processo penal e ao Direito Penal decorrem do art. 5º da CF: legalidade, igualdade, devido processo legal, contraditório e ampla defesa, presunção de inocência, juiz natural, publicidade, motivação, duração razoável do processo, integridade física e proibição de tortura. Também são relevantes os direitos da pessoa presa e os limites ao poder punitivo.",
+     "pontos": [
+      "Presunção de inocência (art. 5º, LVII): ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+      "Devido processo legal (LIV), contraditório e ampla defesa (LV) e inadmissibilidade das provas ilícitas (LVI) são pilares do sistema acusatório.",
+      "Direitos da pessoa presa (LXII a LXVI): comunicação imediata à família e a advogado, identificação dos responsáveis, assistência jurídica e condições dignas."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+   ]
+  },
+  {
+   "disciplina": "Noções de Direito Processual Penal",
+   "secoes": [
+    {
+     "topico_id": "cpp-1",
+     "titulo": "Aplicação da lei processual",
+     "texto": "A lei processual penal aplica-se imediatamente aos atos processuais realizados após sua vigência (tempus regit actum), sem alcançar atos já praticados sob a lei anterior. A jurisdição penal é aplicada em todo o território nacional (art. 1º CPP), com imunidades para Presidentes, governadores, parlamentares e agentes diplomáticos.",
+     "pontos": [
+      "Princípios: devido processo legal, contraditório, ampla defesa, juiz natural, imparcialidade, presunção de inocência, motivação e duração razoável do processo.",
+      "Aplicação territorial: territorialidade (art. 1º CPP) com exceções de imunidades e competência constitucional.",
+      "Leis processuais mistas (parte penal e parte processual) seguem regras próprias; a lei mais benéfica em matéria penal retroage, mas a lei processual nova não retroage para atingir atos já praticados."
+     ],
+     "fonte": "Código de Processo Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+    },
+    {
+     "topico_id": "cpp-2",
+     "titulo": "Inquérito policial",
+     "texto": "O inquérito policial é procedimento administrativo, inquisitivo, escrito, sigiloso, discricionário e oficioso, destinado a apurar autoria e materialidade de infração penal. Instauração: de ofício, por requisição do MP/Juiz ou por representação da vítima. A defesa tem acesso aos autos já documentados (Súmula Vinculante 14), e o arquivamento depende de promoção do Ministério Público.",
+     "pontos": [
+      "Prazos (regra do CPP): 10 dias se o indiciado estiver preso e 30 dias se solto, prorrogáveis; leis especiais têm prazos próprios.",
+      "Diligências: oitivas, perícias, buscas, reconhecimento, acareações, requisição de documentos. O indiciamento é ato privativo do delegado.",
+      "Relatório final é peça informativa, não vinculante; o MP pode denunciar, requisitar diligências ou promover o arquivamento."
+     ],
+     "fonte": "Código de Processo Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+    },
+    {
+     "topico_id": "cpp-3",
+     "titulo": "Prova",
+     "texto": "Prova é todo elemento que contribui para a convicção do juiz. Regra da licitude: provas ilícitas e derivadas são inadmissíveis (art. 157 CPP), salvo descoberta inevitável ou fonte independente. O ônus da prova cabe a quem alega (art. 156). Meios: prova pericial, interrogatório, confissão, testemunhas, reconhecimento de pessoas, acareação, documentos, busca e apreensão.",
+     "pontos": [
+      "Cadeia de custódia (arts. 158-A a 158-F): rastreamento do vestígio do reconhecimento ao descarte, com registro de quem manuseou, quando e como.",
+      "Reconhecimento de pessoas (art. 226): a pessoa deve ser apresentada à testemunha ao lado de outras semelhantes, uma a uma, registrando-se o procedimento.",
+      "Juiz não é destinatário único da prova; a prova deve passar pelo contraditório. Sentença condenatória exige prova da materialidade e autoria."
+     ],
+     "fonte": "Código de Processo Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+    },
+    {
+     "topico_id": "cpp-4",
+     "titulo": "Prisão e liberdade provisória",
+     "texto": "Prisão em flagrante ocorre quando o agente é surpreendido cometendo ou acabou de cometer a infração, é perseguido logo após em situação que faça presumir autoria, ou é encontrado pouco depois com instrumentos/objetos do crime (arts. 301 a 310). A prisão preventiva (arts. 311 a 316) é medida cautelar excepcional, exige fumus comissi delicti e periculum libertatis, e não pode ser decretada de ofício.",
+     "pontos": [
+      "Flagrante: próprio, impróprio e presumido. Relaxamento se houver ilegalidade; audiência de custódia em até 24h.",
+      "Preventiva: garantia da ordem pública/econômica, conveniência da instrução criminal ou aplicação da lei penal; requisitos do art. 312 e hipóteses do art. 313.",
+      "Fiança (arts. 322 a 350) e liberdade provisória podem ser concedidas, com ou sem fiança, conforme a natureza do crime e as condições pessoais."
+     ],
+     "fonte": "Código de Processo Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+    },
+    {
+     "topico_id": "cpp-5",
+     "titulo": "Medidas cautelares diversas da prisão",
+     "texto": "As medidas cautelares diversas da prisão (art. 282 e art. 319 do CPP) buscam evitar a privação de liberdade quando suficiente medida menos gravosa. Exemplos: comparecimento periódico em juízo, proibição de acesso a determinados lugares, proibição de contato com determinada pessoa, suspensão de função pública, monitoração eletrônica, fiança.",
+     "pontos": [
+      "Princípios: legalidade, necessidade, adequação e proporcionalidade; a medida deve ser fundamentada e revista quando cessar a causa.",
+      "Descumprimento injustificado pode levar à substituição por medida mais gravosa ou à decretação da prisão preventiva.",
+      "A escolha da medida considera a gravidade do crime, as circunstâncias e as condições pessoais do investigado."
+     ],
+     "fonte": "Código de Processo Penal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+    },
+    {
+     "topico_id": "cpp-6",
+     "titulo": "Prisão temporária (Lei 7.960/1989)",
+     "texto": "A prisão temporária (Lei 7.960/1989) é medida cautelar destinada a viabilizar a investigação, cabível nas hipóteses do art. 1º: imprescindibilidade para as investigações do inquérito policial; quando o indiciado não tiver residência fixa ou não fornecer elementos necessários ao esclarecimento de sua identidade; ou quando houver fundadas razões de autoria/participação em crimes previstos no rol (ex.: homicídio doloso, sequestro, roubo, extorsão, estupro, tráfico de drogas, entre outros).",
+     "pontos": [
+      "Prazo: 5 dias, prorrogável por mais 5 dias em caso de extrema e comprovada necessidade, mediante representação da autoridade policial ou requerimento do MP, com decisão judicial fundamentada.",
+      "Não pode ser decretada de ofício; exige representação da autoridade policial ou requerimento do Ministério Público.",
+      "Encerrado o prazo, o preso deve ser solto, salvo se houver decretação de outra prisão cautelar."
+     ],
+     "fonte": "Lei nº 7.960/1989 — Prisão Temporária (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l7960.htm"
+    },
+    {
+     "topico_id": "cpp-7",
+     "titulo": "Juizados especiais criminais (Lei 9.099/1995)",
+     "texto": "A Lei 9.099/1995 regula os Juizados Especiais Criminais. Consideram-se infrações de menor potencial ofensivo aquelas com pena máxima em abstrato não superior a 2 anos, entre outras previstas em leis especiais. O rito é sumaríssimo, com termo circunstanciado, audiência de conciliação e aplicação de medidas despenalizadoras.",
+     "pontos": [
+      "Transação penal (art. 76): oferecimento de aplicação imediata de pena restritiva de direitos ou multa, quando preenchidos os requisitos; não gera reincidência.",
+      "Composição civil dos danos e representação nos crimes de ação penal privada ou condicionada.",
+      "Suspensão condicional do processo (art. 89): para crimes com pena mínima igual ou inferior a 1 ano, mediante proposta do MP e aceitação do réu, com período de prova e condições."
+     ],
+     "fonte": "Lei nº 9.099/1995 — Juizados Especiais (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm"
+    },
+    {
+     "topico_id": "cpp-8",
+     "titulo": "Investigação criminal (Lei 12.830/2013)",
+     "texto": "A Lei 12.830/2013 dispõe sobre a investigação criminal conduzida pelo delegado de polícia. O delegado é autoridade policial e exerce atribuições investigativas com autonomia funcional, técnica e jurídica, nos limites da lei. O relatório final é peça técnica-informativa e o indiciamento é ato privativo do delegado.",
+     "pontos": [
+      "Atribuições: instaurar inquérito, requisitar diligências, ouvir partes, indiciar, representar por medidas cautelares e elaborar relatório.",
+      "O relatório deve ser encaminhado ao MP com os autos e elementos de prova; o MP pode requisitar novas diligências.",
+      "A lei não condiciona a investigação a autorização prévia do Judiciário, exceto nas hipóteses constitucionais e legais de reserva de jurisdição (ex.: interceptação telefônica)."
+     ],
+     "fonte": "Lei nº 12.830/2013 — Investigação Criminal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12830.htm"
+    },
+    {
+     "topico_id": "cpp-9",
+     "titulo": "Disposições constitucionais aplicáveis",
+     "texto": "Os princípios constitucionais aplicáveis ao processo penal estão no art. 5º da CF: devido processo legal, contraditório e ampla defesa, presunção de inocência, juiz natural, motivação das decisões, publicidade, duração razoável do processo, inadmissibilidade de provas ilícitas e direito ao silêncio. Também incidem o acesso à justiça e a integralidade da defesa técnica.",
+     "pontos": [
+      "Contraditório (LV): ciência dos atos e possibilidade de reagir; ampla defesa: autodefesa e defesa técnica.",
+      "Presunção de inocência (LVII): exige prova suficiente da culpa e impede tratamento como culpado antes do trânsito em julgado.",
+      "Nulidades: princípio da instrumentalidade das formas e da pas de nullité sans grief; nem toda irregularidade anula o processo."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+   ]
+  },
+  {
+   "disciplina": "Contabilidade Geral",
+   "secoes": [
+    {
+     "topico_id": "cont-1",
+     "titulo": "Conceitos, objetivos e finalidades da contabilidade",
+     "texto": "Contabilidade é a ciência que estuda, controla e evidencia o patrimônio das entidades e suas variações, gerando informações para a tomada de decisões. Seu objeto é o patrimônio; o campo de atuação inclui contabilidade societária, gerencial, pública, tributária e de custos. Usuários: gestores, investidores, credores, governo e sociedade.",
+     "pontos": [
+      "Finalidades: controle patrimonial, apuração de resultados, prestação de contas, planejamento e apoio à decisão.",
+      "Escrituração, demonstrações contábeis, auditoria e perícia contábil são técnicas contábeis.",
+      "A contabilidade segue normas do CFC (NBCs) e, para sociedades anônimas, a Lei 6.404/1976 e os pronunciamentos CPC."
+     ],
+     "fonte": "Conselho Federal de Contabilidade — NBCs",
+     "fonte_url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/"
+    },
+    {
+     "topico_id": "cont-2",
+     "titulo": "Patrimônio",
+     "texto": "Patrimônio é o conjunto de bens, direitos e obrigações de uma entidade. Bens + direitos = Ativo; obrigações com terceiros = Passivo (exigível); a parte dos proprietários é o Patrimônio Líquido (PL). Equação fundamental: Ativo = Passivo + PL. Situação líquida: positiva, nula ou negativa (passivo a descoberto).",
+     "pontos": [
+      "Ativo: recursos controlados capazes de gerar benefícios econômicos futuros (caixa, estoques, imobilizado, intangível, direitos a receber).",
+      "Passivo: obrigações presentes decorrentes de eventos passados (fornecedores, empréstimos, salários, impostos a pagar).",
+      "PL: capital social, reservas, ajustes de avaliação patrimonial, prejuízos acumulados e outras contas."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "cont-3",
+     "titulo": "Atos e fatos administrativos",
+     "texto": "Atos administrativos (no sentido contábil) não alteram o patrimônio nem o PL (ex.: assinatura de contrato, admissão de empregado). Fatos contábeis alteram o patrimônio: permutativos (troca entre contas, sem variar o PL), modificativos (aumentam ou diminuem o PL) e mistos (combinam permuta e modificação).",
+     "pontos": [
+      "Fato permutativo: compra de estoque à vista (sai dinheiro, entra estoque); integralização de capital em dinheiro.",
+      "Fato modificativo aumentativo: receita de vendas à vista; diminutivo: pagamento de despesa de aluguel.",
+      "Fato misto: venda de estoque com lucro (entra dinheiro, sai estoque e aumenta o PL pelo lucro); pagamento de duplicata com juros."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "cont-4",
+     "titulo": "Contas",
+     "texto": "Contas representam bens, direitos, obrigações, PL, receitas e despesas. Contas patrimoniais compõem o Balanço Patrimonial; contas de resultado compõem a DRE e são encerradas no fim do período. Natureza: ativo e despesas são devedoras; passivo, PL e receitas são credoras. Débito e crédito são mecanismos de registro, não juízo de valor.",
+     "pontos": [
+      "Saldo devedor: débitos > créditos; saldo credor: créditos > débitos. Contas redutoras (ex.: depreciação acumulada) têm natureza inversa à conta principal.",
+      "Plano de contas é o conjunto organizado de contas; escrituração segue o método das partidas dobradas.",
+      "Contas de resultado são temporárias e transferidas para lucros/prejuízos acumulados no encerramento do exercício."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "cont-5",
+     "titulo": "Plano de contas",
+     "texto": "O plano de contas é a estrutura que organiza as contas da entidade, com codificação, função e funcionamento. Deve atender às normas contábeis, às necessidades gerenciais e à legislação. Grupos usuais do Balanço: Ativo (circulante e não circulante), Passivo (circulante e não circulante) e PL; na DRE: receitas, custos, despesas e resultado.",
+     "pontos": [
+      "Cada conta deve ter: nome, código, função (o que registra) e funcionamento (quando debita e quando credita).",
+      "Um plano de contas bem estruturado facilita a escrituração, a apuração de custos, o controle e a elaboração das demonstrações.",
+      "Entidades podem adaptar o plano às suas atividades, desde que preservem a estrutura e as normas contábeis."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "cont-6",
+     "titulo": "Escrituração",
+     "texto": "A escrituração contábil registra os fatos em ordem cronológica e sistemática, pelo método das partidas dobradas: para todo débito há um crédito de igual valor. Livros principais: Diário (registro cronológico) e Razão (movimentação por conta). O Balancete de Verificação confere a igualdade entre débitos e créditos.",
+     "pontos": [
+      "Livro Diário: obrigatório para comerciantes e sociedades; contém data, histórico, conta a debitar, conta a creditar e valor.",
+      "Livro Razão: agrupa os lançamentos por conta, permitindo apurar saldos e preparar demonstrações.",
+      "Regime de competência: receitas e despesas são reconhecidas no período em que ocorrem, independentemente do pagamento ou recebimento."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "cont-7",
+     "titulo": "Contabilização de operações diversas",
+     "texto": "A contabilização de operações aplica o método das partidas dobradas a compras, vendas, devoluções, descontos, despesas, depreciação, provisões e folha de pagamento. Exemplo de compra de mercadorias à vista: débito em Estoque e crédito em Caixa. Venda à vista: débito em Caixa, crédito em Receita de Vendas e baixa do estoque pelo custo (débito em CMV, crédito em Estoque).",
+     "pontos": [
+      "Venda com lucro: a receita e a baixa do estoque pelo custo geram resultado positivo no PL.",
+      "Depreciação: débito em Despesa de Depreciação e crédito em Depreciação Acumulada (conta redutora do ativo).",
+      "Provisões e ajustes seguem o regime de competência e as normas contábeis; não confunda provisão (obrigação incerta) com reserva (apropriação do lucro)."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "cont-8",
+     "titulo": "Balancete",
+     "texto": "O Balancete de Verificação relaciona os saldos das contas para verificar a igualdade entre débitos e créditos. Pode ser levantado periodicamente. A igualdade matemática é condição necessária, mas não suficiente, para a correção dos registros: erros que se compensam podem não aparecer.",
+     "pontos": [
+      "Estrutura comum: conta, saldo anterior, movimento do período (débito/crédito), saldo atual (devedor/credor).",
+      "O balancete precede as demonstrações contábeis e auxilia a identificação de erros e a análise de saldos.",
+      "Tipos: balancete de verificação, balancete de saldos e balancete analítico ou sintético, conforme o grau de detalhamento."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "cont-9",
+     "titulo": "Balanço patrimonial",
+     "texto": "O Balanço Patrimonial (BP) apresenta a posição patrimonial e financeira da entidade em determinada data. Estrutura (Lei 6.404/1976, arts. 178 a 182): Ativo (circulante e não circulante) e Passivo (circulante, não circulante e Patrimônio Líquido). O ativo é ordenado por grau de liquidez; o passivo, por exigibilidade.",
+     "pontos": [
+      "Ativo circulante: disponibilidades, direitos realizáveis no curso do exercício social seguinte, estoques e despesas antecipadas (conforme o ciclo operacional).",
+      "Ativo não circulante: realizável a longo prazo, investimentos, imobilizado e intangível. Passivo não circulante: exigível a longo prazo.",
+      "PL: capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "cont-10",
+     "titulo": "Demonstração do resultado do exercício (DRE)",
+     "texto": "A Demonstração do Resultado do Exercício (DRE) apresenta o resultado do período (lucro ou prejuízo) pelo regime de competência. Estrutura (Lei 6.404/1976, art. 187): receita bruta, deduções, receita líquida, custos, lucro bruto, despesas operacionais, resultado operacional, outras receitas/despesas, resultado antes dos tributos, impostos e resultado líquido.",
+     "pontos": [
+      "Receita líquida = receita bruta − vendas canceladas, abatimentos e tributos sobre vendas.",
+      "Lucro bruto = receita líquida − custo das mercadorias/produtos/serviços vendidos.",
+      "Resultado líquido é transferido para o PL (lucros ou prejuízos acumulados)."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "cont-11",
+     "titulo": "Normas Brasileiras de Contabilidade",
+     "texto": "As Normas Brasileiras de Contabilidade (NBCs) são emitidas pelo Conselho Federal de Contabilidade (CFC), em convergência com os padrões internacionais. Dividem-se em NBC TG (contabilidade geral/societária), NBC TSP (setor público), NBC TP (perícia), NBC TA (auditoria) e outras. Princípios e características qualitativas orientam o reconhecimento, a mensuração e a divulgação.",
+     "pontos": [
+      "Características qualitativas da informação: relevância e representação fiel (fundamentais); comparabilidade, verificabilidade, tempestividade e compreensibilidade (de melhoria).",
+      "Pressupostos: continuidade e regime de competência. Princípios: entidade, continuidade, oportunidade, registro pelo valor original, competência, prudência, entre outros.",
+      "A DRE e o BP devem seguir as NBCs e, nas sociedades anônimas, a Lei 6.404/1976."
+     ],
+     "fonte": "Conselho Federal de Contabilidade — NBCs",
+     "fonte_url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/"
+    }
+   ]
+  },
+  {
+   "disciplina": "Noções de Direito Constitucional",
+   "secoes": [
+    {
+     "topico_id": "const-1",
+     "titulo": "CF/1988: princípios fundamentais e poderes constituintes",
+     "texto": "A CF/1988 é escrita, promulgada, rígida e analítica. Princípios fundamentais (arts. 1º a 4º): soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político; separação dos Poderes; objetivos fundamentais e princípios nas relações internacionais. Poder constituinte: originário (cria a Constituição), derivado (reforma/revisão) e decorrente (constituições estaduais).",
+     "pontos": [
+      "Fundamentos (art. 1º): SO-CI-DI-VA-PLU. Objetivos (art. 3º): construir sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e reduzir desigualdades; promover o bem de todos sem preconceitos.",
+      "Emenda constitucional (art. 60): proposta de 1/3 da Câmara ou Senado, Presidente ou Assembleias; aprovação em cada Casa, em 2 turnos, por 3/5; não pode abolir cláusulas pétreas.",
+      "Cláusulas pétreas (art. 60, § 4º): forma federativa, voto direto/secreto/universal/periódico, separação dos Poderes e direitos e garantias individuais."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "const-2",
+     "titulo": "Aplicabilidade das normas constitucionais",
+     "texto": "A aplicabilidade das normas constitucionais classifica-se em eficácia plena (produzem todos os efeitos desde a promulgação), contida (produzem efeitos imediatos, mas podem ser restringidas por lei) e limitada (dependem de lei para produzir efeitos; podem ser de eficácia limitada institutiva ou programática). Os direitos fundamentais têm aplicação imediata (art. 5º, § 1º).",
+     "pontos": [
+      "Eficácia plena: autoaplicável e não restringível por lei ordinária. Ex.: art. 5º, III (proibição de tortura).",
+      "Eficácia contida: autoaplicável, mas sujeita a restrição legal. Ex.: livre exercício de profissão (art. 5º, XIII).",
+      "Eficácia limitada: depende de regulamentação. Ex.: greve do servidor público (art. 37, VII) e princípios programáticos (art. 3º)."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "const-3",
+     "titulo": "Direitos e garantias fundamentais",
+     "texto": "Direitos e garantias fundamentais (arts. 5º a 17): direitos individuais e coletivos, direitos sociais, nacionalidade, direitos políticos e partidos. O art. 5º assegura igualdade, legalidade, devido processo, contraditório, ampla defesa, presunção de inocência, inviolabilidade de domicílio, sigilo de comunicações e propriedade, entre outros. Remédios constitucionais: habeas corpus, mandado de segurança, habeas data, mandado de injunção e ação popular.",
+     "pontos": [
+      "Habeas corpus: liberdade de locomoção; mandado de segurança: direito líquido e certo não amparado por HC/HD; habeas data: acesso/retificação de informações pessoais; mandado de injunção: omissão legislativa; ação popular: cidadão, ato lesivo ao patrimônio público/moralidade/meio ambiente.",
+      "Direitos sociais (art. 6º): educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância, assistência aos desamparados.",
+      "Direitos políticos (arts. 14 a 16): voto direto e secreto, plebiscito, referendo, iniciativa popular; capacidades eleitorais passivas e inelegibilidades."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "const-4",
+     "titulo": "Organização político-administrativa",
+     "texto": "A organização político-administrativa (arts. 18 a 36) compreende a União, os estados, o Distrito Federal e os municípios, todos autônomos, formando a República Federativa do Brasil. A União exerce competências exclusivas, privativas e concorrentes; os estados têm competências remanescentes, suplementares e concorrentes; os municípios, competências locais e suplementares. Bens da União (art. 20) e dos estados (art. 26) são definidos na Constituição.",
+     "pontos": [
+      "Competência concorrente (art. 24): União edita normas gerais; estados e DF suplementam. Os municípios podem legislar sobre assuntos de interesse local e suplementar a legislação estadual/federal (art. 30).",
+      "Intervenção federal (arts. 34 e 36) e estadual (arts. 35 e 36) são medidas excepcionais, com hipóteses e procedimentos constitucionais.",
+      "Capital federal: Brasília. O DF não se divide em municípios, mas possui competências legislativas mistas."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "const-5",
+     "titulo": "Administração pública",
+     "texto": "A administração pública (arts. 37 a 41) rege-se pelos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE), além de outros implícitos. Exige concurso público para cargos e empregos efetivos (salvo cargos em comissão), prevê teto remuneratório, acumulação remunerada lícita em hipóteses taxativas e responsabilidade civil objetiva do Estado (art. 37, § 6º).",
+     "pontos": [
+      "Cargos em comissão: livre nomeação e exoneração, para direção, chefia e assessoramento.",
+      "Acumulação remunerada lícita (art. 37, XVI): dois cargos de professor; um de professor com outro técnico/científico; dois cargos privativos de profissionais de saúde com profissões regulamentadas; sempre com compatibilidade de horários.",
+      "Remuneração dos servidores pode ser revista por lei; a irredutibilidade de vencimentos é garantida, mas sujeita ao teto constitucional."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "const-6",
+     "titulo": "Poder Executivo",
+     "texto": "O Poder Executivo federal (arts. 76 a 91) é exercido pelo Presidente da República, auxiliado pelos Ministros de Estado. Requisitos: brasileiro nato, 35 anos ou mais, pleno exercício dos direitos políticos, alistamento e domicílio eleitoral no Brasil. Mandato de 4 anos, permitida uma reeleição. Impedimento e sucessão seguem a linha: Vice-Presidente, Presidente da Câmara, do Senado e do STF. Atribuições no art. 84.",
+     "pontos": [
+      "Presidente: chefe de Estado e de governo; edita decretos e regulamentos, nomeia Ministros, celebra tratados (com aprovação do Congresso), comanda as Forças Armadas.",
+      "Crimes de responsabilidade (art. 85 e Lei 1.079/1950): julgamento pelo Senado Federal; crimes comuns: julgamento pelo STF.",
+      "Conselho da República (art. 89) e Conselho de Defesa Nacional (art. 91) são órgãos de consulta."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "const-7",
+     "titulo": "Poder Legislativo",
+     "texto": "O Poder Legislativo federal (arts. 44 a 75) é bicameral: Congresso Nacional, formado pela Câmara dos Deputados (representantes do povo) e pelo Senado Federal (representantes dos estados e do DF). Atribuições: legislar, fiscalizar, julgar contas e autorizar operações. O processo legislativo (arts. 59 a 69) inclui emendas à Constituição, leis complementares e ordinárias, medidas provisórias, decretos legislativos e resoluções.",
+     "pontos": [
+      "Imunidades parlamentares (art. 53): material (opiniões, palavras e votos) e formal (prisão e processo penal, com regras específicas).",
+      "Perda do mandato (art. 55): hipóteses de cassação e de extinção; decisão pela Casa respectiva, com voto de maioria absoluta nos casos de quebra de decoro, com ampla defesa.",
+      "Tribunal de Contas da União (arts. 70 a 75): auxilia o Congresso no controle externo, aprecia contas e julga contas de administradores públicos."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "const-8",
+     "titulo": "Poder Judiciário",
+     "texto": "O Poder Judiciário (arts. 92 a 126) é exercido por juízes, tribunais e órgãos como STF, STJ, TSE, TST, TRFs, TRTs, TREs, tribunais estaduais e juízos de primeiro grau. Garantias da magistratura: vitaliciedade, inamovibilidade e irredutibilidade de subsídios. Vedações (art. 95, parágrafo único): exercer outro cargo ou função, salvo uma de magistério; receber custas ou participação em processo; dedicar-se à atividade político-partidária; receber auxílios ou contribuições de terceiros, ressalvadas as exceções legais.",
+     "pontos": [
+      "STF: guarda da Constituição, competência originária e recursal; STJ: uniformização do direito infraconstitucional federal.",
+      "Súmula vinculante e repercussão geral: instrumentos de racionalização da jurisprudência; o Conselho Nacional de Justiça (CNJ) exerce controle administrativo e disciplinar.",
+      "O Judiciário só age quando provocado (princípio da inércia), ressalvadas hipóteses constitucionais de atuação de ofício."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "const-9",
+     "titulo": "Funções essenciais à justiça",
+     "texto": "As funções essenciais à justiça (arts. 127 a 135) são o Ministério Público, a Advocacia Pública (Advocacia-Geral da União e procuradorias estaduais), a Advocacia privada e a Defensoria Pública. O MP é permanente, independente e imparcial, defensor da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.",
+     "pontos": [
+      "Princípios institucionais do MP (art. 127, § 1º): unidade, indivisibilidade e independência funcional. Garantias: vitaliciedade, inamovibilidade e irredutibilidade de subsídios.",
+      "Advocacia-Geral da União representa judicial e extrajudicialmente a União; Defensoria Pública presta assistência jurídica integral e gratuita aos necessitados.",
+      "O MP tem legitimidade para ação penal pública, inquérito civil, ação civil pública e controle de constitucionalidade, entre outras."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "const-10",
+     "titulo": "Defesa do Estado e das instituições democráticas",
+     "texto": "A defesa do Estado e das instituições democráticas (arts. 136 a 144-A) compreende estado de defesa, estado de sítio, Forças Armadas, segurança pública e o Sistema Único de Segurança Pública (Susp). O estado de defesa (art. 136) e o estado de sítio (arts. 137 a 141) são medidas excepcionais, com hipóteses, prazos e controle pelo Congresso.",
+     "pontos": [
+      "Segurança pública (art. 144, com a redação da EC 142/2026): dever do Estado, direito e responsabilidade de todos, exercida em regime de cooperação federativa, para preservar a ordem pública e a incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos órgãos: Polícia Federal, Polícia Rodoviária Federal, polícias civis, polícias militares e corpos de bombeiros militares, polícias penais federal, estaduais e distrital (EC 104/2019) e polícias municipais (EC 142/2026). A Polícia Ferroviária Federal foi extinta pela EC 142/2026.",
+      "Polícia Civil (art. 144, § 4º): dirigida por delegados de polícia de carreira; competem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares. Subordina-se ao governador do estado, juntamente com as polícias militares, os corpos de bombeiros militares, as polícias penais e os órgãos do sistema socioeducativo (§ 6º).",
+      "Susp (art. 144-A, incluído pela EC 142/2026): cooperação federativa, força-tarefa, interoperabilidade de sistemas, compartilhamento de informações e atuação articulada; a lei disporá sobre seu funcionamento. Polícias municipais (art. 144, §§ 8º-A a 8º-B) têm natureza civil, policiamento ostensivo/comunitário, acreditação e controle externo pelo MP; ouvidorias e corregedorias autônomas foram previstas (§§ 13 e 14). Forças Armadas (arts. 142 e 143): Marinha, Exército e Aeronáutica."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+   ]
+  },
+  {
+   "disciplina": "Estatística",
+   "secoes": [
+    {
+     "topico_id": "est-1",
+     "titulo": "Estatística descritiva / análise exploratória",
+     "texto": "Estatística descritiva organiza, resume e apresenta dados. População é o conjunto de todos os elementos de interesse; amostra é um subconjunto. Variáveis qualitativas (nominais/ordinais) e quantitativas (discretas/contínuas). Medidas de posição: média, mediana (valor central após ordenar) e moda (mais frequente). Medidas de dispersão: amplitude, variância, desvio-padrão e coeficiente de variação (CV = dp/média).",
+     "pontos": [
+      "Mediana: com n ímpar, é o valor central; com n par, é a média dos dois valores centrais. É resistente a valores extremos (outliers), ao contrário da média.",
+      "Variância populacional = média dos desvios ao quadrado; variância amostral divide por n − 1. Desvio-padrão é a raiz quadrada da variância.",
+      "Assimetria e curtose descrevem a forma da distribuição; histograma, boxplot e ramo-e-folhas são representações gráficas usuais."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "est-2",
+     "titulo": "Probabilidade",
+     "texto": "Probabilidade mede a incerteza: espaço amostral (Ω), eventos e P(A) = n(A)/n(Ω) em espaços equiprováveis. Regras: 0 ≤ P(A) ≤ 1; P(Ω) = 1; complementar P(Aᶜ) = 1 − P(A); união P(A∪B) = P(A) + P(B) − P(A∩B); condicional P(A|B) = P(A∩B)/P(B); independência P(A∩B) = P(A)·P(B). Variáveis aleatórias e distribuições: binomial, Poisson, normal, exponencial.",
+     "pontos": [
+      "Teorema da probabilidade total e Teorema de Bayes combinam probabilidades condicionais; Bayes atualiza crenças com evidências.",
+      "Binomial: n ensaios independentes, dois resultados, probabilidade constante p. Poisson: contagem de eventos raros em intervalo. Normal: curva simétrica em torno da média; exponencial: tempo até o próximo evento.",
+      "Média e variância de variáveis aleatórias: E(aX + b) = aE(X) + b; Var(aX) = a²Var(X); para independentes, Var(X + Y) = Var(X) + Var(Y)."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "est-3",
+     "titulo": "Técnicas de amostragem",
+     "texto": "Técnicas de amostragem definem como selecionar a amostra. Probabilísticas: aleatória simples (sorteio direto, com ou sem reposição), sistemática (a cada k elementos), estratificada (divide a população em estratos e sorteia em cada um) e por conglomerados (sorteia grupos). Não probabilísticas (conveniência, julgamento, quotas) não permitem generalização estatística válida.",
+     "pontos": [
+      "Amostragem estratificada pode ser proporcional (alocação pelo tamanho dos estratos) ou ótima de Neyman (considera tamanho e variabilidade).",
+      "Amostragem sistemática pode sofrer viés se houver periodicidade nos dados; o intervalo de amostragem é N/n.",
+      "Erro amostral é a diferença entre estimativa e parâmetro; aumenta com a variabilidade e diminui com o tamanho da amostra."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    }
+   ]
+  },
+  {
+   "disciplina": "Noções de Direito Administrativo",
+   "secoes": [
+    {
+     "topico_id": "adm-1",
+     "titulo": "Estado, governo e administração pública",
+     "texto": "Estado é a pessoa jurídica soberana; governo é a direção política; administração pública é a atividade de gestão dos interesses públicos. Em sentido amplo, inclui governo e administração; em sentido estrito, apenas a função administrativa. Administração direta (órgãos) e indireta (entidades). Centralização/descentralização e concentração/desconcentração.",
+     "pontos": [
+      "Descentralização transfere atividade a outra pessoa (entidade); desconcentração distribui competências dentro da mesma pessoa (órgãos).",
+      "Administração indireta: autarquias, fundações públicas, empresas públicas e sociedades de economia mista, todas com personalidade jurídica própria.",
+      "Princípios: legalidade, impessoalidade, moralidade, publicidade, eficiência, supremacia e indisponibilidade do interesse público."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "adm-2",
+     "titulo": "Direito administrativo",
+     "texto": "Direito administrativo é o ramo do direito público que regula a organização, o funcionamento e o controle da administração pública, bem como as relações com os administrados. Fontes: lei (fonte primária), jurisprudência, doutrina, princípios gerais, costumes e atos administrativos normativos. No Brasil, convivem tradições do civil law e do common law, com crescente valorização de precedentes e da legalidade administrativa.",
+     "pontos": [
+      "Sistemas: inglês (common law, jurisdição única) x francês (dualidade de jurisdição). O Brasil adota jurisdição única, com controle judicial dos atos administrativos.",
+      "Princípios: legalidade, impessoalidade, moralidade, publicidade, eficiência, razoabilidade, proporcionalidade, motivação, segurança jurídica, autotutela e continuidade do serviço público.",
+      "A Lei 9.784/1999 positivou princípios do processo administrativo federal, como legalidade, motivação, ampla defesa e contraditório."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "adm-3",
+     "titulo": "Ato administrativo",
+     "texto": "Ato administrativo é a manifestação unilateral de vontade da administração pública que produz efeitos jurídicos imediatos, sujeita ao regime de direito público. Elementos/requisitos: competência, finalidade, forma, motivo e objeto. Atributos: presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade. Espécies: vinculados e discricionários; simples, complexos e compostos; atos normativos, ordinatórios, negociais e punitivos.",
+     "pontos": [
+      "Vícios: incompetência, excesso de poder, desvio de finalidade, falta de motivo, objeto ilícito, vício de forma.",
+      "Anulação: por ilegalidade, pela Administração (decadência de 5 anos para atos com efeitos favoráveis ao destinatário, salvo comprovada má-fé — Lei 9.784/1999, art. 54) ou pelo Judiciário. Revogação: por conveniência/oportunidade, pela própria Administração. Convalidação: sana vício sanável.",
+      "Cassação: descumprimento de condições pelo beneficiário; caducidade: nova lei torna inviável a manutenção do ato."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "adm-4",
+     "titulo": "Poderes da administração",
+     "texto": "Poderes administrativos são instrumentos para cumprir a função administrativa: hierárquico (organizar, ordenar e fiscalizar), disciplinar (apurar infrações e punir servidores), regulamentar (expedir decretos e regulamentos para fiel execução da lei) e de polícia (condicionar/limitar direitos em favor do interesse público). Abuso de poder ocorre por excesso de poder (além da competência) ou desvio de finalidade.",
+     "pontos": [
+      "Poder de polícia: ciclo de ordem, consentimento, fiscalização e sanção; pode ser preventivo (licenças, alvarás) ou repressivo (interdição, multas).",
+      "Poder regulamentar não pode inovar nem contrariar a lei; decretos autônomos são exceção constitucional (art. 84, VI, da CF).",
+      "Poder hierárquico e disciplinar são exercidos nos limites da lei; a delegação de competências é admitida com restrições."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "adm-5",
+     "titulo": "Regime jurídico-administrativo",
+     "texto": "O regime jurídico-administrativo é o conjunto de prerrogativas e sujeições da administração pública, fundado na supremacia do interesse público sobre o particular e na indisponibilidade do interesse público. Princípios explícitos: legalidade, impessoalidade, moralidade, publicidade e eficiência (art. 37, CF); implícitos: razoabilidade, proporcionalidade, motivação, segurança jurídica, proteção da confiança, autotutela e continuidade.",
+     "pontos": [
+      "Supremacia do interesse público: a administração goza de privilégios como autoexecutoriedade e presunção de legitimidade.",
+      "Indisponibilidade: o administrador não pode dispor do interesse público; seus poderes são deveres.",
+      "A Lei 13.655/2018 alterou a LINDB para reforçar segurança jurídica, motivação, coerência e responsabilidade na aplicação do direito público."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "adm-6",
+     "titulo": "Responsabilidade civil do Estado",
+     "texto": "O Estado responde objetivamente pelos danos que seus agentes, nessa qualidade, causarem a terceiros, com fundamento no art. 37, § 6º, da CF e na teoria do risco administrativo. A responsabilidade é objetiva quanto ao Estado (independe de dolo/culpa do agente) e subjetiva no direito de regresso contra o agente causador (dolo ou culpa).",
+     "pontos": [
+      "Excludentes ou atenuantes: culpa exclusiva da vítima, caso fortuito/força maior e fato de terceiro, conforme o caso; culpa concorrente da vítima atenua a indenização.",
+      "A responsabilidade alcança pessoas jurídicas de direito público e de direito privado prestadoras de serviços públicos.",
+      "Conduta de agente público fora do exercício da função ou por interesse próprio pode afastar a responsabilidade do Estado, conforme o caso."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "adm-7",
+     "titulo": "Serviços públicos",
+     "texto": "Serviços públicos são atividades prestadas pela administração ou por particulares delegados, sob regime público, para atender necessidades coletivas. Princípios: generalidade, continuidade, eficiência, modicidade das tarifas, cortesia, atualidade e segurança. Formas de prestação: direta, por concessionárias/permissionárias e por terceiros (Lei 8.987/1995; Lei 13.460/2017 — direitos dos usuários; Lei 11.079/2004 — PPPs).",
+     "pontos": [
+      "Concessão: delegação por contrato, prazo determinado; permissão: delegação por ato unilateral, prazo indeterminado (precária); ambas exigem licitação (CF, art. 175). Autorização: ato discricionário para interesse particular, nas hipóteses legais.",
+      "Continuidade: serviço público não pode ser interrompido sem justa causa; greve e emergências seguem regras próprias.",
+      "Lei 8.987/1995: tarifa, reajuste, revisão, encampação, caducidade, rescisão e reversão de bens."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "adm-8",
+     "titulo": "Organização administrativa",
+     "texto": "A organização administrativa estrutura a administração direta (órgãos públicos, sem personalidade jurídica) e indireta (autarquias, fundações públicas, empresas públicas e sociedades de economia mista, com personalidade própria). Também existem consórcios públicos (Lei 11.107/2005) e entidades paraestatais (organizações sociais, OSCIPs), que atuam em regime de parceria.",
+     "pontos": [
+      "Autarquias: criadas por lei, personalidade de direito público, especialidade, regime estatutário; agências reguladoras e executivas são autarquias especiais.",
+      "Empresas públicas e sociedades de economia mista: personalidade de direito privado, regime celetista, exploram atividade econômica ou prestam serviço público; sujeitas a licitação e concurso.",
+      "Desconcentração cria órgãos; descentralização cria entidades ou delega serviços a particulares."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "adm-9",
+     "titulo": "Controle da administração e improbidade",
+     "texto": "O controle da administração pode ser interno (autocontrole, supervisão hierárquica, corregedorias) ou externo (Tribunal de Contas, Judiciário, Ministério Público, cidadãos). A improbidade administrativa (Lei 8.429/1992, alterada pela Lei 14.230/2021) exige dolo (art. 1º, §§ 1º a 3º) e abrange enriquecimento ilícito, dano ao erário e violação de princípios da administração pública.",
+     "pontos": [
+      "Controle externo: TCU/TCEs apreciam contas, julgam contas de administradores e fiscalizam licitações; o Judiciário controla a legalidade dos atos.",
+      "Improbidade: sanções como perda de bens, ressarcimento, perda da função pública, suspensão de direitos políticos e multa; prescrição prevista na lei.",
+      "Lei 14.230/2021: exige dolo e motivou revisão de entendimentos sobre improbidade culposa; o STF fixou teses sobre retroatividade e prescrição (Tema 1199)."
+     ],
+     "fonte": "Lei nº 8.429/1992 — Improbidade Administrativa (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+    },
+    {
+     "topico_id": "adm-10",
+     "titulo": "Processo administrativo",
+     "texto": "O processo administrativo é a sequência de atos destinados a uma decisão da administração. A Lei 9.784/1999 regula o processo administrativo federal: princípios (legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência), fases (instauração, instrução, decisão, recurso), prazos, competência e dever de decidir.",
+     "pontos": [
+      "Fases: instauração (portaria ou requerimento), instrução (provas, pareceres), defesa, decisão e recursos (recurso ordinário hierárquico e recurso especial).",
+      "Prazos (Lei 9.784/1999): recurso administrativo em regra em 10 dias (art. 59), decidido em até 30 dias prorrogáveis por igual período; após a instrução, a Administração decide em até 30 dias prorrogáveis (art. 49); na contagem, exclui-se o dia do começo e inclui-se o do vencimento (art. 66); a anulação de atos favoráveis decai em 5 anos, salvo má-fé (art. 54).",
+      "Motivação: a decisão deve indicar fatos e fundamentos jurídicos; a autotutela permite rever atos ilegais ou inconvenientes."
+     ],
+     "fonte": "Lei nº 9.784/1999 — Processo Administrativo Federal (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    },
+    {
+     "topico_id": "adm-11",
+     "titulo": "Licitações e contratos",
+     "texto": "A Lei 14.133/2021 é a lei geral de licitações e contratos administrativos. Princípios: legalidade, isonomia, competitividade, economicidade, eficiência, publicidade, julgamento objetivo, segurança jurídica, razoabilidade, proporcionalidade, planejamento e desenvolvimento sustentável. Modalidades: concorrência, concurso, leilão, diálogo competitivo e pregão. O PNCP (Portal Nacional de Contratações Públicas) centraliza a publicidade.",
+     "pontos": [
+      "Pregão: obrigatório para bens e serviços comuns; critérios de julgamento por menor preço ou maior desconto.",
+      "Diálogo competitivo: para contratações complexas ou inovadoras, com fase de diálogo com licitantes selecionados.",
+      "Contratos administrativos têm cláusulas exorbitantes: alteração unilateral, rescisão unilateral, fiscalização, aplicação de sanções e retomada do objeto."
+     ],
+     "fonte": "Lei nº 14.133/2021 — Licitações e Contratos (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+    },
+    {
+     "topico_id": "adm-12",
+     "titulo": "Agente público",
+     "texto": "Agente público é todo aquele que exerce função pública, de forma temporária ou permanente, remunerada ou não, com ou sem vínculo estatutário. Espécies: agentes políticos (Presidente, governadores, parlamentares, magistrados, membros do MP), administrativos (servidores, empregados públicos), honoríficos (jurados, mesários) e delegados (notários, leiloeiros, tradutores).",
+     "pontos": [
+      "Teoria do órgão: a vontade do agente é imputada ao Estado (imputação volitiva); o agente não é o Estado, mas sua atuação é atribuída à pessoa jurídica.",
+      "Regime jurídico: estatutário (cargos efetivos e comissionados), celetista (empregos públicos) e temporário (art. 37, IX, CF).",
+      "Direitos e deveres variam conforme o regime; responsabilidade administrativa, civil e penal pode ser cumulada."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "adm-13",
+     "titulo": "Cargo, emprego e função pública",
+     "texto": "Cargo é o conjunto de atribuições e responsabilidades previstas na organização do serviço público, exercido por servidor estatutário; emprego é a relação contratual celetista; função é a atividade exercida, que pode ser exercida por servidor, empregado ou temporário. Provimento: originário (nomeação) ou derivado (promoção, transferência, readaptação, reversão, aproveitamento, reintegração, recondução).",
+     "pontos": [
+      "Formas de provimento derivado: promoção (vertical), transferência (horizontal, quando admitida), readaptação, reversão, aproveitamento, reintegração e recondução.",
+      "Vacância: exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.",
+      "Estabilidade (art. 41, CF): após 3 anos de efetivo exercício e avaliação especial de desempenho; perda do cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa ou avaliação periódica insuficiente."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+   ]
+  },
+  {
+   "disciplina": "Direitos Humanos",
+   "secoes": [
+    {
+     "topico_id": "dh-1",
+     "titulo": "Teoria geral dos direitos humanos",
+     "texto": "Direitos humanos são conquistas históricas fundadas na dignidade da pessoa humana, voltadas à proteção da pessoa contra o arbítrio e à garantia de condições dignas de vida. Características: universalidade, indivisibilidade, interdependência, imprescritibilidade, inalienabilidade e progressividade. Dimensões: direitos civis e políticos (1ª), sociais, econômicos e culturais (2ª), coletivos/difusos (3ª) e novos direitos (4ª).",
+     "pontos": [
+      "Universalismo x relativismo cultural: a dignidade humana é o núcleo comum, mas há debates sobre diversidade cultural e direitos coletivos.",
+      "A indivisibilidade rejeita a hierarquia entre direitos civis/políticos e direitos sociais.",
+      "A proteção internacional dos direitos humanos é subsidiária e complementar à proteção nacional."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "dh-2",
+     "titulo": "Sistemas global e interamericano; tratados; DH na CF",
+     "texto": "Sistema global (ONU): Declaração Universal dos Direitos Humanos (1948), Pacto Internacional dos Direitos Civis e Políticos e Pacto dos Direitos Econômicos, Sociais e Culturais (1966), tratados específicos e órgãos de monitoramento. Sistema interamericano (OEA): Convenção Americana sobre Direitos Humanos (Pacto de São José, 1969), Comissão Interamericana e Corte Interamericana. No Brasil, tratados de DH aprovados com quórum do art. 5º, § 3º, equivalem a emenda constitucional; os demais têm status supralegal (STF).",
+     "pontos": [
+      "Art. 5º, §§ 2º a 4º, CF: direitos e garantias implícitos, tratados de DH com status de emenda (3/5, dois turnos, ambas as Casas) e submissão ao TPI.",
+      "Controle de convencionalidade: verificação de compatibilidade das normas internas com tratados de DH, exercida por juízes nacionais e pela Corte IDH.",
+      "Pacto de São José: direitos civis e políticos, deveres dos Estados, Comissão (petições individuais) e Corte (casos encaminhados pela Comissão ou por Estados)."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "dh-3",
+     "titulo": "Democracia, cidadania e DH",
+     "texto": "Democracia, cidadania e direitos humanos se articulam no Estado Democrático de Direito: o poder emana do povo, mas é limitado por direitos fundamentais. Cidadania envolve participação política, acesso a direitos e pertencimento à comunidade; a educação em direitos humanos fortalece a cultura de proteção e o controle social das políticas públicas.",
+     "pontos": [
+      "Democracia formal (procedimentos eleitorais) x democracia material (igualdade e efetivação de direitos).",
+      "Cidadania ativa: participação em conselhos, audiências públicas, orçamento participativo, ações populares e controle social.",
+      "Educação em DH: Decreto 7.037/2009 (PNDH-3) e Diretrizes Nacionais de Educação em Direitos Humanos; promove respeito à diversidade e cultura de paz."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "dh-4",
+     "titulo": "Grupos vulneráveis",
+     "texto": "Grupos em situação de vulnerabilidade exigem proteção especial e políticas de igualdade: mulheres, crianças e adolescentes, pessoas idosas, povos indígenas, quilombolas, pessoas com deficiência, LGBTQIA+, refugiados, população em situação de rua e minorias étnico-raciais. A interseccionalidade reconhece que múltiplas vulnerabilidades se sobrepõem.",
+     "pontos": [
+      "Marcos: Lei Maria da Penha (11.340/2006), ECA (8.069/1990), Estatuto da Pessoa Idosa (10.741/2003), Estatuto da Pessoa com Deficiência (13.146/2015), Lei do Refúgio (9.474/1997), Lei 14.344/2022.",
+      "Convenção 169 da OIT e Constituição garantem consulta prévia a povos indígenas e comunidades tradicionais em medidas que os afetem.",
+      "Políticas de ações afirmativas buscam corrigir desigualdades históricas; a proteção não pode ser usada para tutelar ou violar a autonomia das pessoas."
+     ],
+     "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
+     "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    },
+    {
+     "topico_id": "dh-5",
+     "titulo": "Segurança pública e DH",
+     "texto": "A segurança pública é dever do Estado, direito e responsabilidade de todos (art. 144, CF), mas deve ser exercida com respeito aos direitos humanos. O uso da força deve ser legal, necessário, proporcional e orientado à preservação da vida. Abordagens, prisões e uso de armas de fogo exigem treinamento, transparência, controle interno e externo e responsabilização.",
+     "pontos": [
+      "A EC 142/2026 reforçou a cooperação federativa e criou o Susp no texto constitucional (art. 144-A), além de prever polícias penais, polícias municipais, corregedorias e ouvidorias autônomas (arts. 144, §§ 13 e 14). Essas estruturas devem atuar com controle social e respeito a direitos.",
+      "Princípios da ONU sobre uso da força e armas de fogo: legalidade, necessidade, proporcionalidade, responsabilidade e prestação de contas.",
+      "A proibição da tortura e de tratamentos cruéis é absoluta; a integridade da pessoa presa é responsabilidade do Estado. A tortura contra a mulher no contexto de violência doméstica foi incluída no art. 1º, III, da Lei 9.455/1997 pela Lei 15.410/2026.",
+      "Câmeras corporais, protocolos de abordagem e ouvidorias são instrumentos de transparência e prevenção de abusos."
+     ],
+     "fonte": "Constituição Federal de 1988 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "topico_id": "dh-6",
+     "titulo": "Política Nacional de DH, educação em DH e cultura de proteção",
+     "texto": "A Política Nacional de Direitos Humanos é formulada pelo PNDH-3 (Decreto 7.037/2009), organizado em eixos: interação democrática entre Estado e sociedade civil; desenvolvimento e direitos humanos; universalização de direitos em contexto de desigualdades; segurança pública, acesso à justiça e combate à violência; educação e cultura em direitos humanos; direito à memória e à verdade. A educação em DH e a cultura de proteção são transversais.",
+     "pontos": [
+      "PNDH-3: diretrizes, objetivos estratégicos e ações; envolve participação social e articulação federativa.",
+      "Educação em DH: promove a formação de sujeitos de direitos, o respeito à diversidade e a resolução pacífica de conflitos.",
+      "Cultura de proteção: prevenção de violências, atenção a vítimas, redes de garantia de direitos e combate à impunidade."
+     ],
+     "fonte": "Decreto nº 7.037/2009 — PNDH-3 (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d7037.htm"
+    }
+   ]
+  },
+  {
+   "disciplina": "Legislação Especial",
+   "secoes": [
+    {
+     "topico_id": "leg-1",
+     "titulo": "Lei Estadual 3.461/2019 - Estatuto dos Servidores da Polícia Civil do TO",
+     "texto": "A Lei Estadual 3.461/2019 é o Estatuto dos Servidores da Polícia Civil do Tocantins. Após a Lei 4.653/2025, o art. 2º lista como cargos efetivos: delegado de polícia, oficial investigador de polícia, agente de necrotomia, papiloscopista, perito oficial e cargos de apoio administrativo policial; agente e escrivão foram extintos. O art. 3º reserva o exercício de cargo de natureza policial civil aos incisos I a V.",
+     "pontos": [
+      "Hierarquia (art. 4º): a classe superior tem precedência sobre a inferior; entre policiais da mesma categoria, o mais antigo precede o mais moderno; a hierarquia da função prevalece sobre a do cargo e não afasta a autonomia funcional prevista em lei.",
+      "O Estatuto disciplina provimento, posse, exercício, direitos, deveres, responsabilidades e regime disciplinar dos servidores da Polícia Civil do TO.",
+      "Leia sempre a versão consolidada com as alterações da Lei 4.653/2025; o texto original desatualizado pode induzir a erro."
+     ],
+     "fonte": "Lei Estadual nº 3.461/2019 (ALETO)",
+     "fonte_url": "https://www.al.to.leg.br/arquivos/lei_3461-2019_62254.PDF"
+    },
+    {
+     "topico_id": "leg-2",
+     "titulo": "Lei Federal 14.735/2023 — LONPC",
+     "texto": "A Lei Federal 14.735/2023 institui a Lei Orgânica Nacional das Polícias Civis (LONPC). As polícias civis são dirigidas por delegado de polícia em atividade e de classe mais elevada, nomeado pelos governadores (art. 1º). São instituições permanentes, essenciais à justiça criminal e à segurança pública, integrando o Sistema Único de Segurança Pública (Susp).",
+     "pontos": [
+      "Princípios institucionais básicos (art. 4º): dignidade e direitos fundamentais, discrição/sigilo, hierarquia e disciplina, participação comunitária, resolução pacífica de conflitos, lealdade e ética, busca da verdade real, livre convencimento técnico-jurídico do delegado, controle de legalidade, uso diferenciado da força, continuidade investigativa, imparcialidade, valorização dos integrantes, unidade de doutrina e autonomia técnica.",
+      "Oficial investigador (art. 20, § 1º): exige-se diploma de ensino superior completo em qualquer área reconhecido pelo MEC. Atribuições (art. 27): apuratórias, cartorárias, procedimentais, de obtenção de dados, de inteligência e de execução de ações investigativas, sob determinação ou coordenação do delegado de polícia; laudos e peças são encaminhados ao delegado para apreciação.",
+      "A lei organiza a carreira, a corregedoria, a formação, os direitos e deveres dos integrantes e regras de transição para os estados. A EC 142/2026 constitucionalizou o Sistema Único de Segurança Pública (art. 144-A) e a atuação integrada; a LONPC segue como lei orgânica nacional das polícias civis."
+     ],
+     "fonte": "Lei nº 14.735/2023 — LONPC (Planalto)",
+     "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14735.htm"
+    },
+    {
+     "topico_id": "leg-3",
+     "titulo": "Lei Estadual 4.653/2025 — adaptação à LONPC",
+     "texto": "A Lei Estadual 4.653/2025 adaptou o Tocantins à LONPC. Extinguiu os cargos de agente de polícia e escrivão de polícia (art. 2º) e determinou o aproveitamento dos atuais ocupantes no cargo de oficial investigador de polícia, mantidas classes e referências. Preservou direitos previdenciários de aposentados e pensionistas, com paridade e renomeação da nomenclatura.",
+     "pontos": [
+      "Oficial investigador: no Anexo I da Lei 1.545/2004 (alterado), requisitos incluem nível superior, aprovação no curso de formação e CNH; o quadro permanente prevê 1.903 vagas; atribuições incluem investigação, diligências, prisão em flagrante, escolta, relatórios e cumprimento de ordens do delegado.",
+      "A lei também alterou as Leis estaduais 1.650/2005, 1.545/2004 e 3.195/2017 e condicionou o exercício integral das atribuições pelos aproveitados à realização de curso de formação, a ser ofertado após 3 anos (art. 7º).",
+      "É a norma mais recente e diretamente ligada ao cargo de Oficial Investigador no Tocantins; estude seu texto integral (curto) e compare com a Lei 3.461/2019."
+     ],
+     "fonte": "Lei Estadual nº 4.653/2025 (ALETO)",
+     "fonte_url": "https://www.al.to.leg.br/arquivos/lei_4653-2025_74383.PDF"
+    }
+   ]
+  },
+  {
+   "disciplina": "História e Geografia do Tocantins",
+   "secoes": [
+    {
+     "topico_id": "hg-1",
+     "titulo": "Movimento separatista",
+     "texto": "O movimento separatista do norte de Goiás surgiu de diferenças econômicas, políticas e administrativas entre o norte (pecuária, mineração, comércio fluvial) e o sul (ligado ao centro-sul). Desde o século XIX, propostas de criação da Província do Norte e, depois, do Estado do Tocantins foram debatidas. Na década de 1980, o movimento ganhou força na Assembleia Nacional Constituinte.",
+     "pontos": [
+      "Fatores: extensão territorial, isolamento, pouca representação política e desigualdade de investimentos; a BR-153 (Belém-Brasília) alterou a dinâmica regional.",
+      "A Constituição de 1988 (ADCT, art. 13) criou o Estado do Tocantins, a partir do desmembramento do norte de Goiás.",
+      "O movimento não foi linear: houve avanços e recuos, com participação de lideranças regionais, imprensa e entidades locais."
+     ],
+     "fonte": "Governo do Estado do Tocantins",
+     "fonte_url": "https://www.to.gov.br/"
+    },
+    {
+     "topico_id": "hg-2",
+     "titulo": "Criação do Estado",
+     "texto": "O Estado do Tocantins foi criado pelo ADCT da Constituição de 1988 (art. 13), a partir do desmembramento do norte do Estado de Goiás, e instalado em 1º de janeiro de 1989. A capital definitiva é Palmas, cidade planejada; Miracema do Tocantins foi capital provisória. A criação envolveu a escolha de limites, a estruturação do novo Estado e a transferência de serviços e servidores.",
+     "pontos": [
+      "ADCT, art. 13: cria o Estado do Tocantins, com capital em Palmas; o Governador nomeado providencia a instalação.",
+      "Instalação: 1º/01/1989, com a posse do primeiro governador e a estruturação dos Poderes estaduais.",
+      "Palmas foi projetada para ser centro administrativo, com traçado moderno e função de integrar o estado."
+     ],
+     "fonte": "Governo do Estado do Tocantins",
+     "fonte_url": "https://www.to.gov.br/"
+    },
+    {
+     "topico_id": "hg-3",
+     "titulo": "Organização política e territorial",
+     "texto": "O Tocantins localiza-se na Região Norte do Brasil, na zona de transição entre o Cerrado e a Amazônia. Limita-se com Bahia, Piauí, Maranhão, Pará, Mato Grosso e Goiás. Possui 139 municípios (IBGE) e área de cerca de 277,4 mil km². A capital é Palmas; outras cidades relevantes: Araguaína, Gurupi, Porto Nacional, Paraíso do Tocantins, Miracema e Guaraí.",
+     "pontos": [
+      "Divisão política: 139 municípios; o estado é dividido em regiões geográficas imediatas e intermediárias pelo IBGE.",
+      "Localização: norte do país, na bacia do Araguaia-Tocantins; a BR-153 (Belém-Brasília) é o principal eixo rodoviário.",
+      "Capital Palmas; Araguaína é o principal polo do norte e Gurupi, do sul."
+     ],
+     "fonte": "IBGE — Tocantins (acesso manual)",
+     "fonte_url": "https://cidades.ibge.gov.br/brasil/to"
+    },
+    {
+     "topico_id": "hg-4",
+     "titulo": "Patrimônio histórico e cultural",
+     "texto": "O patrimônio histórico e cultural do Tocantins inclui bens materiais (centros históricos, igrejas, casarões, sítios arqueológicos) e imateriais (festas, saberes, artesanato, culinária, música). Exemplos: centros históricos de Natividade, Porto Nacional, Arraias e Dianópolis; festas do Divino Espírito Santo; artesanato em capim dourado; cultura das comunidades tradicionais.",
+     "pontos": [
+      "Patrimônio material: tombamento pelo IPHAN ou órgãos estaduais/municipais; patrimônio imaterial: registro de saberes e práticas.",
+      "Natividade e Porto Nacional preservam arquitetura colonial e são referências históricas; o Jalapão tem cultura e paisagem próprias.",
+      "A cultura popular expressa identidades regionais e deve ser analisada em relação ao território, à economia e à história local."
+     ],
+     "fonte": "Governo do Estado do Tocantins",
+     "fonte_url": "https://www.to.gov.br/"
+    },
+    {
+     "topico_id": "hg-5",
+     "titulo": "Símbolos",
+     "texto": "Os símbolos estaduais do Tocantins são a bandeira, o brasão e o hino. A bandeira e o brasão foram instituídos com a criação do Estado e representam a identidade e os valores da população tocantinense; o hino exalta a terra e seu povo. Em provas, podem ser cobrados aspectos simbólicos e históricos desses elementos.",
+     "pontos": [
+      "Bandeira: cores e disposição representam o Estado; consulte a lei estadual que instituiu os símbolos.",
+      "Brasão: contém elementos alusivos à história, à economia e à natureza do Tocantins.",
+      "Hino: letra e música oficiais; conhecer o significado das estrofes ajuda em questões de interpretação."
+     ],
+     "fonte": "Governo do Estado do Tocantins",
+     "fonte_url": "https://www.to.gov.br/"
+    },
+    {
+     "topico_id": "hg-6",
+     "titulo": "Clima, vegetação, hidrografia, relevo",
+     "texto": "O Tocantins tem clima tropical, com estação chuvosa (verão) e seca (inverno), temperaturas elevadas. Predomina o Cerrado, com áreas de transição para a Floresta Amazônica ao norte/noroeste e para a Caatinga em alguns pontos. O relevo alterna planaltos, chapadas, serras e depressões. A hidrografia é dominada pelas bacias do Tocantins e do Araguaia, com destaque para a Ilha do Bananal e o rio Javaés.",
+     "pontos": [
+      "Bacias: Tocantins-Araguaia; rios principais: Tocantins, Araguaia, Javaés, Sono, Formoso, Palma, Manuel Alves.",
+      "Ilha do Bananal: maior ilha fluvial do mundo, formada pela bifurcação do Araguaia (braço menor: rio Javaés).",
+      "Vegetação: Cerrado (savana), matas de galeria, veredas, campos e transições amazônicas; o Jalapão apresenta vegetação adaptada à seca e ao fogo."
+     ],
+     "fonte": "Naturatins — unidades de conservação do Tocantins",
+     "fonte_url": "https://www.to.gov.br/naturatins/"
+    },
+    {
+     "topico_id": "hg-7",
+     "titulo": "Dinâmica populacional",
+     "texto": "A população do Tocantins formou-se de povos indígenas, colonizadores, migrantes nordestinos, goianos, mineiros, paulistas e outros fluxos. A criação do Estado, a BR-153, a expansão da fronteira agrícola e a construção de Palmas impulsionaram a urbanização e a migração. O Censo 2022 registrou cerca de 1,51 milhão de habitantes, com crescimento em torno de 9,25% desde 2010 e forte urbanização.",
+     "pontos": [
+      "População (Censo 2022): 1.511.460 habitantes; 139 municípios; densidade demográfica baixa (cerca de 5,45 hab/km²).",
+      "Urbanização: Palmas, Araguaína, Gurupi e Paraíso concentram população e serviços; o interior mantém forte vínculo rural.",
+      "Migração: atração de trabalhadores para a agropecuária, construção de infraestrutura e serviços; êxodo rural e crescimento das cidades médias."
+     ],
+     "fonte": "IBGE — Tocantins (acesso manual)",
+     "fonte_url": "https://cidades.ibge.gov.br/brasil/to"
+    },
+    {
+     "topico_id": "hg-8",
+     "titulo": "Povos indígenas e comunidades quilombolas",
+     "texto": "O Tocantins abriga povos indígenas como Karajá, Javaé, Xerente, Apinajé, Krahô, Xambioá, Avá-Canoeiro e outros, além de comunidades quilombolas e tradicionais. A Ilha do Bananal e o entorno do Araguaia concentram terras indígenas; a proteção constitucional assegura direitos originários, posse permanente e usufruto exclusivo das riquezas do solo, dos rios e dos lagos.",
+     "pontos": [
+      "Terra Indígena: demarcação, homologação e registro; direitos originários (art. 231, CF) e consulta prévia (Convenção 169 da OIT).",
+      "Povos indígenas mantêm línguas, rituais, festas tradicionais e modos de vida ligados ao Cerrado e ao Araguaia.",
+      "Comunidades quilombolas: reconhecimento, certificação pela Fundação Cultural Palmares e direitos territoriais (art. 68 do ADCT)."
+     ],
+     "fonte": "Governo do Estado do Tocantins",
+     "fonte_url": "https://www.to.gov.br/"
+    },
+    {
+     "topico_id": "hg-9",
+     "titulo": "Matriz produtiva",
+     "texto": "A economia do Tocantins baseia-se na agropecuária, com destaque para soja, milho, arroz, algodão, feijão e pecuária de corte e leite, além do agronegócio e da fronteira agrícola do MATOPIBA (Maranhão, Tocantins, Piauí e Bahia). Também têm peso o extrativismo (capim dourado, pequi, babaçu), a indústria, o comércio, os serviços e o turismo ecológico.",
+     "pontos": [
+      "MATOPIBA: fronteira agrícola que combina Cerrado, tecnologia e logística; o Tocantins integra o grupo.",
+      "Infraestrutura: BR-153 (Belém-Brasília), Ferrovia Norte-Sul, hidrovia Araguaia-Tocantins e portos/interligações.",
+      "Desafios: escoamento da produção, agregação de valor, regularização fundiária, conflitos por terra e sustentabilidade ambiental."
+     ],
+     "fonte": "IBGE — Tocantins (acesso manual)",
+     "fonte_url": "https://cidades.ibge.gov.br/brasil/to"
+    },
+    {
+     "topico_id": "hg-10",
+     "titulo": "Matriz energética",
+     "texto": "A matriz energética do Tocantins é predominantemente renovável, com hidrelétricas (Lajeado/Luís Eduardo Magalhães, Peixe Angical, São Salvador, Cana Brava, Estreito), pequenas centrais hidrelétricas (PCHs), usinas solares e eólicas em expansão, além de biomassa. O estado é atravessado por linhas de transmissão que integram o Sistema Interligado Nacional.",
+     "pontos": [
+      "Hidrelétricas aproveitam o potencial dos rios Tocantins, Araguaia e seus afluentes; a construção de usinas gerou impactos ambientais e sociais.",
+      "Energia solar e eólica crescem no estado; o Tocantins tem alto potencial de irradiação solar.",
+      "Desafios: licenciamento ambiental, regularização de vazões, impactos sobre povos indígenas e comunidades ribeirinhas e planejamento energético."
+     ],
+     "fonte": "Governo do Estado do Tocantins",
+     "fonte_url": "https://www.to.gov.br/"
+    },
+    {
+     "topico_id": "hg-11",
+     "titulo": "Questão ambiental",
+     "texto": "As principais questões ambientais do Tocantins envolvem desmatamento, queimadas, pressão sobre recursos hídricos, expansão agropecuária, regularização fundiária, unidades de conservação e mudanças climáticas. O Cerrado é um dos biomas mais ameaçados; o estado também abriga áreas de transição amazônica e ecossistemas úmidos relevantes.",
+     "pontos": [
+      "Desmatamento e queimadas: relacionados à expansão agrícola, pecuária, pastagens e uso do fogo; o manejo integrado do fogo busca conciliar prevenção e uso controlado.",
+      "Recursos hídricos: conflitos pelo uso da água, assoreamento, irrigação e impactos de hidrelétricas.",
+      "Instrumentos de gestão: licenciamento ambiental, Zoneamento Ecológico-Econômico (ZEE), unidades de conservação, cadastro ambiental rural (CAR) e fiscalização."
+     ],
+     "fonte": "Naturatins — unidades de conservação do Tocantins",
+     "fonte_url": "https://www.to.gov.br/naturatins/"
+    },
+    {
+     "topico_id": "hg-12",
+     "titulo": "Unidades de conservação",
+     "texto": "O Tocantins possui unidades de conservação federais, estaduais e municipais, de proteção integral e de uso sustentável. Exemplos: Parque Nacional do Araguaia (Ilha do Bananal), Parque Estadual do Jalapão, APA do Jalapão, Estação Ecológica Serra Geral do Tocantins, Parque Estadual do Cantão e APA Ilha do Bananal/Cantão. O Naturatins é o órgão estadual de gestão ambiental.",
+     "pontos": [
+      "Proteção integral: preservação da natureza, uso indireto dos recursos (parques, estações ecológicas, reservas biológicas). Uso sustentável: exploração racional (APAs, florestas nacionais, reservas extrativistas).",
+      "O Jalapão combina turismo ecológico, comunidades tradicionais (capim dourado) e conservação; o Cantão protege a transição entre Cerrado e Amazônia.",
+      "Unidades de conservação exigem plano de manejo, Conselho gestor e fiscalização; o SNUC (Lei 9.985/2000) rege o sistema."
+     ],
+     "fonte": "Naturatins — unidades de conservação do Tocantins",
+     "fonte_url": "https://www.to.gov.br/naturatins/"
+    },
+    {
+     "topico_id": "hg-13",
+     "titulo": "Atualidades (economia, política e desenvolvimento)",
+     "texto": "Atualidades do Tocantins envolvem agronegócio, logística, energia, meio ambiente, direitos indígenas e quilombolas, segurança pública, economia e políticas públicas. Para a prova, acompanhe fontes oficiais (Governo do TO, IBGE, ALETO, Naturatins) e evite opiniões sem base factual. A atualidade é cobrada como contexto para interpretar fatos sociais, econômicos e ambientais.",
+     "pontos": [
+      "Temas recorrentes: MATOPIBA, Ferrovia Norte-Sul, hidrovia, hidrelétricas, queimadas, turismo no Jalapão, povos indígenas e comunidades tradicionais.",
+      "Segurança pública: integração entre polícias, tecnologia, direitos humanos e políticas de prevenção à violência.",
+      "Economia: crescimento do agronegócio, serviços, comércio e indústria; desafios de infraestrutura e desigualdade regional."
+     ],
+     "fonte": "Governo do Estado do Tocantins",
+     "fonte_url": "https://www.to.gov.br/"
+    }
+   ]
+  }
+ ]
+}

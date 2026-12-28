@@ -1,0 +1,22 @@
+[
+ {
+  "grupo": 1,
+  "numero": 4,
+  "secao": "PC-MA 2026 — Delegado (prova análoga)",
+  "disciplina_pcto": "Informática",
+  "assunto_pcto": "Legislação aplicada",
+  "subtopico_pcto": "Marco Civil da Internet — guarda de registros de conexão e de acesso",
+  "escopo": "analogo",
+  "justificativa_classificacao": "PC-MA 2026 Delegado — mesma banca e mesmo evento da prova PC-MA 2026 Oficial Investigador; questão A–E sobre Marco Civil da Internet, conteúdo expresso no item 19.2 (Informática, tópico 12) do edital PCTO. Gabarito oficial definitivo (Q4 = D).",
+  "comando": "Uma operadora de telecomunicações, ao fornecer a um cliente acesso à Internet por meio de conexão de fibra óptica residencial, atua como provedora de conexão. Já um aplicativo de mensagens instantâneas, ao permitir que esse mesmo usuário troque mensagens pela Internet, atua como provedor de aplicações de Internet. Com base nessa distinção e no Marco Civil da Internet, assinale a opção correta.",
+  "opcoes": {
+   "A": "As operadoras de telecomunicações e os provedores dos aplicativos de mensagens instantâneas estão dispensados de guardar qualquer registro, cabendo essa obrigação à autoridade policial que o requisitar.",
+   "B": "As operadoras de telecomunicações devem manter os registros de conexão sob sigilo pelo prazo de 2 anos, e os provedores dos aplicativos de mensagens instantâneas devem manter os registros de acesso sob sigilo pelo prazo de 1 ano.",
+   "C": "As operadoras de telecomunicações devem manter os registros de conexão, em ambiente controlado e de segurança, pelo prazo de 1 ano, e os provedores dos aplicativos de mensagens instantâneas devem manter os registros de acesso, sob sigilo, pelo mesmo prazo.",
+   "D": "As operadoras de telecomunicações devem manter os registros de conexão sob sigilo, em ambiente controlado e de segurança, pelo prazo de 1 ano, e os provedores dos aplicativos de mensagens instantâneas devem manter os registros de acesso, nessas mesmas condições, pelo prazo de 6 meses.",
+   "E": "As operadoras de telecomunicações devem manter os registros de conexão, em ambiente controlado e de segurança, pelo prazo de 6 meses, e os provedores dos aplicativos de mensagens instantâneas devem manter os registros de acesso, nessas mesmas condições, pelo prazo de 1 ano."
+  },
+  "gabarito": "D",
+  "parse_ok": true
+ }
+]

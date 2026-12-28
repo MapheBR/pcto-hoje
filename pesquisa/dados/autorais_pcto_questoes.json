@@ -1,0 +1,482 @@
+[
+  {
+    "grupo": 0,
+    "numero": 1,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei Federal 14.735/2023 — LONPC",
+    "subtopico_pcto": "Direção das polícias civis",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "De acordo com a Lei nº 14.735/2023 (Lei Orgânica Nacional das Polícias Civis), as polícias civis são dirigidas por:",
+    "opcoes": {
+      "A": "delegado de polícia em atividade e de classe mais elevada, nomeado pelos governadores dos Estados e do Distrito Federal",
+      "B": "oficial investigador de polícia mais antigo da carreira, eleito pelos seus pares",
+      "C": "secretário de segurança pública do respectivo ente federativo",
+      "D": "corregedor-geral da polícia civil, indicado pelo Ministério Público",
+      "E": "chefe de polícia civil escolhido pelo Conselho Nacional de Justiça"
+    },
+    "gabarito": "A",
+    "comentario": "Lei 14.735/2023, art. 1º: as polícias civis são dirigidas por delegado de polícia em atividade e de classe mais elevada nomeado pelos governadores dos Estados e do Distrito Federal."
+  },
+  {
+    "grupo": 0,
+    "numero": 2,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei Federal 14.735/2023 — LONPC",
+    "subtopico_pcto": "Princípios institucionais básicos",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Entre os princípios institucionais básicos da polícia civil previstos na Lei nº 14.735/2023 está:",
+    "opcoes": {
+      "A": "a busca da verdade real e o livre convencimento técnico-jurídico do delegado de polícia",
+      "B": "a subordinação funcional do delegado de polícia ao Ministério Público",
+      "C": "a publicidade irrestrita de todas as diligências investigativas",
+      "D": "a vedação à participação e à interação comunitária",
+      "E": "a prevalência da hierarquia sobre a legalidade, ainda que contrária à lei"
+    },
+    "gabarito": "A",
+    "comentario": "Lei 14.735/2023, art. 4º, VII e VIII: são princípios institucionais básicos, entre outros, a busca da verdade real e o livre convencimento técnico-jurídico do delegado de polícia."
+  },
+  {
+    "grupo": 0,
+    "numero": 3,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei Federal 14.735/2023 — LONPC",
+    "subtopico_pcto": "Requisito do cargo de oficial investigador",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Para ingresso no cargo de oficial investigador de polícia, a Lei nº 14.735/2023 exige:",
+    "opcoes": {
+      "A": "curso de bacharelado em Direito e 3 anos de atividade jurídica",
+      "B": "diploma de ensino superior completo, em nível de graduação, em qualquer área reconhecido pelo Ministério da Educação",
+      "C": "apenas ensino médio completo e CNH categoria B",
+      "D": "diploma de graduação em área específica definida em edital, vedada qualquer outra formação",
+      "E": "aprovação em concurso de títulos, dispensado o concurso de provas"
+    },
+    "gabarito": "B",
+    "comentario": "Lei 14.735/2023, art. 20, § 1º: para oficial investigador de polícia exige-se diploma de ensino superior completo, em nível de graduação, em qualquer área, reconhecido pelo MEC."
+  },
+  {
+    "grupo": 0,
+    "numero": 4,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei Federal 14.735/2023 — LONPC",
+    "subtopico_pcto": "Atribuições do oficial investigador",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Sobre as atribuições do oficial investigador de polícia, a Lei nº 14.735/2023 estabelece que ele exerce atribuições apuratórias, cartorárias, procedimentais, de obtenção de dados, de operações de inteligência e de execução de ações investigativas:",
+    "opcoes": {
+      "A": "com independência absoluta em relação ao delegado de polícia",
+      "B": "sob determinação ou coordenação do delegado de polícia, assegurada atuação técnica e científica nos limites de suas atribuições",
+      "C": "somente após autorização judicial caso a caso para qualquer diligência",
+      "D": "exclusivamente em substituição ao delegado de polícia",
+      "E": "apenas em investigações de crimes cibernéticos"
+    },
+    "gabarito": "B",
+    "comentario": "Lei 14.735/2023, art. 27: o oficial investigador exerce tais atribuições sob determinação ou coordenação do delegado de polícia, assegurada atuação técnica e científica nos limites de suas atribuições."
+  },
+  {
+    "grupo": 0,
+    "numero": 5,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei Federal 14.735/2023 — LONPC",
+    "subtopico_pcto": "Laudo investigativo e peças procedimentais",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Segundo a Lei nº 14.735/2023, o laudo investigativo e as demais peças procedimentais elaborados pelo oficial investigador de polícia devem ser encaminhados:",
+    "opcoes": {
+      "A": "diretamente ao juiz da causa",
+      "B": "diretamente ao Ministério Público",
+      "C": "ao delegado de polícia para apreciação",
+      "D": "ao corregedor-geral, para homologação",
+      "E": "à autoridade administrativa do Sistema Único de Segurança Pública"
+    },
+    "gabarito": "C",
+    "comentario": "Lei 14.735/2023, art. 27, parágrafo único: os laudos e peças procedimentais devem ser encaminhados ao delegado de polícia para apreciação."
+  },
+  {
+    "grupo": 0,
+    "numero": 6,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei Estadual 4.653/2025 — adaptação à LONPC",
+    "subtopico_pcto": "Extinção de cargos e aproveitamento",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "A Lei Estadual nº 4.653/2025, ao adaptar o Tocantins à LONPC, extinguiu os cargos de agente de polícia e escrivão de polícia e determinou que seus atuais ocupantes:",
+    "opcoes": {
+      "A": "fossem exonerados automaticamente",
+      "B": "fossem aproveitados no cargo de oficial investigador de polícia, mantidas as respectivas classes e referências",
+      "C": "migrassem obrigatoriamente para o cargo de perito oficial",
+      "D": "retornassem ao cargo de origem na administração geral",
+      "E": "permanecessem nos cargos extintos até a aposentadoria, sem aproveitamento"
+    },
+    "gabarito": "B",
+    "comentario": "Lei Estadual 4.653/2025, art. 2º, § 1º: os atuais ocupantes dos cargos extintos são aproveitados no cargo de oficial investigador de polícia, mantidas as respectivas classes e referências."
+  },
+  {
+    "grupo": 0,
+    "numero": 7,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei Estadual 4.653/2025 — adaptação à LONPC",
+    "subtopico_pcto": "Aposentados e pensionistas",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Em relação aos policiais civis aposentados e aos pensionistas vinculados aos cargos extintos pela Lei Estadual nº 4.653/2025, a lei assegura:",
+    "opcoes": {
+      "A": "perda da paridade remuneratória",
+      "B": "preservação dos direitos previdenciários, com paridade com o cargo de oficial investigador de polícia",
+      "C": "migração obrigatória para o cargo de delegado de polícia",
+      "D": "extinção dos proventos",
+      "E": "apenas a manutenção do nome antigo do cargo, sem paridade"
+    },
+    "gabarito": "B",
+    "comentario": "Lei Estadual 4.653/2025, art. 2º, §§ 2º e 3º: ficam preservados os direitos previdenciários, com paridade com o cargo de oficial investigador de polícia, renomeando-se a nomenclatura do cargo dos aposentados."
+  },
+  {
+    "grupo": 0,
+    "numero": 8,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei Estadual 3.461/2019 — Estatuto dos Servidores da Polícia Civil do TO",
+    "subtopico_pcto": "Cargos efetivos da Polícia Civil do TO",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Assinale a alternativa que apresenta cargo de provimento efetivo previsto no art. 2º do Estatuto dos Servidores da Polícia Civil do Tocantins (Lei nº 3.461/2019), com a redação dada pela Lei nº 4.653/2025:",
+    "opcoes": {
+      "A": "Escrivão de polícia",
+      "B": "Agente de polícia",
+      "C": "Oficial investigador de polícia",
+      "D": "Técnico administrativo do tribunal",
+      "E": "Delegado de polícia militar"
+    },
+    "gabarito": "C",
+    "comentario": "Após a Lei 4.653/2025, o art. 2º da Lei 3.461/2019 prevê, entre outros, o oficial investigador de polícia; os cargos de agente de polícia e escrivão de polícia foram extintos."
+  },
+  {
+    "grupo": 0,
+    "numero": 9,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei Estadual 3.461/2019 — Estatuto dos Servidores da Polícia Civil do TO",
+    "subtopico_pcto": "Hierarquia na Polícia Civil do TO",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "De acordo com a Lei Estadual nº 3.461/2019, a respeito da hierarquia na Polícia Civil do Tocantins, assinale a opção correta:",
+    "opcoes": {
+      "A": "Entre policiais da mesma categoria, o mais moderno precede o mais antigo.",
+      "B": "A hierarquia do cargo prevalece sempre sobre a hierarquia da função.",
+      "C": "A classe superior tem precedência hierárquica sobre a classe inferior e, entre policiais da mesma categoria, o mais antigo precede o mais moderno.",
+      "D": "A hierarquia administrativa afasta a autonomia funcional prevista em lei.",
+      "E": "Nos trabalhos de equipe, os servidores técnico-científicos nunca se subordinam à autoridade policial competente."
+    },
+    "gabarito": "C",
+    "comentario": "Lei 3.461/2019, art. 4º: a classe superior tem precedência sobre a inferior e, na mesma categoria, o mais antigo precede o mais moderno; a hierarquia da função prevalece sobre a do cargo e não afasta a autonomia funcional prevista em lei."
+  },
+  {
+    "grupo": 0,
+    "numero": 10,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei Estadual 3.461/2019 — Estatuto dos Servidores da Polícia Civil do TO",
+    "subtopico_pcto": "Exercício de cargo de natureza policial civil",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Segundo o Estatuto dos Servidores da Polícia Civil do Tocantins (Lei nº 3.461/2019), com as alterações da Lei nº 4.653/2025, o exercício de cargo de natureza policial civil é privativo:",
+    "opcoes": {
+      "A": "de qualquer servidor público estadual efetivo",
+      "B": "dos servidores que ocupam os cargos de natureza policial civil previstos nos incisos I a V do art. 2º",
+      "C": "apenas dos delegados e peritos oficiais",
+      "D": "de servidores comissionados indicados pelo Secretário de Segurança Pública",
+      "E": "dos bombeiros e policiais militares cedidos ao Estado"
+    },
+    "gabarito": "B",
+    "comentario": "Lei 3.461/2019, art. 3º (com redação da Lei 4.653/2025): o exercício de cargo de natureza policial civil é privativo dos servidores dos incisos I a V do art. 2º (delegado, oficial investigador, agente de necrotomia, papiloscopista e perito oficial)."
+  },
+  {
+    "grupo": 0,
+    "numero": 11,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Estatística",
+    "assunto_pcto": "Estatística descritiva / análise exploratória",
+    "subtopico_pcto": "Média e mediana",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Considere a amostra 4, 6, 8, 10 e 12. A média aritmética e a mediana são, respectivamente:",
+    "opcoes": {
+      "A": "8 e 8",
+      "B": "8 e 10",
+      "C": "6 e 8",
+      "D": "10 e 8",
+      "E": "8 e 6"
+    },
+    "gabarito": "A",
+    "comentario": "Média = (4+6+8+10+12)/5 = 40/5 = 8. Com os dados ordenados, a mediana é o valor central (3º de 5): 8."
+  },
+  {
+    "grupo": 0,
+    "numero": 12,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Estatística",
+    "assunto_pcto": "Estatística descritiva / análise exploratória",
+    "subtopico_pcto": "Variância populacional",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Considere a população formada pelos valores 2, 4 e 6. A variância populacional é igual a:",
+    "opcoes": {
+      "A": "2",
+      "B": "8/3",
+      "C": "4",
+      "D": "8",
+      "E": "16/3"
+    },
+    "gabarito": "B",
+    "comentario": "Média = (2+4+6)/3 = 4. Desvios ao quadrado: (2−4)² + (4−4)² + (6−4)² = 4 + 0 + 4 = 8. Variância populacional = 8/3 ≈ 2,67."
+  },
+  {
+    "grupo": 0,
+    "numero": 13,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Estatística",
+    "assunto_pcto": "Probabilidade",
+    "subtopico_pcto": "Probabilidade da soma de dois dados",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Dois dados honestos de seis faces são lançados simultaneamente. A probabilidade de a soma dos resultados ser igual a 7 é:",
+    "opcoes": {
+      "A": "1/6",
+      "B": "1/12",
+      "C": "5/36",
+      "D": "7/36",
+      "E": "1/3"
+    },
+    "gabarito": "A",
+    "comentario": "Casos favoráveis: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6 casos em 36 possíveis. P = 6/36 = 1/6."
+  },
+  {
+    "grupo": 0,
+    "numero": 14,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Estatística",
+    "assunto_pcto": "Probabilidade",
+    "subtopico_pcto": "Independência de eventos",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Sejam A e B dois eventos independentes, com P(A) = 0,5 e P(B) = 0,4. A probabilidade P(A ∩ B) é:",
+    "opcoes": {
+      "A": "0,1",
+      "B": "0,2",
+      "C": "0,4",
+      "D": "0,5",
+      "E": "0,9"
+    },
+    "gabarito": "B",
+    "comentario": "Se A e B são independentes, P(A ∩ B) = P(A) × P(B) = 0,5 × 0,4 = 0,2."
+  },
+  {
+    "grupo": 0,
+    "numero": 15,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Estatística",
+    "assunto_pcto": "Técnicas de amostragem",
+    "subtopico_pcto": "Amostragem estratificada",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Um órgão público divide os municípios em três grupos (pequeno, médio e grande porte) e sorteia separadamente uma amostra aleatória de cada grupo. Esse plano de amostragem é denominado:",
+    "opcoes": {
+      "A": "amostragem aleatória simples",
+      "B": "amostragem estratificada",
+      "C": "amostragem sistemática",
+      "D": "amostragem por conglomerados",
+      "E": "amostragem por conveniência"
+    },
+    "gabarito": "B",
+    "comentario": "A população foi dividida em estratos (grupos) e houve sorteio dentro de cada estrato: amostragem estratificada."
+  },
+  {
+    "grupo": 0,
+    "numero": 16,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Estatística",
+    "assunto_pcto": "Estatística descritiva / análise exploratória",
+    "subtopico_pcto": "Mediana de dados não ordenados",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "O conjunto de dados 3, 7, 2, 9, 5 e 8 tem mediana igual a:",
+    "opcoes": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "7,5",
+      "E": "8"
+    },
+    "gabarito": "B",
+    "comentario": "Ordenando: 2, 3, 5, 7, 8, 9. Com n = 6 (par), a mediana é a média dos dois valores centrais: (5 + 7)/2 = 6."
+  },
+  {
+    "grupo": 0,
+    "numero": 17,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Informática",
+    "assunto_pcto": "Microsoft 365 (Word, Excel, PowerPoint)",
+    "subtopico_pcto": "Função SOMA",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "No Microsoft Excel, a fórmula que soma corretamente todos os valores do intervalo A1:A10 é:",
+    "opcoes": {
+      "A": "=SOMA(A1:A10)",
+      "B": "=SOMA(A1;A10)",
+      "C": "=TOTAL(A1:A10)",
+      "D": "=SOMA(A1#A10)",
+      "E": "=MÉDIA(A1:A10)"
+    },
+    "gabarito": "A",
+    "comentario": "No Excel em português, =SOMA(A1:A10) soma o intervalo; =SOMA(A1;A10) somaria apenas as células A1 e A10; MÉDIA calcula a média."
+  },
+  {
+    "grupo": 0,
+    "numero": 18,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Informática",
+    "assunto_pcto": "Microsoft 365 (Word, Excel, PowerPoint)",
+    "subtopico_pcto": "Referência absoluta",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "No Excel, ao copiar uma fórmula que contém a referência $A$1 para outra célula, essa referência:",
+    "opcoes": {
+      "A": "permanece apontando para a célula A1",
+      "B": "passa a apontar para A2",
+      "C": "passa a apontar para B1",
+      "D": "é convertida em texto",
+      "E": "gera erro de fórmula"
+    },
+    "gabarito": "A",
+    "comentario": "O cifrão fixa coluna e linha ($A$1 = referência absoluta); ao copiar a fórmula, ela continua apontando para A1."
+  },
+  {
+    "grupo": 0,
+    "numero": 19,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Informática",
+    "assunto_pcto": "Redes e Internet — conceitos",
+    "subtopico_pcto": "IPv6",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Um endereço IPv6 é formado por quantos bits?",
+    "opcoes": {
+      "A": "32",
+      "B": "64",
+      "C": "128",
+      "D": "256",
+      "E": "48"
+    },
+    "gabarito": "C",
+    "comentario": "IPv4 tem 32 bits; IPv6 tem 128 bits, permitindo um espaço de endereçamento muito maior."
+  },
+  {
+    "grupo": 0,
+    "numero": 20,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Informática",
+    "assunto_pcto": "Redes/Internet aplicadas à investigação",
+    "subtopico_pcto": "Porta do HTTPS",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "O protocolo HTTPS utiliza, por padrão, a porta:",
+    "opcoes": {
+      "A": "21",
+      "B": "25",
+      "C": "80",
+      "D": "443",
+      "E": "110"
+    },
+    "gabarito": "D",
+    "comentario": "HTTPS usa por padrão a porta 443 (HTTP usa 80; FTP, 21; SMTP, 25; POP3, 110)."
+  },
+  {
+    "grupo": 0,
+    "numero": 21,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Informática",
+    "assunto_pcto": "Legislação aplicada",
+    "subtopico_pcto": "Controlador e operador",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "De acordo com a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018), o agente que toma as decisões referentes ao tratamento de dados pessoais é denominado:",
+    "opcoes": {
+      "A": "operador",
+      "B": "controlador",
+      "C": "encarregado",
+      "D": "titular",
+      "E": "terceiro"
+    },
+    "gabarito": "B",
+    "comentario": "LGPD, art. 5º: controlador é a pessoa natural ou jurídica a quem competem as decisões referentes ao tratamento de dados pessoais; operador realiza o tratamento em nome do controlador."
+  },
+  {
+    "grupo": 0,
+    "numero": 22,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Informática",
+    "assunto_pcto": "Segurança da informação",
+    "subtopico_pcto": "Função hash",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "Em segurança da informação, uma função hash criptográfica é utilizada principalmente para:",
+    "opcoes": {
+      "A": "criptografar o conteúdo e permitir sua reversão com chave privada",
+      "B": "gerar um resumo de tamanho fixo que auxilia na verificação da integridade dos dados",
+      "C": "substituir o uso de senhas em todos os sistemas",
+      "D": "garantir o anonimato absoluto do usuário",
+      "E": "aumentar a velocidade da conexão"
+    },
+    "gabarito": "B",
+    "comentario": "A função hash produz um resumo (digest) de tamanho fixo; qualquer alteração no dado tende a mudar o hash, servindo à verificação de integridade (ex.: SHA-256). Não é criptografia reversível."
+  },
+  {
+    "grupo": 0,
+    "numero": 23,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Informática",
+    "assunto_pcto": "Legislação aplicada",
+    "subtopico_pcto": "Neutralidade de rede",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "A Lei nº 12.965/2014 (Marco Civil da Internet) estabelece como princípio a neutralidade de rede, que significa:",
+    "opcoes": {
+      "A": "tratamento isonômico dos pacotes de dados, sem distinção por conteúdo, origem, destino ou serviço",
+      "B": "bloqueio de qualquer tráfego criptografado",
+      "C": "priorização de conteúdos pagos em detrimento dos demais",
+      "D": "armazenamento obrigatório de todos os dados em servidores estrangeiros",
+      "E": "proibição de guarda de registros de conexão"
+    },
+    "gabarito": "A",
+    "comentario": "Marco Civil, art. 9º: a neutralidade de rede exige tratamento isonômico dos pacotes de dados, sem distinção em razão de conteúdo, origem, destino, serviço ou terminal, ressalvadas as hipóteses técnicas previstas."
+  },
+  {
+    "grupo": 0,
+    "numero": 24,
+    "secao": "Autoral PCTO",
+    "disciplina_pcto": "Informática",
+    "assunto_pcto": "Crimes cibernéticos e fraudes",
+    "subtopico_pcto": "Phishing",
+    "escopo": "autoral",
+    "justificativa_classificacao": "Questão autoral PCTO — elaborada pela equipe; NÃO é questão oficial do Cebraspe. Gabarito comentado.",
+    "comando": "A prática de enviar mensagens que simulam comunicações legítimas de bancos ou órgãos públicos para induzir o usuário a informar dados pessoais e senhas é conhecida como:",
+    "opcoes": {
+      "A": "phishing",
+      "B": "ransomware",
+      "C": "worm",
+      "D": "firewall",
+      "E": "backup"
+    },
+    "gabarito": "A",
+    "comentario": "Phishing é a fraude que usa mensagens falsas (e-mails, SMS, sites) imitando instituições confiáveis para capturar dados; ransomware sequestra dados mediante criptografia; worm é um malware autorreplicante."
+  }
+]

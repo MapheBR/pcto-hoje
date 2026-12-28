@@ -1,0 +1,26 @@
+material,url,status_http,content_type,titulo,verificado_em,situacao
+Planalto — legislação,https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm,200,text/html,Constituição,28/12/2026,OK
+ALETO — Assembleia Legislativa do TO,https://www.al.to.leg.br/,200,text/html;charset=UTF-8,Assembleia Legislativa do Estado do Tocantins,28/12/2026,OK
+ALETO — Lei 4.653/2025 (PDF),https://www.al.to.leg.br/arquivos/lei_4653-2025_74383.PDF,200,application/pdf,(PDF binário) 333604 bytes,28/12/2026,OK
+Cebraspe — portal,https://www.cebraspe.org.br/,200,text/html,Cebraspe | O melhor em avaliaÃ§Ãµes e seleÃ§Ãµes de pessoas,28/12/2026,OK
+Cebraspe — evento PC TO 26 Oficial,https://www.cebraspe.org.br/concursos/pc_to_26_oficial,200,text/html,Cebraspe | O melhor em avaliaÃ§Ã£o de pessoas,28/12/2026,OK
+Cebraspe — evento PC MA 26 Investigador,https://www.cebraspe.org.br/concursos/pc_ma_26_investigador,200,text/html,Cebraspe | O melhor em avaliaÃ§Ã£o de pessoas,28/12/2026,OK
+Governo do Tocantins,https://www.to.gov.br/,200,text/html; charset=utf-8,Governo do Tocantins,28/12/2026,OK
+DOE-TO,https://doe.to.gov.br/,403,text/html,403 Forbidden,28/12/2026,HTTP 403
+IBGE,https://www.ibge.gov.br/,403,text/html; charset=UTF-8,Just a moment...,28/12/2026,HTTP 403
+IBGE — Cidades e Estados (TO),https://www.ibge.gov.br/cidades-e-estados/to.html,403,text/html; charset=UTF-8,Just a moment...,28/12/2026,HTTP 403
+Instituto Natureza do Tocantins (Naturatins),https://naturatins.to.gov.br/,200,text/html; charset=utf-8,Instituto Natureza do Tocantins - NATURATINS-TO,28/12/2026,OK
+IPHAN,https://www.gov.br/iphan/pt-br,200,text/html; charset=utf-8,Instituto do Patrimônio Histórico e Artístico Nacional (Iphan),28/12/2026,OK
+Conselho Federal de Contabilidade (CFC),https://cfc.org.br/,200,text/html; charset=UTF-8,::Conselho Federal de Contabilidade:: |,28/12/2026,OK
+Banco Central do Brasil,https://www.bcb.gov.br/,200,text/html,Banco Central do Brasil,28/12/2026,OK
+ANPD — Autoridade Nacional de Proteção de Dados,https://www.gov.br/anpd/pt-br,200,text/html; charset=utf-8,Agência Nacional de Proteção de Dados - Inicial,28/12/2026,OK
+NIC.br,https://www.nic.br/,200,text/html,NIC.br - N&uacute;cleo de Informa&ccedil;&atilde;o e Coordena&ccedil;&atilde;o do Ponto BR - InÃ­cio,28/12/2026,OK
+CGI.br,https://www.cgi.br/,200,text/html,CGI.br,28/12/2026,OK
+MDHC — Ministério dos Direitos Humanos e da Cidadania,https://www.gov.br/mdh/pt-br,200,text/html;charset=utf-8,MDH — Ministério dos Direitos Humanos e da Cidadania,28/12/2026,OK
+Conselho Federal de Psicologia (CFP),https://site.cfp.org.br/,200,text/html; charset=UTF-8,"Conselho Federal de Psicologia - Autarquia que regulamenta, orienta, fiscaliza e disciplina a profissão. Zela por princípios ético",28/12/2026,OK
+Escola Virtual de Governo (ENAP),https://www.gov.br/escolavirtual/pt-br,404,text/html;charset=utf-8,,28/12/2026,HTTP 404
+Qconcursos,https://www.qconcursos.com/,403,text/html; charset=UTF-8,Just a moment...,28/12/2026,HTTP 403
+Tec Concursos,https://www.tecconcursos.com.br/,200,text/html;charset=UTF-8,Tec Concursos | As Melhores Questões de Concursos Públicos!,28/12/2026,OK
+Gran Cursos Online,https://www.grancursosonline.com.br/,200,text/html; charset=UTF-8,Gran Cursos Online: Líder em Aprovação em Concursos | Gran,28/12/2026,OK
+Estratégia Concursos,https://www.estrategiaconcursos.com.br/,200,text/html;charset=utf-8,Cursos para Concursos | Estratégia Concursos,28/12/2026,OK
+Manual de Redação da Presidência da República (Planalto),https://www.gov.br/planalto/pt-br/assessoria-de-imprensa/publicacoes/manual-de-redacao-da-presidencia-da-republica,404,text/html;charset=utf-8,Planalto,28/12/2026,HTTP 404

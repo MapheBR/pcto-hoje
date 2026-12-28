@@ -1,0 +1,44 @@
+em meios de pagamento eletrônicos. 6.3 Conteúdo sintético ( deepfake): conceitos e identificação básica. 7 
+Preservação de evidências digitais. 7.1 Conceito de evidência digital e noções de metadados. 7.2 
+Procedimentos iniciais de identificação, isolamento e preservação de dispositivos eletrônicos na investigação 
+policial. 7.3 Noções de integridade digital (função hash) e cadeia de custódia aplicada aos vestígios digitais. 8 
+Dispositivos móveis. 8.1 Conceitos básicos de IMEI, SIM, eSIM e Estações Rádio Base (ERB). 8.2 Noções de 
+geolocalização, aplicativos de mensagens e cópias de segurança em nuvem. 9 Investigação em fontes abertas 
+(OSINT). 9.1 Operadores avançados de busca, pesquisa em redes sociais, verificação básica de imagens e 
+procedimentos de preservação de conteúdo publicad o na Internet. 10 Dados e inteligência artificial. 10.1 
+Noções de dados estruturados e não estruturados. 10.2 Noções básicas de bancos de dados, cruzamento de 
+informações e análise de vínculos. 10.3 Inteligência artificial generativa: conceitos básicos, ap licações na 
+rotina administrativa e investigativa, limitações e riscos relacionados ao sigilo e à segurança da informação. 
+11 Noções básicas de criptoativos. 11.1 Conceitos introdutórios de blockchain, carteiras digitais ( wallets), 
+chaves pública e privada, rastreabilidade básica de transações e atuação de corretoras (exchanges) no auxílio 
+à investigação policial. 12 Legislação aplicada à tecnologia e investigação digital. 12.1 Marco Civil da Internet 
+(Lei nº 12.965/2014 e Decreto nº 8.771/2016). 12.2 Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 
+13.709/2018): conceitos básicos e hipóteses de tratamento para fins de segurança pública e investigação 
+penal. 12.3 Lei nº 12.737/2012 (delitos informáticos). 12.4 Convenção sobre o Crime Cibernético — 
+Convenção de Budapeste (Decreto nº 11.491/2023). 
+LEGISLAÇÃO ESPECIAL: 1 Lei nº 3.461/2019 (Dispõe sobre o Estatuto dos Servidores da Polícia Civil do Estado 
+do Tocantins. 2 Lei nº 14.735/2023  (Institui a Lei Orgânica Nacional das Polícias Civis, dispõe sobre suas 
+normas gerais de funcionamento e dá outras providências). 3 Lei estadual nº 4.653/2025  (adaptação à Lei 
+Orgânica Nacional das Polícias Civis). 
+LÍNGUA PORTUGUESA: 1 Compreensão e interpretação de textos de gêneros variados. 2 Reconhecimento 
+de tipos e gêneros textua is. 3 Domínio da ortografia oficial. 4 Domínio dos mecanismos de coesão textual. 
+4.1 Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos 
+de sequenciação textual. 4.2 Emprego de tempos e modos verbais. 5 Domí nio da estrutura morfossintática 
+do período. 5.1 Emprego das classes de palavras. 5.2 Relações de coordenação entre orações e entre termos 
+da oração. 5.3 Relações de subordinação entre orações e entre termos da oração. 5.4 Emprego dos sinais de 
+pontuação. 5.5 Concordância verbal e nominal. 5.6 Regência verbal e nominal. 5.7 Emprego do sinal indicativo 
+de crase. 5.8 Colocação dos pronomes átonos. 6 Reescrita de frases e parágrafos do texto. 6.1 Significação 
+das palavras. 6.2 Substituição de palavras ou de trechos de texto. 6.3 Reorganização da estrutura de orações 
+e de períodos do texto. 6.4 Reescrita de textos de diferentes gêneros e níveis de formalidade. 7 
+Correspondência oficial (conforme Manual de Redação da Presidência da República). 7.1 Aspectos gerais  da 
+redação oficial. 7.2 Finalidade dos expedientes oficiais. 7.3 Adequação da linguagem ao tipo de documento. 
+7.4 Adequação do formato do texto ao gênero.  
+MATEMÁTICA E RACIOCÍNIO LÓGICO: 1 Conjuntos numéricos: números inteiros, racionais e reais. 2 Sistema 
+legal de medidas. 3 Razões e proporções. 3.1 Divisão proporcional. 3.2 Regras de três simples e compostas. 
+3.3 Porcentagens. 4 Equações e inequações de 1º e de 2º graus. 5 Sistemas lineares. 6 Funções e gráficos. 7 
+Princípios de contagem. 8 Progressões aritméticas e geométricas. 9 Compreensão de estruturas lógicas. 10 
+Lógica de argumentação: analogias, inferências, deduções e conclusões. 11 Lógica sentencial (ou 
+proposicional). 11.1 Proposições simples e compostas. 11.2 Tabelas-verdade. 11.3 Equivalências. 11.4 Leis de 
+De Morgan. 11.5 Diagramas lógicos. 12 Lógica de primeira ordem. 13 Princípios de contagem e probabilidade. 
+14 Operações com conjuntos. 15 Raciocínio lógico envolvendo problemas aritméticos, geométricos e 
+matriciais.

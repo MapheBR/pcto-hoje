@@ -1,0 +1,363 @@
+[
+  {
+    "grupo": 1,
+    "numero": 1,
+    "secao": "Língua Portuguesa",
+    "disciplina_pcto": "Língua Portuguesa",
+    "assunto_pcto": "Compreensão e interpretação de textos",
+    "subtopico_pcto": "Ideias do texto (conhecimento científico x pseudocientífico)",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas (A–D) — formato diferente do PCTO (A–E)",
+    "comando": "Infere-se das ideias do texto 1A1-I que uma diferença entre \nconhecimento pseudocientífico e conhecimento científico reside \nno fato de este último ser",
+    "opcoes": {
+      "A": "contrário ao ceticismo.",
+      "B": "incontestável.",
+      "C": "estruturado metodologicamente.",
+      "D": "respaldado por evidências."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 2,
+    "secao": "Língua Portuguesa",
+    "disciplina_pcto": "Língua Portuguesa",
+    "assunto_pcto": "Compreensão e interpretação de textos",
+    "subtopico_pcto": "Julgamento de itens sobre sentidos do texto",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Julgue os itens a seguir, acerca dos sentidos veiculados no \ntexto 1A1-I. \nI \nO autor defende que as pessoas leigas tenham acesso à \nmetodologia de produção do conhecimento científico em vez \nde apenas memorizarem seus conteúdos. \nII Depreende-se do texto que o conhecimento científico \nproporciona benefícios para a humanidade porque, entre \noutras razões, fornece verdades absolutas sobre o universo. \nIII Infere-se do texto que admirar a ciência relaciona-se à \ncompreensão dos princípios do conhecimento científico. \nAssinale a opção correta.",
+    "opcoes": {
+      "A": "Apenas os itens I e II estão certos.",
+      "B": "Apenas os itens I e III estão certos.",
+      "C": "Apenas os itens II e III estão certos.",
+      "D": "Todos os itens estão certos."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 3,
+    "secao": "Língua Portuguesa",
+    "disciplina_pcto": "Língua Portuguesa",
+    "assunto_pcto": "Coesão textual",
+    "subtopico_pcto": "Referenciação pronominal",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Com base nas relações de coesão estabelecidas no primeiro \nparágrafo do texto 1A1-I, é correto afirmar que a forma \npronominal",
+    "opcoes": {
+      "A": "“ela” (segundo período) retoma “uma coleção de argumentos” \n(segundo período).",
+      "B": "“isso” (último período) retoma “aplicação do método” \n(penúltimo período).",
+      "C": "“eles” (terceiro período) retoma “defensores” (terceiro período).",
+      "D": "“la”, em “criticá-la” (terceiro período), retoma “a matéria” \n(terceiro período)."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 4,
+    "secao": "Língua Portuguesa",
+    "disciplina_pcto": "Língua Portuguesa",
+    "assunto_pcto": "Compreensão e interpretação de textos",
+    "subtopico_pcto": "Inferência do texto",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Entende-se do texto 1A1-I que o autor duvida que",
+    "opcoes": {
+      "A": "as crianças e os adolescentes admirem a ciência.",
+      "B": "as predições astrológicas sejam válidas para explicar a realidade.",
+      "C": "a população em geral possa compreender os princípios do \nfuncionamento da ciência.",
+      "D": "as pessoas tenham a capacidade de julgar com maior relatividade \nas próprias crenças."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 5,
+    "secao": "Língua Portuguesa",
+    "disciplina_pcto": "Língua Portuguesa",
+    "assunto_pcto": "Morfossintaxe",
+    "subtopico_pcto": "Colocação dos pronomes átonos",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Cada uma das opções a seguir apresenta um trecho do texto 1A1-I \nseguido de uma proposta de reescrita. No que diz respeito à \ncolocação dos pronomes átonos, assinale a opção em que a \nproposta de reescrita preserva a correção gramatical do texto.",
+    "opcoes": {
+      "A": "“o torna científico” (primeiro período do primeiro parágrafo): \ntorná-lo científico",
+      "B": "“Associo-me a Sagan” (penúltimo período do segundo \nparágrafo): Me associo a Sagan",
+      "C": "“criticá-la” (terceiro período do primeiro parágrafo): a criticar",
+      "D": "“nos dar ferramentas” (terceiro período do segundo parágrafo): \ndar-nos ferramentas"
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 6,
+    "secao": "Língua Portuguesa",
+    "disciplina_pcto": "Língua Portuguesa",
+    "assunto_pcto": "Morfossintaxe",
+    "subtopico_pcto": "Concordância verbal e nominal",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Assinale a opção correta acerca das relações de concordância no \ntexto 1A1-I.",
+    "opcoes": {
+      "A": "No penúltimo período do segundo parágrafo, o termo \n“permitam” concorda com “crianças” e “adolescentes”.",
+      "B": "No segundo período do primeiro parágrafo, o termo \n“articulada” concorda com “racionalmente”.",
+      "C": "No terceiro período do primeiro parágrafo, o termo \n“desqualificarem” concorda com “críticos”.",
+      "D": "No segundo período do segundo parágrafo, o termo “tratadas” \nconcorda com “crenças”."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 7,
+    "secao": "Língua Portuguesa",
+    "disciplina_pcto": "Língua Portuguesa",
+    "assunto_pcto": "Reescrita de frases e parágrafos",
+    "subtopico_pcto": "Substituição de vocábulo sem alteração de sentido",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Sem alteração dos sentidos e da correção gramatical do texto 1A1-\nI, o vocábulo “como” (segundo período do primeiro parágrafo) \npoderia ser substituído pela expressão",
+    "opcoes": {
+      "A": "por exemplo, seguida de vírgula.",
+      "B": "pelo.",
+      "C": "de acordo com.",
+      "D": "devido."
+    },
+    "gabarito": "A",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 8,
+    "secao": "Língua Portuguesa",
+    "disciplina_pcto": "Língua Portuguesa",
+    "assunto_pcto": "Reescrita de frases e parágrafos",
+    "subtopico_pcto": "Reescrita com correção gramatical",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Assinale a opção em que a proposta de reescrita do último \nperíodo do primeiro parágrafo do texto 1A1-I mantém a correção \ngramatical do texto.",
+    "opcoes": {
+      "A": "É claro que acrescida a isso está a robusta falta de evidências \npara sustentar que possam haver nas predições astrológicas \nexplicações válidas para a realidade.",
+      "B": "É claro que junto a isso está a robusta falta de evidências para \nsustentar que as predições astrológicas podem, de algum \nmodo, ser válidas para explicar a realidade.",
+      "C": "É claro que agregado a isso está a robusta falta de evidências \npara sustentar que as predições astrológicas valhem algo para \nexplicar a realidade.",
+      "D": "É claro que acrescida a isso está a robusta falta de evidências \npara sustentar que as predições astrológicas tem alguma \nserventia para explicarem a realidade."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 9,
+    "secao": "Língua Portuguesa",
+    "disciplina_pcto": "Língua Portuguesa",
+    "assunto_pcto": "Compreensão e interpretação de textos",
+    "subtopico_pcto": "Sentido de vocábulo no contexto",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "No segundo parágrafo do texto 1A1-I, o vocábulo “ceticismo” \ntem o mesmo sentido de",
+    "opcoes": {
+      "A": "cinismo.",
+      "B": "racionalidade.",
+      "C": "incredulidade.",
+      "D": "realismo."
+    },
+    "gabarito": "C",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 10,
+    "secao": "Língua Portuguesa",
+    "disciplina_pcto": "Língua Portuguesa",
+    "assunto_pcto": "Correspondência oficial",
+    "subtopico_pcto": "Manual de Redação da Presidência da República — jargão burocrático",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "De acordo com o Manual de Redação da Presidência da \nRepública, nos atos e nas comunicações oficiais, o jargão \nburocrático deve ser",
+    "opcoes": {
+      "A": "evitado, pois sua compreensão pelo destinatário sempre será \nlimitada.",
+      "B": "evitado, pois admite vícios de linguagem incompatíveis com \na norma padrão.",
+      "C": "aplicado, pois reflete uma tradição consagrada no emprego de \ncertas expressões.",
+      "D": "aplicado, pois se vincula à necessidade de uniformidade nas \ncomunicações. \nFísica"
+    },
+    "gabarito": "A",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 42,
+    "secao": "Matemática",
+    "disciplina_pcto": "Matemática e Raciocínio Lógico",
+    "assunto_pcto": "Razões e proporções",
+    "subtopico_pcto": "Crescimento de área de incêndio (proporção/regra de três)",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Em determinada área florestal, durante o período de seca, \num incêndio florestal que acometia inicialmente uma área de \n10 m2 levou 4 horas para atingir uma área de 100 m2. \nCom base na situação hipotética apresentada e considerando que \na área afetada pelo incêndio cresça de maneira exponencial, o \ntempo para que o incêndio chegue a 300 m2, em horas, será \nnumericamente igual a",
+    "opcoes": {
+      "A": "log10(81) + 8.",
+      "B": "12.",
+      "C": "log10(3) + 1.",
+      "D": "log10(81) + 4."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 43,
+    "secao": "Matemática",
+    "disciplina_pcto": "Matemática e Raciocínio Lógico",
+    "assunto_pcto": "Princípios de contagem",
+    "subtopico_pcto": "Combinação de equipes",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Considere que em certo quartel haja sete soldados e cinco cabos \ndisponíveis. A quantidade de equipes diferentes de seis pessoas, \ncom três cabos e três soldados, que podem ser formadas a partir \ndos militares disponíveis nesse quartel é igual a",
+    "opcoes": {
+      "A": "350.",
+      "B": "665.280.",
+      "C": "924.",
+      "D": "2.520."
+    },
+    "gabarito": "A",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 44,
+    "secao": "Matemática",
+    "disciplina_pcto": "Matemática e Raciocínio Lógico",
+    "assunto_pcto": "Sistema legal de medidas",
+    "subtopico_pcto": "Conversão de volume (litros/m³)",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Um veículo tanque autobomba é capaz de armazenar 5 mil litros \nde água, o que equivale a",
+    "opcoes": {
+      "A": "5.000.000 m3.",
+      "B": "0,005 m3.",
+      "C": "5 m3.",
+      "D": "5.000 m3. \nEspaço livre"
+    },
+    "gabarito": "C",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 45,
+    "secao": "Matemática",
+    "disciplina_pcto": "Matemática e Raciocínio Lógico",
+    "assunto_pcto": "Problemas aritméticos, geométricos e matriciais",
+    "subtopico_pcto": "Escada e ângulo de 30° (geometria)",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Uma escada de incêndio extensível tem uma de suas \nextremidades encostada ao chão, no ponto A, formando um \nângulo de 30 graus em relação ao solo, e a outra extremidade \nencostada a um edifício, no ponto B. Para alcançar o ponto C, \nque está no mesmo edifício, a 20 metros do solo, um bombeiro \nmudou a extensão da escada, de forma que esta passou a formar \num ângulo 45 graus maior que aquele formado na configuração \nanterior. \nNesse caso hipotético, considerando-se que o ponto A e a base do \nedifício estão na mesma altura, formando um triângulo retângulo em \nambas as configurações da escada, conforme a figura, conclui-se que \no comprimento da escada entre os pontos A e C será de",
+    "opcoes": {
+      "A": "20√2 metros.",
+      "B": "20√2\u0012√3 \n 1\u0015 metros.",
+      "C": "20√2\u0012√3 \b 1\u0015 metros.",
+      "D": "40 metros. \nConhecimentos acerca do Estado do Tocantins"
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 46,
+    "secao": "História e Geografia do Tocantins",
+    "disciplina_pcto": "História e Geografia do Tocantins",
+    "assunto_pcto": "Clima, vegetação, hidrografia, relevo",
+    "subtopico_pcto": "Aspectos físicos do Tocantins (Cerrado, clima, recursos hídricos)",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Em relação a aspectos físicos do estado do Tocantins, assinale a \nopção correta.",
+    "opcoes": {
+      "A": "As unidades de conservação do estado do Tocantins \nconcentram-se, sobretudo, na fronteira com o estado de \nGoiás.",
+      "B": "O clima é predominantemente quente e úmido durante o ano, \no que favorece a vegetação do bioma amazônico, majoritária \nno extremo sul do estado.",
+      "C": "Os principais mananciais usados para abastecimento humano \ne para as atividades produtivas do estado se encontram nas \nimediações regionais do Bico do Papagaio.",
+      "D": "O estado do Tocantins encontra-se em uma região \ntransicional de vegetação onde predomina o bioma Cerrado."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 47,
+    "secao": "História e Geografia do Tocantins",
+    "disciplina_pcto": "História e Geografia do Tocantins",
+    "assunto_pcto": "Matriz produtiva",
+    "subtopico_pcto": "MATOPIBA e agropecuária no Tocantins",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "Acerca da região da MATOPIBA e da agropecuária no estado do \nTocantins, assinale a opção correta.",
+    "opcoes": {
+      "A": "A agropecuária é a principal fonte orçamentária da maior \nparte dos municípios do estado.",
+      "B": "A maior parte da pecuária bovina da MATOPIBA \ntocantinense \nestá \ndistribuída \nno \nleste \ndo \nestado, \npredominando nos latifúndios.",
+      "C": "A produção tecnológica do agronegócio no estado do \nTocantins é o fator determinante para sua participação na \nMATOPIBA, já que, no estado, faltam terras férteis e são \nmuito irregulares a topografia e as chuvas.",
+      "D": "A região da MATOPIBA produz, exclusivamente, grãos e \nfibras, destacando-se o Tocantins pela produção de soja, \nmilho e algodão."
+    },
+    "gabarito": "A",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 48,
+    "secao": "História e Geografia do Tocantins",
+    "disciplina_pcto": "História e Geografia do Tocantins",
+    "assunto_pcto": "Movimento separatista",
+    "subtopico_pcto": "BR-153 e transformações socioeconômicas no Tocantins",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "A respeito das transformações socioeconômicas no estado do \nTocantins decorrentes da construção da BR-153, assinale a opção \ncorreta.",
+    "opcoes": {
+      "A": "A previsão, no Plano Nacional de Viação, da construção da \nrodovia BR-153 causou a imediata emancipação de dezenas \nde municípios tocantinenses.",
+      "B": "A BR-153 inicia-se no Pará e se estende até o Rio Grande do \nSul, cruzando o estado do Tocantins no sentido norte-sul, de \nmodo que dinamiza a economia de municípios tocantinenses.",
+      "C": "A construção e o asfaltamento da BR-153 aconteceram no \ngoverno do presidente Juscelino Kubitschek.",
+      "D": "A BR-153 é uma rodovia de ligação paralela à rodovia \nBelém — Brasília, a qual foi aberta antes de o estado do \nTocantins existir economicamente."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 49,
+    "secao": "História e Geografia do Tocantins",
+    "disciplina_pcto": "História e Geografia do Tocantins",
+    "assunto_pcto": "Criação do Estado",
+    "subtopico_pcto": "Processo de criação do Estado do Tocantins",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "No que se refere ao processo de criação do estado do Tocantins, \nassinale a opção correta.",
+    "opcoes": {
+      "A": "A criação do estado do Tocantins, via emenda constitucional, \naconteceu uma década após o início dos debates acerca da \nautonomia do norte goiano.",
+      "B": "Siqueira Campos foi o único a ocupar um cargo político sem \neleição, tendo sido empossado como governador provisório \nna também capital provisória de Paraíso do Norte.",
+      "C": "Para a criação do estado do Tocantins, houve mobilização de \nlideranças e entrega de emenda popular, com milhares de \nassinaturas, à assembleia constituinte.",
+      "D": "O estado do Tocantins foi criado no ano da promulgação da \nConstituição Federal de 1988, mas a eleição dos seus \nprimeiros representantes políticos ocorreu no ano seguinte."
+    },
+    "gabarito": "C",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 50,
+    "secao": "História e Geografia do Tocantins",
+    "disciplina_pcto": "História e Geografia do Tocantins",
+    "assunto_pcto": "Matriz produtiva",
+    "subtopico_pcto": "Cadeias e arranjos produtivos do Tocantins",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2022; 4 alternativas",
+    "comando": "O estado do Tocantins possui um setor produtivo \ndiversificado, em que estão presentes variadas cadeias e arranjos \nprodutivos. A sua área produtiva está distribuída em cerca de \n28 milhões de hectares, dos quais aproximadamente 14 milhões \nde hectares são destinados à produção de cadeias que estão em \ndestaque no território estadual. \nInternet: (com adaptações). \nNesse fragmento de texto, a referida “produção de cadeias que \nestão em destaque no território estadual” diz respeito à produção",
+    "opcoes": {
+      "A": "da pecuária.",
+      "B": "do comércio.",
+      "C": "de grãos.",
+      "D": "da piscicultura."
+    },
+    "gabarito": "C",
+    "parse_ok": true
+  }
+]

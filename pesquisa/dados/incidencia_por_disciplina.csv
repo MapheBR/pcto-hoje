@@ -1,0 +1,13 @@
+disciplina,questoes_pcto_oficial,peso_pcto_pct,questoes_pcma_escopo,inc_pcma_pct,ic95_inf_pct,ic95_sup_pct,custo_relativo_1a5,peso_norm,inc_norm,custo_norm,IP_preliminar,ranking_IP,faixa
+Informática,17,21.25,12,14.81,8.68,24.13,5,1.0,0.75,1.0,0.9125,1,P1
+Noções de Direito Penal,5,6.25,16,19.75,12.54,29.7,5,0.2941,1.0,1.0,0.6471,2,P1
+Língua Portuguesa,10,12.5,10,12.35,6.85,21.26,4,0.5882,0.625,0.8,0.6329,3,P1
+Matemática e Raciocínio Lógico,10,12.5,6,7.41,3.44,15.23,4,0.5882,0.375,0.8,0.5454,4,P1
+Noções de Direito Processual Penal,5,6.25,9,11.11,5.96,19.79,4,0.2941,0.5625,0.8,0.4639,5,P2
+Contabilidade Geral,5,6.25,6,7.41,3.44,15.23,5,0.2941,0.375,1.0,0.4283,6,P2
+Noções de Direito Constitucional,5,6.25,7,8.64,4.25,16.78,4,0.2941,0.4375,0.8,0.4202,7,P2
+Estatística,5,6.25,4,4.94,1.94,12.02,5,0.2941,0.25,1.0,0.3846,8,P2
+Noções de Direito Administrativo,5,6.25,5,6.17,2.67,13.65,4,0.2941,0.3125,0.8,0.3764,9,P3
+Direitos Humanos,5,6.25,5,6.17,2.67,13.65,3,0.2941,0.3125,0.6,0.3464,10,P3
+Legislação Especial,4,5.0,1,1.23,0.22,6.67,3,0.2353,0.0625,0.6,0.2295,11,P3
+História e Geografia do Tocantins,4,5.0,0,0.0,0.0,4.53,3,0.2353,0.0,0.6,0.2076,12,P3

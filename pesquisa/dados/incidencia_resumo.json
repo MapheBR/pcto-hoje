@@ -1,0 +1,866 @@
+{
+  "fonte": "PC-MA 2026 Oficial Investigador (Cebraspe, aplicação 06/12/2026; gabaritos preliminares oficiais)",
+  "n_total": 100,
+  "n_escopo": 81,
+  "escopo": {
+    "direto": 80,
+    "analogo": 1,
+    "fora": 19
+  },
+  "secoes_pcma": {
+    "LÍNGUA PORTUGUESA": 10,
+    "INFORMÁTICA": 12,
+    "RACIOCÍNIO LÓGICO": 6,
+    "CONTABILIDADE": 6,
+    "ESTATÍSTICA": 4,
+    "ADMINISTRAÇÃO": 4,
+    "HISTÓRICOS E GEOGRÁFICOS": 3,
+    "DIREITO PENAL": 10,
+    "DIREITO PROCESSUAL PENAL": 8,
+    "DIREITO ADMINISTRATIVO": 8,
+    "DIREITO CONSTITUCIONAL": 8,
+    "LEGISLAÇÃO ESPECIAL": 8,
+    "DIREITO HUMANOS": 5,
+    "MEDICINA LEGAL": 5,
+    "CRIMINOLOGIA": 3
+  },
+  "disciplinas_pcma_escopo": {
+    "Língua Portuguesa": 10,
+    "Informática": 12,
+    "Matemática e Raciocínio Lógico": 6,
+    "Contabilidade Geral": 6,
+    "Estatística": 4,
+    "Noções de Direito Penal": 16,
+    "Noções de Direito Processual Penal": 9,
+    "Legislação Especial": 1,
+    "Noções de Direito Administrativo": 5,
+    "Noções de Direito Constitucional": 7,
+    "Direitos Humanos": 5
+  },
+  "ranking": [
+    {
+      "disciplina": "Informática",
+      "questoes_pcto_oficial": 17,
+      "peso_pcto_pct": 21.25,
+      "questoes_pcma_escopo": 12,
+      "inc_pcma_pct": 14.81,
+      "ic95_inf_pct": 8.68,
+      "ic95_sup_pct": 24.13,
+      "custo_relativo_1a5": 5,
+      "peso_norm": 1.0,
+      "inc_norm": 0.75,
+      "custo_norm": 1.0,
+      "IP_preliminar": 0.9125,
+      "ranking_IP": 1,
+      "faixa": "P1"
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "questoes_pcto_oficial": 5,
+      "peso_pcto_pct": 6.25,
+      "questoes_pcma_escopo": 16,
+      "inc_pcma_pct": 19.75,
+      "ic95_inf_pct": 12.54,
+      "ic95_sup_pct": 29.7,
+      "custo_relativo_1a5": 5,
+      "peso_norm": 0.2941,
+      "inc_norm": 1.0,
+      "custo_norm": 1.0,
+      "IP_preliminar": 0.6471,
+      "ranking_IP": 2,
+      "faixa": "P1"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "questoes_pcto_oficial": 10,
+      "peso_pcto_pct": 12.5,
+      "questoes_pcma_escopo": 10,
+      "inc_pcma_pct": 12.35,
+      "ic95_inf_pct": 6.85,
+      "ic95_sup_pct": 21.26,
+      "custo_relativo_1a5": 4,
+      "peso_norm": 0.5882,
+      "inc_norm": 0.625,
+      "custo_norm": 0.8,
+      "IP_preliminar": 0.6329,
+      "ranking_IP": 3,
+      "faixa": "P1"
+    },
+    {
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "questoes_pcto_oficial": 10,
+      "peso_pcto_pct": 12.5,
+      "questoes_pcma_escopo": 6,
+      "inc_pcma_pct": 7.41,
+      "ic95_inf_pct": 3.44,
+      "ic95_sup_pct": 15.23,
+      "custo_relativo_1a5": 4,
+      "peso_norm": 0.5882,
+      "inc_norm": 0.375,
+      "custo_norm": 0.8,
+      "IP_preliminar": 0.5454,
+      "ranking_IP": 4,
+      "faixa": "P1"
+    },
+    {
+      "disciplina": "Noções de Direito Processual Penal",
+      "questoes_pcto_oficial": 5,
+      "peso_pcto_pct": 6.25,
+      "questoes_pcma_escopo": 9,
+      "inc_pcma_pct": 11.11,
+      "ic95_inf_pct": 5.96,
+      "ic95_sup_pct": 19.79,
+      "custo_relativo_1a5": 4,
+      "peso_norm": 0.2941,
+      "inc_norm": 0.5625,
+      "custo_norm": 0.8,
+      "IP_preliminar": 0.4639,
+      "ranking_IP": 5,
+      "faixa": "P2"
+    },
+    {
+      "disciplina": "Contabilidade Geral",
+      "questoes_pcto_oficial": 5,
+      "peso_pcto_pct": 6.25,
+      "questoes_pcma_escopo": 6,
+      "inc_pcma_pct": 7.41,
+      "ic95_inf_pct": 3.44,
+      "ic95_sup_pct": 15.23,
+      "custo_relativo_1a5": 5,
+      "peso_norm": 0.2941,
+      "inc_norm": 0.375,
+      "custo_norm": 1.0,
+      "IP_preliminar": 0.4283,
+      "ranking_IP": 6,
+      "faixa": "P2"
+    },
+    {
+      "disciplina": "Noções de Direito Constitucional",
+      "questoes_pcto_oficial": 5,
+      "peso_pcto_pct": 6.25,
+      "questoes_pcma_escopo": 7,
+      "inc_pcma_pct": 8.64,
+      "ic95_inf_pct": 4.25,
+      "ic95_sup_pct": 16.78,
+      "custo_relativo_1a5": 4,
+      "peso_norm": 0.2941,
+      "inc_norm": 0.4375,
+      "custo_norm": 0.8,
+      "IP_preliminar": 0.4202,
+      "ranking_IP": 7,
+      "faixa": "P2"
+    },
+    {
+      "disciplina": "Estatística",
+      "questoes_pcto_oficial": 5,
+      "peso_pcto_pct": 6.25,
+      "questoes_pcma_escopo": 4,
+      "inc_pcma_pct": 4.94,
+      "ic95_inf_pct": 1.94,
+      "ic95_sup_pct": 12.02,
+      "custo_relativo_1a5": 5,
+      "peso_norm": 0.2941,
+      "inc_norm": 0.25,
+      "custo_norm": 1.0,
+      "IP_preliminar": 0.3846,
+      "ranking_IP": 8,
+      "faixa": "P2"
+    },
+    {
+      "disciplina": "Noções de Direito Administrativo",
+      "questoes_pcto_oficial": 5,
+      "peso_pcto_pct": 6.25,
+      "questoes_pcma_escopo": 5,
+      "inc_pcma_pct": 6.17,
+      "ic95_inf_pct": 2.67,
+      "ic95_sup_pct": 13.65,
+      "custo_relativo_1a5": 4,
+      "peso_norm": 0.2941,
+      "inc_norm": 0.3125,
+      "custo_norm": 0.8,
+      "IP_preliminar": 0.3764,
+      "ranking_IP": 9,
+      "faixa": "P3"
+    },
+    {
+      "disciplina": "Direitos Humanos",
+      "questoes_pcto_oficial": 5,
+      "peso_pcto_pct": 6.25,
+      "questoes_pcma_escopo": 5,
+      "inc_pcma_pct": 6.17,
+      "ic95_inf_pct": 2.67,
+      "ic95_sup_pct": 13.65,
+      "custo_relativo_1a5": 3,
+      "peso_norm": 0.2941,
+      "inc_norm": 0.3125,
+      "custo_norm": 0.6,
+      "IP_preliminar": 0.3464,
+      "ranking_IP": 10,
+      "faixa": "P3"
+    },
+    {
+      "disciplina": "Legislação Especial",
+      "questoes_pcto_oficial": 4,
+      "peso_pcto_pct": 5.0,
+      "questoes_pcma_escopo": 1,
+      "inc_pcma_pct": 1.23,
+      "ic95_inf_pct": 0.22,
+      "ic95_sup_pct": 6.67,
+      "custo_relativo_1a5": 3,
+      "peso_norm": 0.2353,
+      "inc_norm": 0.0625,
+      "custo_norm": 0.6,
+      "IP_preliminar": 0.2295,
+      "ranking_IP": 11,
+      "faixa": "P3"
+    },
+    {
+      "disciplina": "História e Geografia do Tocantins",
+      "questoes_pcto_oficial": 4,
+      "peso_pcto_pct": 5.0,
+      "questoes_pcma_escopo": 0,
+      "inc_pcma_pct": 0.0,
+      "ic95_inf_pct": 0.0,
+      "ic95_sup_pct": 4.53,
+      "custo_relativo_1a5": 3,
+      "peso_norm": 0.2353,
+      "inc_norm": 0.0,
+      "custo_norm": 0.6,
+      "IP_preliminar": 0.2076,
+      "ranking_IP": 12,
+      "faixa": "P3"
+    }
+  ],
+  "topicos": [
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "Crimes contra a pessoa",
+      "n": 4,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 25.0,
+      "ic95_inf_pct": 10.2,
+      "ic95_sup_pct": 49.5
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "assunto": "Correspondência oficial (MRPR)",
+      "n": 3,
+      "n_disciplina": 10,
+      "pct_dentro_disciplina": 30.0,
+      "ic95_inf_pct": 10.8,
+      "ic95_sup_pct": 60.3
+    },
+    {
+      "disciplina": "Estatística",
+      "assunto": "Probabilidade",
+      "n": 2,
+      "n_disciplina": 4,
+      "pct_dentro_disciplina": 50.0,
+      "ic95_inf_pct": 15.0,
+      "ic95_sup_pct": 85.0
+    },
+    {
+      "disciplina": "Estatística",
+      "assunto": "Técnicas de amostragem",
+      "n": 2,
+      "n_disciplina": 4,
+      "pct_dentro_disciplina": 50.0,
+      "ic95_inf_pct": 15.0,
+      "ic95_sup_pct": 85.0
+    },
+    {
+      "disciplina": "Noções de Direito Constitucional",
+      "assunto": "Direitos e garantias fundamentais",
+      "n": 2,
+      "n_disciplina": 7,
+      "pct_dentro_disciplina": 28.6,
+      "ic95_inf_pct": 8.2,
+      "ic95_sup_pct": 64.1
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "Crimes contra a administração pública",
+      "n": 2,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 12.5,
+      "ic95_inf_pct": 3.5,
+      "ic95_sup_pct": 36.0
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "Crimes contra o patrimônio",
+      "n": 2,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 12.5,
+      "ic95_inf_pct": 3.5,
+      "ic95_sup_pct": 36.0
+    },
+    {
+      "disciplina": "Noções de Direito Processual Penal",
+      "assunto": "Prova",
+      "n": 2,
+      "n_disciplina": 9,
+      "pct_dentro_disciplina": 22.2,
+      "ic95_inf_pct": 6.3,
+      "ic95_sup_pct": 54.7
+    },
+    {
+      "disciplina": "Contabilidade Geral",
+      "assunto": "Atos e fatos administrativos",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Contabilidade Geral",
+      "assunto": "Balanço patrimonial",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Contabilidade Geral",
+      "assunto": "Contabilização de operações",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Contabilidade Geral",
+      "assunto": "Contas e escrituração",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Contabilidade Geral",
+      "assunto": "Demonstração do resultado do exercício",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Contabilidade Geral",
+      "assunto": "Patrimônio",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Direitos Humanos",
+      "assunto": "Direitos humanos na CF/1988",
+      "n": 1,
+      "n_disciplina": 5,
+      "pct_dentro_disciplina": 20.0,
+      "ic95_inf_pct": 3.6,
+      "ic95_sup_pct": 62.4
+    },
+    {
+      "disciplina": "Direitos Humanos",
+      "assunto": "Segurança pública e direitos humanos",
+      "n": 1,
+      "n_disciplina": 5,
+      "pct_dentro_disciplina": 20.0,
+      "ic95_inf_pct": 3.6,
+      "ic95_sup_pct": 62.4
+    },
+    {
+      "disciplina": "Direitos Humanos",
+      "assunto": "Sistema global de proteção",
+      "n": 1,
+      "n_disciplina": 5,
+      "pct_dentro_disciplina": 20.0,
+      "ic95_inf_pct": 3.6,
+      "ic95_sup_pct": 62.4
+    },
+    {
+      "disciplina": "Direitos Humanos",
+      "assunto": "Sistemas global e interamericano",
+      "n": 1,
+      "n_disciplina": 5,
+      "pct_dentro_disciplina": 20.0,
+      "ic95_inf_pct": 3.6,
+      "ic95_sup_pct": 62.4
+    },
+    {
+      "disciplina": "Direitos Humanos",
+      "assunto": "Teoria geral dos direitos humanos",
+      "n": 1,
+      "n_disciplina": 5,
+      "pct_dentro_disciplina": 20.0,
+      "ic95_inf_pct": 3.6,
+      "ic95_sup_pct": 62.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Criptoativos",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Dados e inteligência artificial",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Legislação aplicada (LGPD)",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Preservação de evidências digitais",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Redes e Internet (IPv6)",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Redes e Internet (busca)",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Redes e Internet (e-mail)",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Redes e Internet (nuvem)",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Redes e Internet / segurança",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Segurança da informação / malware",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Sistemas operacionais (Windows 10/11)",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Informática",
+      "assunto": "Windows 10/11",
+      "n": 1,
+      "n_disciplina": 12,
+      "pct_dentro_disciplina": 8.3,
+      "ic95_inf_pct": 1.5,
+      "ic95_sup_pct": 35.4
+    },
+    {
+      "disciplina": "Legislação Especial",
+      "assunto": "Lei 14.735/2023 (LONPC)",
+      "n": 1,
+      "n_disciplina": 1,
+      "pct_dentro_disciplina": 100.0,
+      "ic95_inf_pct": 20.7,
+      "ic95_sup_pct": 100.0
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "assunto": "Coesão textual",
+      "n": 1,
+      "n_disciplina": 10,
+      "pct_dentro_disciplina": 10.0,
+      "ic95_inf_pct": 1.8,
+      "ic95_sup_pct": 40.4
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "assunto": "Compreensão e interpretação de textos",
+      "n": 1,
+      "n_disciplina": 10,
+      "pct_dentro_disciplina": 10.0,
+      "ic95_inf_pct": 1.8,
+      "ic95_sup_pct": 40.4
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "assunto": "Morfossintaxe e aspectos linguísticos",
+      "n": 1,
+      "n_disciplina": 10,
+      "pct_dentro_disciplina": 10.0,
+      "ic95_inf_pct": 1.8,
+      "ic95_sup_pct": 40.4
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "assunto": "Morfossintaxe e pontuação",
+      "n": 1,
+      "n_disciplina": 10,
+      "pct_dentro_disciplina": 10.0,
+      "ic95_inf_pct": 1.8,
+      "ic95_sup_pct": 40.4
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "assunto": "Reescrita de frases e parágrafos",
+      "n": 1,
+      "n_disciplina": 10,
+      "pct_dentro_disciplina": 10.0,
+      "ic95_inf_pct": 1.8,
+      "ic95_sup_pct": 40.4
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "assunto": "Semântica e reescrita",
+      "n": 1,
+      "n_disciplina": 10,
+      "pct_dentro_disciplina": 10.0,
+      "ic95_inf_pct": 1.8,
+      "ic95_sup_pct": 40.4
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "assunto": "Tipos e gêneros textuais",
+      "n": 1,
+      "n_disciplina": 10,
+      "pct_dentro_disciplina": 10.0,
+      "ic95_inf_pct": 1.8,
+      "ic95_sup_pct": 40.4
+    },
+    {
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "assunto": "Lógica de primeira ordem",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "assunto": "Lógica sentencial (proposicional)",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "assunto": "Princípios de contagem",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "assunto": "Probabilidade",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "assunto": "Problemas geométricos",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "assunto": "Razões e proporções",
+      "n": 1,
+      "n_disciplina": 6,
+      "pct_dentro_disciplina": 16.7,
+      "ic95_inf_pct": 3.0,
+      "ic95_sup_pct": 56.4
+    },
+    {
+      "disciplina": "Noções de Direito Administrativo",
+      "assunto": "Atos administrativos e poder de polícia",
+      "n": 1,
+      "n_disciplina": 5,
+      "pct_dentro_disciplina": 20.0,
+      "ic95_inf_pct": 3.6,
+      "ic95_sup_pct": 62.4
+    },
+    {
+      "disciplina": "Noções de Direito Administrativo",
+      "assunto": "Improbidade administrativa",
+      "n": 1,
+      "n_disciplina": 5,
+      "pct_dentro_disciplina": 20.0,
+      "ic95_inf_pct": 3.6,
+      "ic95_sup_pct": 62.4
+    },
+    {
+      "disciplina": "Noções de Direito Administrativo",
+      "assunto": "Licitações e contratos (Lei 14.133/2021)",
+      "n": 1,
+      "n_disciplina": 5,
+      "pct_dentro_disciplina": 20.0,
+      "ic95_inf_pct": 3.6,
+      "ic95_sup_pct": 62.4
+    },
+    {
+      "disciplina": "Noções de Direito Administrativo",
+      "assunto": "Poderes da administração",
+      "n": 1,
+      "n_disciplina": 5,
+      "pct_dentro_disciplina": 20.0,
+      "ic95_inf_pct": 3.6,
+      "ic95_sup_pct": 62.4
+    },
+    {
+      "disciplina": "Noções de Direito Administrativo",
+      "assunto": "Responsabilidade civil do Estado",
+      "n": 1,
+      "n_disciplina": 5,
+      "pct_dentro_disciplina": 20.0,
+      "ic95_inf_pct": 3.6,
+      "ic95_sup_pct": 62.4
+    },
+    {
+      "disciplina": "Noções de Direito Constitucional",
+      "assunto": "Administração pública",
+      "n": 1,
+      "n_disciplina": 7,
+      "pct_dentro_disciplina": 14.3,
+      "ic95_inf_pct": 2.6,
+      "ic95_sup_pct": 51.3
+    },
+    {
+      "disciplina": "Noções de Direito Constitucional",
+      "assunto": "CF/1988 — características",
+      "n": 1,
+      "n_disciplina": 7,
+      "pct_dentro_disciplina": 14.3,
+      "ic95_inf_pct": 2.6,
+      "ic95_sup_pct": 51.3
+    },
+    {
+      "disciplina": "Noções de Direito Constitucional",
+      "assunto": "Organização político-administrativa",
+      "n": 1,
+      "n_disciplina": 7,
+      "pct_dentro_disciplina": 14.3,
+      "ic95_inf_pct": 2.6,
+      "ic95_sup_pct": 51.3
+    },
+    {
+      "disciplina": "Noções de Direito Constitucional",
+      "assunto": "Princípios fundamentais",
+      "n": 1,
+      "n_disciplina": 7,
+      "pct_dentro_disciplina": 14.3,
+      "ic95_inf_pct": 2.6,
+      "ic95_sup_pct": 51.3
+    },
+    {
+      "disciplina": "Noções de Direito Constitucional",
+      "assunto": "Segurança pública",
+      "n": 1,
+      "n_disciplina": 7,
+      "pct_dentro_disciplina": 14.3,
+      "ic95_inf_pct": 2.6,
+      "ic95_sup_pct": 51.3
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "Crimes contra a dignidade sexual",
+      "n": 1,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 6.2,
+      "ic95_inf_pct": 1.1,
+      "ic95_sup_pct": 28.3
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "ECA (Lei 8.069/1990)",
+      "n": 1,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 6.2,
+      "ic95_inf_pct": 1.1,
+      "ic95_sup_pct": 28.3
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+      "n": 1,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 6.2,
+      "ic95_inf_pct": 1.1,
+      "ic95_sup_pct": 28.3
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "Lei de Drogas (Lei 11.343/2006)",
+      "n": 1,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 6.2,
+      "ic95_inf_pct": 1.1,
+      "ic95_sup_pct": 28.3
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "Organizações criminosas (Lei 12.850/2013)",
+      "n": 1,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 6.2,
+      "ic95_inf_pct": 1.1,
+      "ic95_sup_pct": 28.3
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "Racismo (Lei 7.716/1989)",
+      "n": 1,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 6.2,
+      "ic95_inf_pct": 1.1,
+      "ic95_sup_pct": 28.3
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "Teoria do crime / culpabilidade",
+      "n": 1,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 6.2,
+      "ic95_inf_pct": 1.1,
+      "ic95_sup_pct": 28.3
+    },
+    {
+      "disciplina": "Noções de Direito Penal",
+      "assunto": "Violência doméstica (Lei 11.340/2006)",
+      "n": 1,
+      "n_disciplina": 16,
+      "pct_dentro_disciplina": 6.2,
+      "ic95_inf_pct": 1.1,
+      "ic95_sup_pct": 28.3
+    },
+    {
+      "disciplina": "Noções de Direito Processual Penal",
+      "assunto": "Aplicação da lei processual e princípios",
+      "n": 1,
+      "n_disciplina": 9,
+      "pct_dentro_disciplina": 11.1,
+      "ic95_inf_pct": 2.0,
+      "ic95_sup_pct": 43.5
+    },
+    {
+      "disciplina": "Noções de Direito Processual Penal",
+      "assunto": "Inquérito policial",
+      "n": 1,
+      "n_disciplina": 9,
+      "pct_dentro_disciplina": 11.1,
+      "ic95_inf_pct": 2.0,
+      "ic95_sup_pct": 43.5
+    },
+    {
+      "disciplina": "Noções de Direito Processual Penal",
+      "assunto": "Inquérito policial e prova",
+      "n": 1,
+      "n_disciplina": 9,
+      "pct_dentro_disciplina": 11.1,
+      "ic95_inf_pct": 2.0,
+      "ic95_sup_pct": 43.5
+    },
+    {
+      "disciplina": "Noções de Direito Processual Penal",
+      "assunto": "Juizados especiais criminais (Lei 9.099/1995)",
+      "n": 1,
+      "n_disciplina": 9,
+      "pct_dentro_disciplina": 11.1,
+      "ic95_inf_pct": 2.0,
+      "ic95_sup_pct": 43.5
+    },
+    {
+      "disciplina": "Noções de Direito Processual Penal",
+      "assunto": "Medidas cautelares diversas da prisão",
+      "n": 1,
+      "n_disciplina": 9,
+      "pct_dentro_disciplina": 11.1,
+      "ic95_inf_pct": 2.0,
+      "ic95_sup_pct": 43.5
+    },
+    {
+      "disciplina": "Noções de Direito Processual Penal",
+      "assunto": "Prisão e liberdade provisória",
+      "n": 1,
+      "n_disciplina": 9,
+      "pct_dentro_disciplina": 11.1,
+      "ic95_inf_pct": 2.0,
+      "ic95_sup_pct": 43.5
+    },
+    {
+      "disciplina": "Noções de Direito Processual Penal",
+      "assunto": "Prisão temporária (Lei 7.960/1989)",
+      "n": 1,
+      "n_disciplina": 9,
+      "pct_dentro_disciplina": 11.1,
+      "ic95_inf_pct": 2.0,
+      "ic95_sup_pct": 43.5
+    }
+  ]
+}

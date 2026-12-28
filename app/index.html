@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f3d3e" />
+    <meta name="description" content="Central Inteligente de Preparação PCTO — Oficial Investigador de Polícia Civil do Tocantins." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles-extra.css" />
+    <title>PCTO Hoje — Oficial Investigador</title>
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <aside id="sidebar" class="sidebar" aria-label="Navegação lateral">
+        <div class="sidebar-brand">
+          <div class="brand-mark">PCTO</div>
+          <div class="brand-text"><small>Central de preparação</small><strong>PCTO Hoje</strong></div>
+        </div>
+        <nav id="side-nav" class="side-nav"></nav>
+        <div class="sidebar-footer">
+          <strong>Oficial Investigador · PC/TO</strong><br />
+          Edital nº 1 · 2026/2027<br />
+          Prova provável: 25/04/2027
+        </div>
+      </aside>
+      <main id="view" class="view" aria-live="polite"></main>
+      <nav id="bottom-nav" class="bottom-nav" aria-label="Navegação principal"></nav>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

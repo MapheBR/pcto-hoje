@@ -1,0 +1,25 @@
+{
+ "consultado_em": "2026-12-28T10:56:23.134499-03:00",
+ "isInscricaoAberta": false,
+ "eventoStatus": "Abertura",
+ "vistos": [
+  "31ABFE8A4EE1987BC98F8682D9454F49596E5FB47A47C97628837949172427A1.html",
+  "9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+ ],
+ "arquivos": [
+  {
+   "grupo": "arquivosEdital",
+   "nome": "31ABFE8A4EE1987BC98F8682D9454F49596E5FB47A47C97628837949172427A1.html",
+   "descricao": "Edital nº 1 - Abertura - em VLibras",
+   "data": "18/12/2026 10:01",
+   "tipo": "_.html"
+  },
+  {
+   "grupo": "arquivosEdital",
+   "nome": "9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+   "descricao": "Edital nº 1 - Abertura",
+   "data": "18/12/2026 10:00",
+   "tipo": "_.pdf"
+  }
+ ]
+}

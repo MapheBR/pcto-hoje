@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "atualizado_em": "28/12/2026",
+    "fonte": "Edital nº 1 – PCTO – Oficial Investigador de Polícia Civil (Cebraspe, 17/12/2026; DOE-TO nº 7.206, de 18/12/2026) e API do Cebraspe",
+    "aviso": "Guia-resumo para o candidato ao cargo de Oficial Investigador. Em qualquer divergência, prevalece o edital oficial e os comunicados do Cebraspe/DOE-TO. Datas do Anexo I são prováveis."
+  },
+  "cabecalho": {
+    "cargo": "Oficial Investigador de Polícia Civil",
+    "orgao": "Polícia Civil do Estado do Tocantins (PC/TO) — SECAD/TO e SSP/TO",
+    "banca": "Cebraspe",
+    "edital": "Edital nº 1 – PCTO – Oficial Investigador de Polícia Civil, de 17/12/2026 (publicado no Cebraspe em 18/12/2026 e no DOE-TO nº 7.206, de 18/12/2026)",
+    "vagas_totais": 323,
+    "remuneracao": "R$ 7.917,97",
+    "jornada": "40 horas semanais",
+    "taxa": "R$ 220,00",
+    "inscricao": "11/01/2027 (10h) a 01/02/2027 (18h) — provável",
+    "provas": "25/04/2027 — provável",
+    "locais_provas": "Araguaína, Gurupi e Palmas",
+    "demais_etapas": "Exclusivamente em Palmas/TO",
+    "edital_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+    "doe_url": "https://doe.to.gov.br/diario/5854/download",
+    "cebraspe_url": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial"
+  },
+  "vagas": [
+    { "modalidade": "Ampla concorrência", "vagas": 226 },
+    { "modalidade": "Pessoas com deficiência (PcD)", "vagas": 33 },
+    { "modalidade": "Negros", "vagas": 32 },
+    { "modalidade": "Indígenas", "vagas": 16 },
+    { "modalidade": "Quilombolas", "vagas": 16 }
+  ],
+  "requisitos": [
+    "Aprovação no concurso público.",
+    "Nacionalidade brasileira ou portuguesa (nos termos do art. 12, §1º, da CF/1988, com Estatuto de Igualdade).",
+    "Estar em gozo dos direitos políticos.",
+    "Quitação com as obrigações militares (homens) e eleitorais.",
+    "Idade mínima de 18 anos na posse.",
+    "Conduta irrepreensível e idoneidade moral.",
+    "Aptidão física e mental e temperamento adequado ao cargo.",
+    "Diploma registrado de graduação em qualquer área reconhecida pelo MEC.",
+    "Carteira Nacional de Habilitação (CNH) categoria B."
+  ],
+  "prova_objetiva": {
+    "formato": "80 questões de múltipla escolha (A–E), uma única correta, 1,00 ponto por questão, total 80,00 pontos.",
+    "minimo": "Nota mínima de 40,00 pontos (50%)",
+    "cortes": "Cortes classificatórios: 1.130 (ampla concorrência), 165 (PcD), 160 (negros), 80 (indígenas) e 80 (quilombolas), respeitados empates.",
+    "distribuicao": [
+      { "disciplina": "Informática", "questoes": 17 },
+      { "disciplina": "Língua Portuguesa", "questoes": 10 },
+      { "disciplina": "Matemática e Raciocínio Lógico", "questoes": 10 },
+      { "disciplina": "Contabilidade Geral", "questoes": 5 },
+      { "disciplina": "Direitos Humanos", "questoes": 5 },
+      { "disciplina": "Estatística", "questoes": 5 },
+      { "disciplina": "Noções de Direito Administrativo", "questoes": 5 },
+      { "disciplina": "Noções de Direito Constitucional", "questoes": 5 },
+      { "disciplina": "Noções de Direito Penal", "questoes": 5 },
+      { "disciplina": "Noções de Direito Processual Penal", "questoes": 5 },
+      { "disciplina": "História e Geografia do Tocantins", "questoes": 4 },
+      { "disciplina": "Legislação Especial", "questoes": 4 }
+    ]
+  },
+  "discursiva": {
+    "formato": "Redação sobre tema relacionado aos conhecimentos do cargo, com até 15 linhas, valendo 20,00 pontos.",
+    "formula": "NPD = NC − (4 × NE ÷ TL), em que NC = nota de conteúdo, NE = erros de modalidade escrita e TL = total de linhas efetivamente escritas.",
+    "minimo": "NPD mínimo de 10,00 pontos (eliminatória).",
+    "avaliacao": "Conteúdo avaliado por pelo menos 2 examinadores; notas convergentes quando diferirem em até 25% da nota máxima de conteúdo."
+  },
+  "taf": [
+    { "teste": "Flexão de braços no solo (1 min)", "masculino": "25 repetições (4 apoios)", "feminino": "20 repetições (6 apoios)", "tentativas": "2ª tentativa se não atingir o mínimo" },
+    { "teste": "Flexão abdominal (1 min)", "masculino": "35 repetições", "feminino": "28 repetições", "tentativas": "2ª tentativa se não atingir o mínimo" },
+    { "teste": "Shuttle run (9,14 m)", "masculino": "≤ 12 segundos", "feminino": "≤ 14 segundos", "tentativas": "2ª tentativa se não atingir o mínimo" },
+    { "teste": "Corrida de 12 minutos", "masculino": "2.200 metros", "feminino": "1.800 metros", "tentativas": "Tentativa única" }
+  ],
+  "taf_regras": [
+    "Atestado médico no modelo do Anexo IV, com validade de 15 dias, entregue no dia do teste.",
+    "Exame toxicológico realizado após os testes; resultado positivo elimina.",
+    "Gestantes/puérperas têm regras específicas de remarcação.",
+    "TAF em Palmas/TO, eliminatório, após os exames médicos."
+  ],
+  "etapas": [
+    "1. Prova objetiva (Cebraspe) — eliminatória e classificatória.",
+    "2. Prova discursiva/redação (Cebraspe) — eliminatória e classificatória, corrigida apenas para aprovados na objetiva.",
+    "3. Exames médicos (Cebraspe) — eliminatória, em Palmas/TO.",
+    "4. Teste de Aptidão Física — TAF (Cebraspe) — eliminatório, em Palmas/TO.",
+    "5. Avaliação psicológica (Cebraspe) — eliminatória, em Palmas/TO.",
+    "6. Investigação social (SSP/TO e PC/TO) — eliminatória; FIC e documentos.",
+    "7. Curso de formação profissional (ESPOL/TO) — 2ª etapa, eliminatória, mínimo de 450 h/aula; faltas > 10% por disciplina, média < 70 ou nota < 50 em qualquer disciplina eliminam."
+  ],
+  "cronograma": [
+    { "data": "11/01 a 01/02/2027", "evento": "Inscrição e pedido de isenção (provável)" },
+    { "data": "24/02/2027", "evento": "Situação final da isenção (provável)" },
+    { "data": "26/02/2027", "evento": "Data final para pagamento da taxa (provável)" },
+    { "data": "31/03/2027", "evento": "Relações finais de PcD e atendimento especializado (provável)" },
+    { "data": "12/04/2027", "evento": "Edital de consulta aos locais de provas (provável)" },
+    { "data": "25/04/2027", "evento": "Provas objetiva e discursiva (provável)" },
+    { "data": "30/04/2027", "evento": "Gabaritos preliminares das provas objetivas (provável)" },
+    { "data": "24/05/2027", "evento": "Resultado final na objetiva e provisório na discursiva (provável)" }
+  ],
+  "desempate": [
+    "Idade igual ou superior a 60 anos até o último dia de inscrição.",
+    "Maior nota na prova objetiva.",
+    "Exercício da função de jurado.",
+    "Maior idade.",
+    "Persistindo o empate, horário de nascimento."
+  ],
+  "alerta_cargo": "Este guia e todo o aplicativo são exclusivos do cargo de Oficial Investigador de Polícia Civil. Não use disciplinas, requisitos ou regras dos editais de Delegado de Polícia Civil ou de Perito Oficial de Polícia Civil."
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "grupo": 1,
+    "numero": 46,
+    "secao": "Conhecimentos acerca do Estado do Tocantins",
+    "disciplina_pcto": "História e Geografia do Tocantins",
+    "assunto_pcto": "Movimento separatista",
+    "subtopico_pcto": "Economia do norte goiano e formação regional",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2021; 4 alternativas (A–D) — formato diferente do PCTO (A–E); gabarito definitivo oficial",
+    "comando": "A seguir, destaca-se em cinza-escuro a mesorregião do \nnorte goiano. \nInternet: (com adaptações). \nA economia do norte goiano inicialmente desenvolveu-se a partir",
+    "opcoes": {
+      "A": "da pecuária e da consequente formação de cidades.",
+      "B": "da descoberta de minas de prata no Vale do Alto Tocantins.",
+      "C": "da agricultura e da mineração aurífera, o que resultou na \nexpansão urbana.",
+      "D": "da mineração exclusivamente, visto que a subsistência \nagropecuária era externa."
+    },
+    "gabarito": "C",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 47,
+    "secao": "Conhecimentos acerca do Estado do Tocantins",
+    "disciplina_pcto": "História e Geografia do Tocantins",
+    "assunto_pcto": "Movimento separatista",
+    "subtopico_pcto": "Início do movimento separatista norte/sul de Goiás",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2021; 4 alternativas (A–D) — formato diferente do PCTO (A–E); gabarito definitivo oficial",
+    "comando": "Divergências levaram, desde a primeira metade do século \nXVIII, a uma oposição entre o norte e o sul do estado de Goiás. \nAs duas regiões se relacionavam apenas em atos administrativos \nisolados, com objetivos meramente fiscais ou jurídicos. A \namplitude geográfica dificultava o relacionamento interno \nnorte-sul. A região norte era de difícil acesso, com povoamentos \nrarefeitos e esparsos, distantes da sede administrativa no sul. \nNilton Marques. Desenvolvimento regional e territorial do \nTocantins. Palmas: EDUFT, 2019, p. 73 (com adaptações). \nNo início do movimento separatista entre o norte e o sul de \nGoiás, houve",
+    "opcoes": {
+      "A": "imposição estatal da cobrança de impostos do sul sobre a \nmineração do norte e proibição da navegação pelo Rio \nTocantins, a fim de conter o contrabando de ouro.",
+      "B": "proximidade do norte de Goiás com Belém do Pará, com \nvistas à comercialização e ao escoamento de especiarias \nvoltadas para exportação.",
+      "C": "supremacia da Comarca do Norte, que, ao receber a \ndenominação de Comarca de São João das Duas Barras, foi \nhegemônica até a criação do estado do Tocantins.",
+      "D": "hegemonia da pecuária, por essa atividade possuir maior \nvolume no norte do estado, o que causou um desconforto às \nprovíncias do sul e a posterior separação territorial."
+    },
+    "gabarito": "A",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 49,
+    "secao": "Conhecimentos acerca do Estado do Tocantins",
+    "disciplina_pcto": "História e Geografia do Tocantins",
+    "assunto_pcto": "Povos indígenas e comunidades quilombolas",
+    "subtopico_pcto": "Povos indígenas no Tocantins",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2021; 4 alternativas (A–D) — formato diferente do PCTO (A–E); gabarito definitivo oficial",
+    "comando": "Cada uma das oito etnias indígenas que vivem no estado \ndo Tocantins tem uma peculiaridade, uma história, um costume. \nEm 1988, quando o estado ganhava a sua emancipação, a maioria \ndos povos já estava instalada ali desde a colonização. São \naproximadamente 13.171 pessoas, segundo dados do Censo \nDemográfico de 2010, do Instituto Brasileiro de Geografia e \nEstatística (IBGE). \nInternet: (com adaptações). \nOs povos indígenas que vivem no estado do Tocantins",
+    "opcoes": {
+      "A": "perderam completamente sua identidade cultural com a \nemancipação do estado do Tocantins.",
+      "B": "preservaram inalterado seu modo de subsistência e continuam \na viver da caça, da pesca e do artesanato.",
+      "C": "concentram-se especificamente no extremo norte do estado, \ndevido à biodiversidade da Amazônia.",
+      "D": "vivem em terras demarcadas e boa parte deles ainda retira sua \nsubsistência do meio ambiente."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 50,
+    "secao": "Conhecimentos acerca do Estado do Tocantins",
+    "disciplina_pcto": "História e Geografia do Tocantins",
+    "assunto_pcto": "Clima, vegetação, hidrografia, relevo",
+    "subtopico_pcto": "Domínios fitogeográficos e clima do Tocantins",
+    "escopo": "analogo",
+    "justificativa_classificacao": "CBM-TO 2021; 4 alternativas (A–D) — formato diferente do PCTO (A–E); gabarito definitivo oficial",
+    "comando": "Embora pertença formalmente à região Norte, o estado do \nTocantins encontra-se na zona de transição geográfica entre dois \ndomínios fitogeográficos; portanto, dos cinco grandes tipos de \nvegetação que formam as províncias vegetacionais que cobrem o \npaís, Tocantins apresenta dois. Além desses dois biomas, há as \náreas de tensão ecológica ou de contato entre tipos de vegetação \ne as formações pioneiras. \nInternet: (com adaptações). \nEm sua predominância, o domínio natural tocantinense",
+    "opcoes": {
+      "A": "é ocupado pela estação seca prolongada do clima semiárido, \ncontendo \ndensa \nvegetação \nflorestada \ne \nformação \narbustivo-herbácea.",
+      "B": "possui clima tropical semiúmido, área de transição \nfitogeográfica, além de conter parte dos biomas Cerrado e \nAmazônia.",
+      "C": "está tomado pela formação florestada amazônica, devido à \natuação do clima equatorial úmido durante todo o ano.",
+      "D": "apresenta \nvegetação \nde \ntransição, \nem \nporte \narbustivo-herbáceo, mas o seu clima predominante é o \ntropical úmido."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  }
+]

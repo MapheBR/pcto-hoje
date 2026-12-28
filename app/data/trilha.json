@@ -1,0 +1,1406 @@
+{
+ "meta": {
+  "fonte": "Edital PCTO, item 19.2; prova PC-MA 2026 para incidência",
+  "gerado_em": "2026-12-28"
+ },
+ "disciplinas": {
+  "Informática": {
+   "peso": 17,
+   "prioridade": "P1",
+   "icone": "laptop",
+   "cor": "#2563eb",
+   "ordem": 1,
+   "descricao": "Maior peso da prova (17 questões). Windows/Office, redes, segurança, evidências digitais, OSINT, IA, criptoativos e legislação aplicada.",
+   "topicos": [
+    {
+     "id": "info-1",
+     "assunto": "Windows 10/11",
+     "subtopicos": "Fundamentos, pastas e arquivos, permissões, atalhos, configurações",
+     "profundidade": 3,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-2",
+     "assunto": "Microsoft 365 (Word, Excel, PowerPoint)",
+     "subtopicos": "Interface, formatação, estilos, fórmulas e funções, gráficos, apresentações",
+     "profundidade": 3,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-3",
+     "assunto": "Redes e Internet — conceitos",
+     "subtopicos": "Tipos de rede, protocolos, nuvem, navegadores, redes sociais, deep/dark web, e-mail, busca, segurança, backup",
+     "profundidade": 3,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-4",
+     "assunto": "Redes/Internet aplicadas à investigação",
+     "subtopicos": "IPv4/IPv6, NAT/CGNAT, DNS, HTTP/HTTPS, SMTP/IMAP, VPN/proxy/Tor, registros de conexão, cabeçalho de e-mail",
+     "profundidade": 3,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-5",
+     "assunto": "Segurança da informação",
+     "subtopicos": "CIA, MFA, certificação/assinatura digital, criptografia simétrica/assimétrica/hash, malware",
+     "profundidade": 3,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-6",
+     "assunto": "Crimes cibernéticos e fraudes",
+     "subtopicos": "Engenharia social, phishing, invasão, SIM swap, fraudes em meios de pagamento, deepfake",
+     "profundidade": 2,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-7",
+     "assunto": "Preservação de evidências digitais",
+     "subtopicos": "Metadados, isolamento, hash, cadeia de custódia",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-8",
+     "assunto": "Dispositivos móveis",
+     "subtopicos": "IMEI, SIM/eSIM, ERB, geolocalização, apps de mensagem, backup",
+     "profundidade": 2,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-9",
+     "assunto": "OSINT",
+     "subtopicos": "Operadores de busca, redes sociais, verificação de imagens, preservação",
+     "profundidade": 2,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-10",
+     "assunto": "Dados e inteligência artificial",
+     "subtopicos": "Dados estruturados/não estruturados, bancos de dados, análise de vínculos, IA generativa, riscos",
+     "profundidade": 2,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-11",
+     "assunto": "Criptoativos",
+     "subtopicos": "Blockchain, carteiras, chaves, rastreabilidade, exchanges",
+     "profundidade": 2,
+     "url": "https://www.bcb.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "info-12",
+     "assunto": "Legislação aplicada",
+     "subtopicos": "Marco Civil (12.965/2014 e Decreto 8.771/2016); LGPD (13.709/2018); Lei 12.737/2012; Convenção de Budapeste (Decreto 11.491/2023)",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Edital oficial PCTO (PDF)",
+     "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    ],
+    [
+     "Marco Civil da Internet (Lei 12.965/2014)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm"
+    ],
+    [
+     "LGPD (Lei 13.709/2018)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    ],
+    [
+     "Lei 12.737/2012 — delitos informáticos",
+     "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12737.htm"
+    ],
+    [
+     "Decreto 8.771/2016 — regulamento do Marco Civil",
+     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8771.htm"
+    ],
+    [
+     "Decreto 11.491/2023 — Convenção de Budapeste",
+     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11491.htm"
+    ],
+    [
+     "Prova PC-MA 2026 (Oficial Investigador) — questões A–E",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ]
+   ],
+   "nome": "Informática",
+   "banco_questoes": 21,
+   "topicos_count": 12
+  },
+  "Língua Portuguesa": {
+   "peso": 10,
+   "prioridade": "P1",
+   "icone": "book",
+   "cor": "#0f766e",
+   "ordem": 2,
+   "descricao": "10 questões (12,5%) + base para a redação. Interpretação, coesão, morfossintaxe, reescrita e correspondência oficial.",
+   "topicos": [
+    {
+     "id": "lp-1",
+     "assunto": "Compreensão e interpretação de textos",
+     "subtopicos": "Ideia principal, inferências, paráfrase, argumentação, coesão global",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "lp-2",
+     "assunto": "Tipos e gêneros textuais",
+     "subtopicos": "Dissertativo, narrativo, descritivo, injuntivo; gêneros oficiais",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "lp-3",
+     "assunto": "Ortografia oficial",
+     "subtopicos": "Acordo ortográfico, acentuação, hífen, grafia",
+     "profundidade": 2,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "lp-4",
+     "assunto": "Coesão textual",
+     "subtopicos": "Referenciação, substituição, repetição, conectores, sequenciação; tempos e modos verbais",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "lp-5",
+     "assunto": "Morfossintaxe",
+     "subtopicos": "Classes de palavras, coordenação, subordinação, pontuação, concordância, regência, crase, colocação pronominal",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "lp-6",
+     "assunto": "Reescrita de frases e parágrafos",
+     "subtopicos": "Significação, substituição, reorganização, gêneros e formalidade",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "lp-7",
+     "assunto": "Correspondência oficial",
+     "subtopicos": "Manual de Redação da Presidência da República: tipos, estrutura, atributos, pronomes de tratamento, fecho, formalidade",
+     "profundidade": 3,
+     "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Edital oficial PCTO (PDF)",
+     "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    ],
+    [
+     "Prova PC-MA 2026 — Língua Portuguesa (questões A–E)",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ],
+    [
+     "Edital PCTO — prova discursiva (item 9)",
+     "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    ]
+   ],
+   "nome": "Língua Portuguesa",
+   "banco_questoes": 20,
+   "topicos_count": 7
+  },
+  "Matemática e Raciocínio Lógico": {
+   "peso": 10,
+   "prioridade": "P1",
+   "icone": "calculator",
+   "cor": "#7c3aed",
+   "ordem": 3,
+   "descricao": "10 questões (12,5%). Base matemática, proporções, contagem, probabilidade e lógica proposicional/de primeira ordem.",
+   "topicos": [
+    {
+     "id": "mrl-1",
+     "assunto": "Conjuntos numéricos",
+     "subtopicos": "Naturais, inteiros, racionais, reais; operações; intervalos",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-2",
+     "assunto": "Sistema legal de medidas",
+     "subtopicos": "Comprimento, massa, tempo, área, volume",
+     "profundidade": 1,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-3",
+     "assunto": "Razões e proporções",
+     "subtopicos": "Divisão proporcional, regra de três simples e composta, porcentagens",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-4",
+     "assunto": "Equações e inequações de 1º e 2º graus",
+     "subtopicos": "Resolução, sistemas, problemas",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-5",
+     "assunto": "Sistemas lineares",
+     "subtopicos": "Escalonamento, discussão, aplicações",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-6",
+     "assunto": "Funções e gráficos",
+     "subtopicos": "Domínio, imagem, função afim, quadrática, leitura de gráficos",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-7",
+     "assunto": "Princípios de contagem",
+     "subtopicos": "PFC, permutações, combinações, arranjos",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-8",
+     "assunto": "Progressões aritméticas e geométricas",
+     "subtopicos": "Termo geral, soma",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-9",
+     "assunto": "Compreensão de estruturas lógicas",
+     "subtopicos": "Proposições, raciocínio lógico, argumentos",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-10",
+     "assunto": "Lógica de argumentação",
+     "subtopicos": "Analogias, inferências, deduções, conclusões, validade",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-11",
+     "assunto": "Lógica sentencial (proposicional)",
+     "subtopicos": "Proposições simples/compostas, tabelas-verdade, equivalências, De Morgan, diagramas lógicos",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-12",
+     "assunto": "Lógica de primeira ordem",
+     "subtopicos": "Quantificadores, predicados, tradução",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-13",
+     "assunto": "Contagem e probabilidade",
+     "subtopicos": "Probabilidade em problemas de contagem",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-14",
+     "assunto": "Operações com conjuntos",
+     "subtopicos": "União, interseção, diferença, diagramas de Venn",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "mrl-15",
+     "assunto": "Problemas aritméticos, geométricos e matriciais",
+     "subtopicos": "Proporção, geometria plana, matrizes/determinantes",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Edital oficial PCTO (PDF)",
+     "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    ],
+    [
+     "Prova PC-MA 2026 — Raciocínio Lógico (questões A–E)",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ]
+   ],
+   "nome": "Matemática e Raciocínio Lógico",
+   "banco_questoes": 10,
+   "topicos_count": 15
+  },
+  "Noções de Direito Penal": {
+   "peso": 5,
+   "prioridade": "P1",
+   "icone": "scale",
+   "cor": "#b91c1c",
+   "ordem": 4,
+   "descricao": "5 questões nominais, mas 20 blocos de leis penais especiais. Alta incidência na prova análoga (16 questões em escopo).",
+   "topicos": [
+    {
+     "id": "pen-1",
+     "assunto": "Princípios básicos",
+     "subtopicos": "Legalidade, anterioridade, intervenção mínima, fragmentariedade, culpabilidade",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-2",
+     "assunto": "Crime e contravenção",
+     "subtopicos": "Crime, contravenção, iter criminis, consumado/tentado, desistência, arrependimento, concurso de pessoas",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-3",
+     "assunto": "Aplicação da lei penal",
+     "subtopicos": "Territorialidade, extraterritorialidade, lei excepcional/temporária, contagem de prazo, irretroatividade, conflito de leis",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-4",
+     "assunto": "Crimes contra a pessoa",
+     "subtopicos": "Homicídio, lesão corporal, abandono de incapaz, honra, liberdade pessoal, ameaça",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-5",
+     "assunto": "Crimes contra o patrimônio",
+     "subtopicos": "Furto, roubo, extorsão, estelionato, receptação, dano",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-6",
+     "assunto": "Crimes contra a dignidade sexual",
+     "subtopicos": "Estupro, importunação, assédio, violação mediante fraude, exploração",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-7",
+     "assunto": "Crimes contra a administração pública",
+     "subtopicos": "Peculato, corrupção, prevaricação, resistência, desobediência",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-8",
+     "assunto": "Crimes hediondos (Lei 8.072/1990)",
+     "subtopicos": "Rol, tráfico privilegiado, progressão, prisão temporária",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-9",
+     "assunto": "Racismo (Lei 7.716/1989)",
+     "subtopicos": "Crimes de preconceito, injúria racial (Lei 14.532/2023), ação penal",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-10",
+     "assunto": "Abuso de autoridade (Lei 13.869/2019)",
+     "subtopicos": "Sujeitos, condutas, efeitos, sanções",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-11",
+     "assunto": "Tortura (Lei 9.455/1997)",
+     "subtopicos": "Crime, sujeitos, penas, efeitos",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-12",
+     "assunto": "ECA (Lei 8.069/1990)",
+     "subtopicos": "Proteção integral, atos infracionais, crimes, infiltração virtual",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-13",
+     "assunto": "Organizações criminosas (Lei 12.850/2013)",
+     "subtopicos": "Conceito, colaboração premiada, ação controlada, infiltração",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-14",
+     "assunto": "Crimes de trânsito (Lei 9.503/1997)",
+     "subtopicos": "Crimes do CTB, embriaguez, racha, homicídio culposo na direção",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-15",
+     "assunto": "Violência doméstica contra a mulher (Lei 11.340/2006)",
+     "subtopicos": "Medidas protetivas, crimes, descumprimento, ação penal",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-16",
+     "assunto": "Lei de drogas (Lei 11.343/2006)",
+     "subtopicos": "Tráfico, posse para consumo, lavagem, associação, causas de aumento",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-17",
+     "assunto": "Violência doméstica contra criança/adolescente (Lei 14.344/2022)",
+     "subtopicos": "Conceito, medidas protetivas, crimes, agravantes",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14344.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-18",
+     "assunto": "Crimes ambientais (Lei 9.605/1998)",
+     "subtopicos": "Crimes contra fauna/flora, poluição, responsabilidade",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-19",
+     "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+     "subtopicos": "Posse, porte, comércio, munição, causas de aumento",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-20",
+     "assunto": "Estatuto da Juventude (Lei 12.852/2013)",
+     "subtopicos": "Direitos, políticas, conselhos",
+     "profundidade": 1,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "pen-21",
+     "assunto": "Disposições constitucionais aplicáveis",
+     "subtopicos": "Direitos fundamentais na lei penal",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Código Penal (Decreto-Lei 2.848/1940)",
+     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    ],
+    [
+     "Lei 7.716/1989 — racismo",
+     "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm"
+    ],
+    [
+     "Lei 8.072/1990 — crimes hediondos",
+     "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"
+    ],
+    [
+     "Lei 13.869/2019 — abuso de autoridade",
+     "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm"
+    ],
+    [
+     "Lei 9.455/1997 — tortura",
+     "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"
+    ],
+    [
+     "Lei 8.069/1990 — ECA",
+     "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"
+    ],
+    [
+     "Lei 12.850/2013 — organizações criminosas",
+     "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm"
+    ],
+    [
+     "Lei 9.503/1997 — CTB",
+     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    ],
+    [
+     "Lei 11.340/2006 — Maria da Penha",
+     "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+    ],
+    [
+     "Lei 11.343/2006 — drogas",
+     "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm"
+    ],
+    [
+     "Lei 14.344/2022 — violência contra criança/adolescente",
+     "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14344.htm"
+    ],
+    [
+     "Lei 9.605/1998 — crimes ambientais",
+     "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+    ],
+    [
+     "Lei 10.826/2003 — Estatuto do Desarmamento",
+     "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm"
+    ],
+    [
+     "Lei 12.852/2013 — Estatuto da Juventude",
+     "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm"
+    ],
+    [
+     "Prova PC-MA 2026 — Direito Penal e leis especiais",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ]
+   ],
+   "nome": "Noções de Direito Penal",
+   "banco_questoes": 27,
+   "topicos_count": 21
+  },
+  "Noções de Direito Processual Penal": {
+   "peso": 5,
+   "prioridade": "P2",
+   "icone": "file-text",
+   "cor": "#9a3412",
+   "ordem": 5,
+   "descricao": "5 questões (6,25%). Inquérito, prova, prisões e cautelares, JECRIM e investigação criminal.",
+   "topicos": [
+    {
+     "id": "cpp-1",
+     "assunto": "Aplicação da lei processual",
+     "subtopicos": "Tempo, espaço, pessoas; princípios; lei processual no tempo",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cpp-2",
+     "assunto": "Inquérito policial",
+     "subtopicos": "Conceito, características, instauração, diligências, indiciamento, encerramento, arquivamento",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cpp-3",
+     "assunto": "Prova",
+     "subtopicos": "Corpo de delito/perícias, interrogatório, confissão, testemunhas, reconhecimento, acareação, documentos, indícios, busca e apreensão, cadeia de custódia",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cpp-4",
+     "assunto": "Prisão e liberdade provisória",
+     "subtopicos": "Prisão em flagrante, preventiva, temporária, liberdade provisória, fiança",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cpp-5",
+     "assunto": "Medidas cautelares diversas da prisão",
+     "subtopicos": "Art. 319 e ss., proporcionalidade, revogação",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cpp-6",
+     "assunto": "Prisão temporária (Lei 7.960/1989)",
+     "subtopicos": "Cabimento, prazo, renovação, direitos",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l7960.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cpp-7",
+     "assunto": "Juizados especiais criminais (Lei 9.099/1995)",
+     "subtopicos": "Infrações de menor potencial ofensivo, TCO, transação, suspensão condicional",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cpp-8",
+     "assunto": "Investigação criminal (Lei 12.830/2013)",
+     "subtopicos": "Delegado de polícia, atribuições, indiciamento, relatório",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12830.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cpp-9",
+     "assunto": "Disposições constitucionais aplicáveis",
+     "subtopicos": "Devido processo legal, contraditório, ampla defesa, presunção de inocência",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Código de Processo Penal (Decreto-Lei 3.689/1941)",
+     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+    ],
+    [
+     "Lei 7.960/1989 — prisão temporária",
+     "https://www.planalto.gov.br/ccivil_03/leis/l7960.htm"
+    ],
+    [
+     "Lei 9.099/1995 — Juizados Especiais",
+     "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm"
+    ],
+    [
+     "Lei 12.830/2013 — investigação criminal",
+     "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12830.htm"
+    ],
+    [
+     "Prova PC-MA 2026 — Processo Penal",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ]
+   ],
+   "nome": "Noções de Direito Processual Penal",
+   "banco_questoes": 14,
+   "topicos_count": 9
+  },
+  "Contabilidade Geral": {
+   "peso": 5,
+   "prioridade": "P2",
+   "icone": "bar-chart",
+   "cor": "#0369a1",
+   "ordem": 6,
+   "descricao": "5 questões (6,25%). Base contábil: patrimônio, fatos, contas, escrituração, BP, DRE e NBCs.",
+   "topicos": [
+    {
+     "id": "cont-1",
+     "assunto": "Conceitos, objetivos e finalidades da contabilidade",
+     "subtopicos": "Usuários, informações contábeis, campo de atuação, objeto",
+     "profundidade": 2,
+     "url": "https://cfc.org.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cont-2",
+     "assunto": "Patrimônio",
+     "subtopicos": "Bens, direitos, obrigações, patrimônio líquido, equação fundamental",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cont-3",
+     "assunto": "Atos e fatos administrativos",
+     "subtopicos": "Atos vs. fatos; permutativos, modificativos, mistos",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cont-4",
+     "assunto": "Contas",
+     "subtopicos": "Débito/crédito, naturezas, classificação",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cont-5",
+     "assunto": "Plano de contas",
+     "subtopicos": "Estrutura, níveis, contas sintéticas/analíticas",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cont-6",
+     "assunto": "Escrituração",
+     "subtopicos": "Livros contábeis, partidas dobradas, instrumentos de registro",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cont-7",
+     "assunto": "Contabilização de operações diversas",
+     "subtopicos": "Compras, vendas, estoques, provisões, despesas/receitas, baixas",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cont-8",
+     "assunto": "Balancete",
+     "subtopicos": "Balancete de verificação, tipos, finalidades",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cont-9",
+     "assunto": "Balanço patrimonial",
+     "subtopicos": "Ativo, passivo, PL, circulante/não circulante, grupamentos",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cont-10",
+     "assunto": "Demonstração do resultado do exercício (DRE)",
+     "subtopicos": "Receitas, despesas, resultados, estrutura",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "cont-11",
+     "assunto": "Normas Brasileiras de Contabilidade",
+     "subtopicos": "Estrutura das NBCs, CPC, convergência internacional",
+     "profundidade": 1,
+     "url": "https://cfc.org.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Edital oficial PCTO (PDF)",
+     "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    ],
+    [
+     "Conselho Federal de Contabilidade (CFC)",
+     "https://cfc.org.br/"
+    ],
+    [
+     "Prova PC-MA 2026 — Contabilidade (questões A–E)",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ]
+   ],
+   "nome": "Contabilidade Geral",
+   "banco_questoes": 6,
+   "topicos_count": 11
+  },
+  "Noções de Direito Constitucional": {
+   "peso": 5,
+   "prioridade": "P2",
+   "icone": "landmark",
+   "cor": "#1d4ed8",
+   "ordem": 7,
+   "descricao": "5 questões (6,25%). CF/1988, direitos e garantias, administração pública, Poderes, segurança pública.",
+   "topicos": [
+    {
+     "id": "const-1",
+     "assunto": "CF/1988: princípios fundamentais e poderes constituintes",
+     "subtopicos": "Conceito, classificação, princípios (art. 1º–4º), poder constituinte originário/derivado/decorrente",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "const-2",
+     "assunto": "Aplicabilidade das normas constitucionais",
+     "subtopicos": "Eficácia plena, contida, limitada; normas programáticas",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "const-3",
+     "assunto": "Direitos e garantias fundamentais",
+     "subtopicos": "Direitos individuais/coletivos, sociais, remédios constitucionais, deveres",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "const-4",
+     "assunto": "Organização político-administrativa",
+     "subtopicos": "Estado federal, União, estados, DF, municípios, territórios; bens",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "const-5",
+     "assunto": "Administração pública",
+     "subtopicos": "Disposições gerais, servidores, acumulação, teto, improbidade",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "const-6",
+     "assunto": "Poder Executivo",
+     "subtopicos": "Atribuições, responsabilidade, Ministros",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "const-7",
+     "assunto": "Poder Legislativo",
+     "subtopicos": "Estrutura, imunidades, processo legislativo, CPI",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "const-8",
+     "assunto": "Poder Judiciário",
+     "subtopicos": "Organização, garantias, competências, Súmula Vinculante",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "const-9",
+     "assunto": "Funções essenciais à justiça",
+     "subtopicos": "MP, advocacia pública, Defensoria Pública",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "const-10",
+     "assunto": "Defesa do Estado e das instituições democráticas",
+     "subtopicos": "Estado de defesa, estado de sítio, segurança pública (art. 144)",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Constituição Federal de 1988",
+     "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    ],
+    [
+     "Prova PC-MA 2026 — Direito Constitucional",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ]
+   ],
+   "nome": "Noções de Direito Constitucional",
+   "banco_questoes": 12,
+   "topicos_count": 10
+  },
+  "Estatística": {
+   "peso": 5,
+   "prioridade": "P2",
+   "icone": "trending-up",
+   "cor": "#047857",
+   "ordem": 8,
+   "descricao": "5 questões (6,25%). Estatística descritiva, probabilidade e técnicas de amostragem.",
+   "topicos": [
+    {
+     "id": "est-1",
+     "assunto": "Estatística descritiva / análise exploratória",
+     "subtopicos": "População/amostra, variáveis, tabelas/gráficos, medidas de posição, dispersão, assimetria, curtose",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "est-2",
+     "assunto": "Probabilidade",
+     "subtopicos": "Experimento aleatório, espaço amostral, eventos, axiomas, probabilidade condicional, independência, variáveis aleatórias, distribuições usuais",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "est-3",
+     "assunto": "Técnicas de amostragem",
+     "subtopicos": "Aleatória simples, estratificada, sistemática, conglomerados, tamanho amostral, estimadores",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Edital oficial PCTO (PDF)",
+     "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    ],
+    [
+     "Prova PC-MA 2026 — Estatística (questões A–E)",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ]
+   ],
+   "nome": "Estatística",
+   "banco_questoes": 10,
+   "topicos_count": 3
+  },
+  "Noções de Direito Administrativo": {
+   "peso": 5,
+   "prioridade": "P3",
+   "icone": "folder",
+   "cor": "#6d28d9",
+   "ordem": 9,
+   "descricao": "5 questões (6,25%). Atos, poderes, responsabilidade civil, licitações, improbidade e processo administrativo.",
+   "topicos": [
+    {
+     "id": "adm-1",
+     "assunto": "Estado, governo e administração pública",
+     "subtopicos": "Conceitos, elementos, formas de Estado/governo, administração direta/indireta",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-2",
+     "assunto": "Direito administrativo",
+     "subtopicos": "Conceito, fontes, codificação, autonomia",
+     "profundidade": 1,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-3",
+     "assunto": "Ato administrativo",
+     "subtopicos": "Conceito, requisitos, atributos, modalidades, inexistência, anulação, revogação, convalidação",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-4",
+     "assunto": "Poderes da administração",
+     "subtopicos": "Hierárquico, disciplinar, regulamentar, de polícia; uso e abuso do poder",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-5",
+     "assunto": "Regime jurídico-administrativo",
+     "subtopicos": "Conceito, princípios expressos e implícitos",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-6",
+     "assunto": "Responsabilidade civil do Estado",
+     "subtopicos": "Teoria objetiva, risco administrativo, excludentes, ação regressiva",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-7",
+     "assunto": "Serviços públicos",
+     "subtopicos": "Conceito, classificação, concessão/permissão",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-8",
+     "assunto": "Organização administrativa",
+     "subtopicos": "Centralização/descentralização, concentração/desconcentração, administração direta/indireta",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-9",
+     "assunto": "Controle da administração e improbidade",
+     "subtopicos": "Controle administrativo, judicial e legislativo; improbidade administrativa (Lei 8.429/1992)",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-10",
+     "assunto": "Processo administrativo",
+     "subtopicos": "Lei 9.784/1999: princípios, fases, prazos, recursos; legislação estadual aplicável",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-11",
+     "assunto": "Licitações e contratos",
+     "subtopicos": "Lei 14.133/2021: modalidades, diálogo competitivo, contratos, fiscalização",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-12",
+     "assunto": "Agente público",
+     "subtopicos": "Legislação pertinente, disposições constitucionais, cargo/emprego/função",
+     "profundidade": 2,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "adm-13",
+     "assunto": "Cargo, emprego e função pública",
+     "subtopicos": "Provimento, posse, exercício, exoneração, aposentadoria, acumulação",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Lei 8.429/1992 — improbidade administrativa",
+     "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+    ],
+    [
+     "Lei 9.784/1999 — processo administrativo federal",
+     "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    ],
+    [
+     "Lei 14.133/2021 — licitações e contratos",
+     "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+    ],
+    [
+     "Prova PC-MA 2026 — Direito Administrativo",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ]
+   ],
+   "nome": "Noções de Direito Administrativo",
+   "banco_questoes": 10,
+   "topicos_count": 13
+  },
+  "Direitos Humanos": {
+   "peso": 5,
+   "prioridade": "P3",
+   "icone": "heart-handshake",
+   "cor": "#be123c",
+   "ordem": 10,
+   "descricao": "5 questões (6,25%). Teoria geral, sistemas de proteção, DH na CF, grupos vulneráveis e uso da força.",
+   "topicos": [
+    {
+     "id": "dh-1",
+     "assunto": "Teoria geral dos direitos humanos",
+     "subtopicos": "Conceito, fundamentos, dimensões, universalismo × relativismo, características",
+     "profundidade": 2,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "dh-2",
+     "assunto": "Sistemas global e interamericano; tratados; DH na CF",
+     "subtopicos": "ONU, Pacto de San José, Corte IDH, controle de convencionalidade, art. 5º §3º/§4º, EC 45/2004",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "dh-3",
+     "assunto": "Democracia, cidadania e DH",
+     "subtopicos": "Estado democrático de direito, participação, cidadania",
+     "profundidade": 1,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "dh-4",
+     "assunto": "Grupos vulneráveis",
+     "subtopicos": "Mulheres, idosos, crianças/adolescentes, povos indígenas e comunidades tradicionais, PcD, LGBTQIA+, refugiados",
+     "profundidade": 2,
+     "url": "https://www.gov.br/mdh/pt-br",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "dh-5",
+     "assunto": "Segurança pública e DH",
+     "subtopicos": "Dignidade, uso proporcional da força, prevenção à tortura, direitos da pessoa presa, atuação policial",
+     "profundidade": 3,
+     "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "dh-6",
+     "assunto": "Política Nacional de DH, educação em DH e cultura de proteção",
+     "subtopicos": "PNDH-3, educação em DH, cultura de paz/direitos",
+     "profundidade": 1,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d7037.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Constituição Federal de 1988",
+     "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    ],
+    [
+     "Decreto 7.037/2009 — PNDH-3",
+     "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d7037.htm"
+    ],
+    [
+     "Ministério dos Direitos Humanos e da Cidadania",
+     "https://www.gov.br/mdh/pt-br"
+    ],
+    [
+     "Prova PC-MA 2026 — Direitos Humanos",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ]
+   ],
+   "nome": "Direitos Humanos",
+   "banco_questoes": 5,
+   "topicos_count": 6
+  },
+  "Legislação Especial": {
+   "peso": 4,
+   "prioridade": "P3",
+   "icone": "scroll",
+   "cor": "#854d0e",
+   "ordem": 11,
+   "descricao": "4 questões (5,0%). Estatuto dos Servidores da PC/TO (3.461/2019), LONPC (14.735/2023) e Lei 4.653/2025.",
+   "topicos": [
+    {
+     "id": "leg-1",
+     "assunto": "Lei Estadual 3.461/2019 - Estatuto dos Servidores da Polícia Civil do TO",
+     "subtopicos": "Organização, cargos/carreiras, direitos, deveres, regime disciplinar, provimento, vacância",
+     "profundidade": 3,
+     "url": "https://www.al.to.leg.br/arquivos/lei_3461-2019_62254.PDF",
+     "fonte": "Edital, item 19.2; ALETO (PDF verificado em 28/12/2026)"
+    },
+    {
+     "id": "leg-2",
+     "assunto": "Lei Federal 14.735/2023 — LONPC",
+     "subtopicos": "Princípios, organização das polícias civis, carreiras, atribuições, corregedoria, formação",
+     "profundidade": 3,
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14735.htm",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "leg-3",
+     "assunto": "Lei Estadual 4.653/2025 — adaptação à LONPC",
+     "subtopicos": "Criação/unificação do cargo de Oficial Investigador, quadro permanente, subsídios, regras de transição",
+     "profundidade": 3,
+     "url": "https://www.al.to.leg.br/arquivos/lei_4653-2025_74383.PDF",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Lei 14.735/2023 — Lei Orgânica Nacional das Polícias Civis",
+     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14735.htm"
+    ],
+    [
+     "Lei Estadual 4.653/2025 (PDF ALETO)",
+     "https://www.al.to.leg.br/arquivos/lei_4653-2025_74383.PDF"
+    ],
+    [
+     "Lei Estadual 3.461/2019 - Estatuto dos Servidores da PC/TO (PDF ALETO)",
+     "https://www.al.to.leg.br/arquivos/lei_3461-2019_62254.PDF"
+    ],
+    [
+     "Prova PC-MA 2026 — questão de LONPC",
+     "https://www.cebraspe.org.br/concursos/pc_ma_26_investigador"
+    ]
+   ],
+   "nome": "Legislação Especial",
+   "banco_questoes": 12,
+   "topicos_count": 3
+  },
+  "História e Geografia do Tocantins": {
+   "peso": 4,
+   "prioridade": "P3",
+   "icone": "map",
+   "cor": "#166534",
+   "ordem": 12,
+   "descricao": "4 questões (5,0%). Formação histórica, território, natureza, população, economia e atualidades do TO.",
+   "topicos": [
+    {
+     "id": "hg-1",
+     "assunto": "Movimento separatista",
+     "subtopicos": "Antecedentes, elite regional, economia, relação com Goiás",
+     "profundidade": 2,
+     "url": "https://www.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-2",
+     "assunto": "Criação do Estado",
+     "subtopicos": "Constituição de 1988, ADCT, instalação em 1989",
+     "profundidade": 2,
+     "url": "https://www.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-3",
+     "assunto": "Organização política e territorial",
+     "subtopicos": "Divisão política, regiões administrativas, municípios, mesorregiões/microrregiões",
+     "profundidade": 2,
+     "url": "https://www.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-4",
+     "assunto": "Patrimônio histórico e cultural",
+     "subtopicos": "Bens materiais/imateriais, centros históricos, festas, cultura",
+     "profundidade": 1,
+     "url": "https://www.gov.br/iphan/pt-br",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-5",
+     "assunto": "Símbolos",
+     "subtopicos": "Bandeira, brasão, hino",
+     "profundidade": 1,
+     "url": "https://www.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-6",
+     "assunto": "Clima, vegetação, hidrografia, relevo",
+     "subtopicos": "Bioma Cerrado, clima tropical, bacia Araguaia-Tocantins, relevo, solos",
+     "profundidade": 2,
+     "url": "https://www.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-7",
+     "assunto": "Dinâmica populacional",
+     "subtopicos": "Migração, crescimento, estrutura etária, urbanização",
+     "profundidade": 2,
+     "url": "https://www.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-8",
+     "assunto": "Povos indígenas e comunidades quilombolas",
+     "subtopicos": "Terras indígenas, povos, quilombos, direitos",
+     "profundidade": 2,
+     "url": "https://www.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-9",
+     "assunto": "Matriz produtiva",
+     "subtopicos": "Extrativismo, agropecuária empresarial, indústria, comércio",
+     "profundidade": 2,
+     "url": "https://www.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-10",
+     "assunto": "Matriz energética",
+     "subtopicos": "Hidrelétricas, PCHs, solar/eólica, transmissão",
+     "profundidade": 2,
+     "url": "https://www.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-11",
+     "assunto": "Questão ambiental",
+     "subtopicos": "Desmatamento, queimadas, recursos hídricos, conflitos",
+     "profundidade": 2,
+     "url": "https://naturatins.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-12",
+     "assunto": "Unidades de conservação",
+     "subtopicos": "Parques estaduais/nacionais, APA, Jalapão, Cantão",
+     "profundidade": 2,
+     "url": "https://naturatins.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    },
+    {
+     "id": "hg-13",
+     "assunto": "Atualidades (economia, política e desenvolvimento)",
+     "subtopicos": "Notícias do TO, obras, indicadores, políticas públicas",
+     "profundidade": 2,
+     "url": "https://www.to.gov.br/",
+     "fonte": "Edital, item 19.2 (pp. 60–63)"
+    }
+   ],
+   "materiais": [
+    [
+     "Governo do Tocantins",
+     "https://www.to.gov.br/"
+    ],
+    [
+     "Instituto Natureza do Tocantins (Naturatins)",
+     "https://naturatins.to.gov.br/"
+    ],
+    [
+     "IPHAN",
+     "https://www.gov.br/iphan/pt-br"
+    ],
+    [
+     "ALETO",
+     "https://www.al.to.leg.br/"
+    ]
+   ],
+   "nome": "História e Geografia do Tocantins",
+   "banco_questoes": 9,
+   "topicos_count": 13
+  }
+ },
+ "ordem": [
+  "Informática",
+  "Língua Portuguesa",
+  "Matemática e Raciocínio Lógico",
+  "Noções de Direito Penal",
+  "Noções de Direito Processual Penal",
+  "Contabilidade Geral",
+  "Noções de Direito Constitucional",
+  "Estatística",
+  "Noções de Direito Administrativo",
+  "Direitos Humanos",
+  "Legislação Especial",
+  "História e Geografia do Tocantins"
+ ]
+}

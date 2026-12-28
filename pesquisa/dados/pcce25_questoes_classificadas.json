@@ -1,0 +1,542 @@
+[
+  {
+    "grupo": 1,
+    "numero": 2,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Constitucional",
+    "assunto_pcto": "Organização político-administrativa",
+    "subtopico_pcto": "Competência legislativa concorrente — lei estadual sobre procedimento",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Se determinado estado da Federação publicar lei que trate de \nprocedimento em matéria processual, ela será",
+    "opcoes": {
+      "A": "constitucional, por tratar de matéria legislativa concorrente da \nUnião, dos estados e dos municípios.",
+      "B": "inconstitucional, por tratar de matéria de competência \nlegislativa exclusiva da União.",
+      "C": "inconstitucional, por tratar de matéria de competência \nlegislativa concorrente da União e do Distrito Federal.",
+      "D": "constitucional, por tratar de matéria legislativa concorrente da \nUnião, dos estados e do Distrito Federal.",
+      "E": "constitucional, caso estabeleça normas específicas sobre o \ntema e já exista lei da União estabelecendo suas normas \ngerais."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 4,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "Crimes contra a administração pública",
+    "subtopico_pcto": "Corrupção — oferta de vantagem indevida a agente público",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Considere que as condutas apresentadas nos itens a seguir \ntenham sido praticadas de maneira intencional. \nI \nFrederico ofereceu a um agente público, indiretamente, \nbenefício indevido, em proveito de outra pessoa, a fim de que \no agente público se abstivesse de praticar um ato no \ndesempenho de suas funções oficiais. \nII Josias, agente público, aceitou benefício indevido para si, a \nfim de se abster de praticar um ato no desempenho de suas \nfunções oficiais. \nIII Emílio, servidor da administração pública indireta, nomeou \nseu cônjuge para o exercício de cargo em comissão na mesma \npessoa jurídica em que é lotado. \nA partir das informações apresentadas, é correto afirmar que são \nprevistas como infrações penais na Convenção de Palermo as \ncondutas de",
+    "opcoes": {
+      "A": "Frederico, Josias e Emílio.",
+      "B": "Frederico e Josias, somente.",
+      "C": "Josias e Emílio, somente.",
+      "D": "Emílio, somente.",
+      "E": "Josias, somente."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 6,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Constitucional",
+    "assunto_pcto": "Poder Legislativo",
+    "subtopico_pcto": "Processo legislativo — PEC e PL rejeitados na mesma sessão legislativa",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "No início de determinada sessão legislativa, uma proposta \nde emenda constitucional (PEC) e um projeto de lei (PL) foram \nrejeitados. \nNa situação apresentada, segundo a Constituição Federal \nde 1988, ainda na mesma sessão legislativa,",
+    "opcoes": {
+      "A": "as matérias constantes da PEC e do PL poderão ser objeto de \nnovas propostas, desde que apresentadas por 2/3 dos \nmembros de qualquer das casas do Congresso Nacional.",
+      "B": "as matérias constantes da PEC e do PL poderão ser objeto de \nnovas propostas, desde que apresentadas pela maioria \nabsoluta \ndos \nmembros \nde \nqualquer \ndas \ncasas \ndo \nCongresso Nacional.",
+      "C": "as matérias constantes da PEC e do PL não poderão ser objeto \nde novas propostas.",
+      "D": "a matéria constante da PEC, mas não a do PL, pode ser objeto \nde nova proposta, desde que apresentada pela maioria \nabsoluta dos \nmembros de qualquer das Casas \ndo \nCongresso Nacional.",
+      "E": "a matéria constante do PL, mas não a da PEC, pode ser objeto \nde nova proposta, desde que apresentada pela maioria \nabsoluta \ndos \nmembros \nde \nqualquer \ndas \ncasas \ndo \nCongresso Nacional."
+    },
+    "gabarito": "E",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 7,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Constitucional",
+    "assunto_pcto": "Direitos e garantias fundamentais",
+    "subtopico_pcto": "Mandado de segurança coletivo",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "A impetração de mandado de segurança coletivo por entidade \nde classe",
+    "opcoes": {
+      "A": "condiciona-se ao requisito de que a pretensão veiculada seja \ndo interesse de toda a categoria.",
+      "B": "independe de autorização dos seus associados.",
+      "C": "condiciona-se ao requisito de a entidade estar constituída e \nem funcionamento há pelo menos um ano.",
+      "D": "depende da autorização de 2/3 dos seus associados.",
+      "E": "depende da autorização da maioria absoluta dos seus \nassociados."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 8,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Constitucional",
+    "assunto_pcto": "Direitos e garantias fundamentais",
+    "subtopico_pcto": "Direitos políticos — incapacidade civil absoluta",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Ana, pessoa idosa, passou a ter incapacidade civil \nabsoluta; Maria, com 21 anos de idade, passou a ter incapacidade \ncivil absoluta; Lúcio, chileno naturalizado brasileiro, teve sua \nnaturalização cancelada por sentença transitada em julgado. \nEm relação aos direitos políticos das citadas pessoas nas \nsituações apresentadas, é correto afirmar que",
+    "opcoes": {
+      "A": "Ana e Lúcio tiveram seus direitos políticos cassados.",
+      "B": "Lúcio teve seus direitos políticos suspensos.",
+      "C": "Ana e Lúcio tiveram seus direitos políticos suspensos.",
+      "D": "Lúcio perdeu seus direitos políticos.",
+      "E": "Maria e Lúcio tiveram seus direitos políticos cassados."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 9,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Constitucional",
+    "assunto_pcto": "Direitos e garantias fundamentais",
+    "subtopico_pcto": "Crime inafundável e imprescritível — ação de grupos armados",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "De acordo com a Constituição Federal de 1988, constitui crime \ninafiançável e imprescritível, sujeito à pena de reclusão,",
+    "opcoes": {
+      "A": "a ação de grupos armados contra a ordem constitucional.",
+      "B": "o tráfico ilícito de entorpecentes.",
+      "C": "a prática de racismo.",
+      "D": "o terrorismo.",
+      "E": "a prática de tortura."
+    },
+    "gabarito": "C",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 12,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Administrativo",
+    "assunto_pcto": "Processo administrativo",
+    "subtopico_pcto": "PAD — entendimento jurisprudencial do STF",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "A respeito do processo administrativo disciplinar (PAD), assinale \na opção correta de acordo com o entendimento jurisprudencial do \nSTF.",
+    "opcoes": {
+      "A": "Não é possível que prova produzida em PAD declarado nulo \nseja aproveitada para a instrução de novo PAD, ainda que \nsejam assegurados o contraditório e a ampla defesa.",
+      "B": "No ato de instauração do PAD, a autoridade instauradora \ndeve nomear advogado para que este apresente a defesa \ntécnica do servidor público, caso contrário haverá ofensa à \nConstituição Federal de 1988.",
+      "C": "No ato de instauração do PAD, o servidor público deve \nnomear advogado para que este ofereça sua defesa técnica, \npara fins de garantia da ampla defesa e do contraditório.",
+      "D": "A falta de defesa técnica por advogado não ofende o princípio \nda ampla defesa, previsto na Constituição Federal de 1988.",
+      "E": "A falta de intimação do servidor público após a apresentação \ndo relatório final pela comissão processante configura ofensa \nàs garantias do contraditório e da ampla defesa."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 13,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Administrativo",
+    "assunto_pcto": "Processo administrativo",
+    "subtopico_pcto": "Lei 9.784/1999 — decisão coordenada",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Em relação à tomada de decisão coordenada em processo \nadministrativo federal, assinale a opção correta à luz da \nLei n.º 9.784/1999.",
+    "opcoes": {
+      "A": "A decisão coordenada é aplicável a processos administrativos \nfederais de licitação relacionados ao poder sancionador ou em \nque estejam envolvidas autoridades de Poderes distintos.",
+      "B": "A decisão coordenada poderá ser tomada sempre que for \njustificável pela relevância da matéria e houver discordância \nque prejudique a celeridade do processo administrativo \ndecisório.",
+      "C": "A decisão coordenada exclui a responsabilidade originária de \ncada órgão ou atividade envolvida.",
+      "D": "Decisão coordenada é aquela tomada quando da atuação \ncompartilhada entre instâncias de natureza interinstitucional \nou intersetorial com a finalidade de incrementar a \ncomplexidade do processo administrativo.",
+      "E": "Devem participar da decisão coordenada em processo \nadministrativo federal todas as autoridades e agentes \ndecisórios, excluindo-se os responsáveis pela instrução \ntécnico-jurídica do processo em questão."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 14,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Administrativo",
+    "assunto_pcto": "Processo administrativo",
+    "subtopico_pcto": "Lei 9.784/1999 — prioridade de tramitação",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Considerando as disposições da Lei n.º 9.784/1999 acerca do \nbenefício da prioridade de tramitação em processo administrativo \nfederal, assinale a opção correta.",
+    "opcoes": {
+      "A": "Os autos dos processos administrativos dos beneficiários da \nprioridade de tramitação devem receber identificação própria \nque evidencie a tramitação prioritária.",
+      "B": "A autoridade administrativa não é obrigada a determinar \nprovidências relacionadas à prioridade de tramitação em \nprocedimentos administrativos em que figurem pessoas \nvulneráveis, podendo ser aplicado o juízo de conveniência e \noportunidade.",
+      "C": "O citado benefício é garantido ao interessado com \ndiagnóstico de HIV devidamente emitido pela medicina \nespecializada, salvo se o diagnóstico da doença for dado no \ndecurso do processo.",
+      "D": "O rol de possíveis beneficiários da prioridade na tramitação \nde processo administrativo limita-se a pessoas com \ndeficiência, física ou mental, e pessoas com idade superior a \n60 anos.",
+      "E": "A pessoa interessada no benefício em questão não é obrigada \na juntar prova de sua condição, pois esse ônus é da \nadministração pública."
+    },
+    "gabarito": "A",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 15,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Administrativo",
+    "assunto_pcto": "Controle da administração e improbidade",
+    "subtopico_pcto": "Improbidade culposa — Lei 14.230/2021",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Um delegado de polícia foi condenado por ter cometido, \nde forma culposa, ato de improbidade administrativa que causou \ndano ao erário. A conduta foi praticada antes da vigência da \nLei n.º 14.230/2021, que alterou a Lei n.º 8.429/1992 (Lei de \nImprobidade Administrativa). Após a prolação da decisão \ncondenatória e antes do seu trânsito em julgado, o STF fixou \nvárias teses no Tema 1.199, de repercussão geral, tendo \nestabelecido os critérios que devem ser observados para a \ntipificação de atos de improbidade. \nConsiderando essa situação hipotética e a jurisprudência \naplicável do STF, julgue os itens a seguir. \nI \nSe a condenação houver apontado culpa gravíssima na \nresponsabilidade subjetiva, o delegado de polícia continuará \nresponsabilizado pelo ato de improbidade administrativa. \nII O delegado de polícia poderá ser beneficiado pela \nretroatividade \nda \nnorma \nbenéfica, \nprevista \nna \nLei n.º 14.230/2021, uma vez que não houve o trânsito em \njulgado da decisão condenatória. \nIII Deverá ser aplicado ao processo o novo regime prescricional \nde 8 anos previsto na Lei n.º 14.230/2021, que deve ser \nobservado \nimediatamente, \nconforme \no \nprincípio \ndo \ntempus regit actum. \nAssinale a opção correta.",
+    "opcoes": {
+      "A": "Apenas o item I está certo.",
+      "B": "Apenas o item II está certo.",
+      "C": "Apenas os itens I e III estão certos.",
+      "D": "Apenas os itens II e III estão certos.",
+      "E": "Todos os itens estão certos."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 19,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Administrativo",
+    "assunto_pcto": "Processo administrativo",
+    "subtopico_pcto": "PAD — entendimento do STJ",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Assinale a opção correta no que se refere ao entendimento do STJ \nacerca do PAD.",
+    "opcoes": {
+      "A": "A mera ausência do servidor acusado ou de seu procurador \ngera nulidade da colheita de depoimento de testemunha, \nmesmo que um deles tenha sido intimado sobre a realização \nde audiência no PAD.",
+      "B": "Se o interrogatório deixar de ocorrer por contribuição do \npróprio investigado, não será caracterizado o cerceamento de \ndefesa, ante a impossibilidade de ele se favorecer de uma \nnulidade a que ele próprio deu causa.",
+      "C": "Se o advogado constituído para a oitiva de testemunhas não \nfor intimado, haverá nulidade do PAD, mesmo que o servidor \ninvestigado tenha sido intimado.",
+      "D": "É necessária a intimação pessoal do servidor da decisão \nproferida no PAD, mesmo se este for representado por \nadvogado, sendo insuficiente a publicação no Diário Oficial.",
+      "E": "Haverá cerceamento de defesa no PAD se a oitiva de \ntestemunha deixar de ser realizada ante a ausência da \ntestemunha, mesmo quando intimada para a audiência."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 20,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Legislação Especial",
+    "assunto_pcto": "Lei 14.735/2023 (LONPC)",
+    "subtopico_pcto": "LONPC — competência e organização",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "De acordo com a Lei n.º 14.735/2023 (Lei Orgânica Nacional das \nPolícias Civis), assinale a opção correta.",
+    "opcoes": {
+      "A": "Compete à lei orgânica da polícia civil de cada estado, de \niniciativa do respectivo governador, estabelecer regras \nespecíficas sobre diretrizes para a elaboração da proposta \norçamentária, devendo ser observadas as normas gerais \nprevistas na Lei Orgânica Nacional das Polícias Civis.",
+      "B": "Em caso de morte de servidor policial, seus dependentes \napenas farão jus a pensão vitalícia se a morte houver \ndecorrido de doença ocupacional ou do exercício da função \npolicial, sendo a pensão equivalente à remuneração do cargo \nda classe e do nível mais elevados à época do falecimento.",
+      "C": "Caso seja aplicada a penalidade de demissão no âmbito de \nprocesso disciplinar contra policial civil, ser-lhe-á garantido o \ndireito de interpor recurso diretamente ao chefe do \nPoder Executivo.",
+      "D": "Em virtude da atividade de risco exercida, o policial civil \npode ser promovido, de forma póstuma, à classe superior, \ndesde que haja vaga disponível.",
+      "E": "As policiais civis femininas tem garantia de retorno e \npermanência na mesma lotação durante um ano após o \nretorno de licença-maternidade."
+    },
+    "gabarito": "A",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 21,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "Crime e contravenção",
+    "subtopico_pcto": "Teoria da imputação objetiva",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Assinale a opção correta no que se refere à teoria da imputação \nobjetiva no direito penal.",
+    "opcoes": {
+      "A": "Consoante os fundamentos dessa teoria, a imputação objetiva \né incompatível com crimes culposos.",
+      "B": "Nessa teoria, dispensa-se a relação de causalidade para a \natribuição de responsabilidade penal.",
+      "C": "Na imputação objetiva, exige-se apenas a comprovação de \nnexo causal para a responsabilização penal do agente.",
+      "D": "A referida teoria fundamenta-se na criação ou no incremento \nde risco juridicamente proibido para a imputação penal.",
+      "E": "Segundo essa teoria, é irrelevante o risco permitido na análise \ndo fato típico."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 23,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "Princípios básicos",
+    "subtopico_pcto": "Princípio da insignificância",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "O princípio da insignificância",
+    "opcoes": {
+      "A": "é inaplicável a crimes tributários federais.",
+      "B": "é aplicável, de forma irrestrita, aos crimes contra a \nadministração pública.",
+      "C": "sempre exclui a culpabilidade do agente.",
+      "D": "é inaplicável a crimes ou contravenções penais praticados \ncontra a mulher no âmbito das relações domésticas.",
+      "E": "é inaplicável a crimes ambientais, segundo a jurisprudência \nconsolidada dos tribunais superiores. \nEspaço livre"
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 26,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "Crime e contravenção",
+    "subtopico_pcto": "Omissão penalmente relevante",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "No que se refere à omissão penalmente relevante, assinale a \nopção correta.",
+    "opcoes": {
+      "A": "Em se tratando dos crimes omissivos próprios, a norma \nconstante do tipo penal é de natureza proibitiva.",
+      "B": "A relevância da omissão depende exclusivamente da \ngravidade do resultado.",
+      "C": "Qualquer omissão será considerada penalmente relevante se \nresultar em dano.",
+      "D": "A omissão será penalmente relevante quando o agente, \nencontrando-se em posição de garantidor, deixar de agir, \npodendo fazê-lo, desde que tal omissão seja causa adequada \ndo resultado, segundo juízo normativo de imputação.",
+      "E": "Somente a omissão dolosa é considerada penalmente \nrelevante."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 27,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "Aplicação da lei penal",
+    "subtopico_pcto": "Territorialidade e extraterritorialidade — crime de genocídio",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Pedro, brasileiro residente no exterior, cometeu, fora do \nterritório brasileiro, crime de genocídio contra um grupo \nreligioso e, posteriormente, retornou ao Brasil. \nNessa situação hipotética, Pedro",
+    "opcoes": {
+      "A": "não poderá ser julgado no Brasil, pois o país não é signatário \nde tratado sobre genocídio.",
+      "B": "não poderá ser julgado no Brasil, pois o crime não foi \ncometido em território nacional.",
+      "C": "poderá ser julgado no Brasil, ainda que absolvido ou \ncondenado no estrangeiro.",
+      "D": "poderá ser julgado no Brasil desde que o crime também seja \npunível no país onde foi praticado.",
+      "E": "poderá ser julgado no Brasil se o país onde ocorreu o crime \nnão exercer sua jurisdição."
+    },
+    "gabarito": "C",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 31,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Processual Penal",
+    "assunto_pcto": "Aplicação da lei processual e princípios",
+    "subtopico_pcto": "Princípio do juiz natural",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Assinale a opção que apresenta corretamente o princípio do \ndireito processual penal que estabelece que ninguém será \nprocessado nem sentenciado senão pela autoridade competente, \nbem como que impede a criação de tribunais de exceção.",
+    "opcoes": {
+      "A": "princípio da persuasão racional do juiz",
+      "B": "princípio da presunção de inocência ou da não culpabilidade",
+      "C": "princípio do juiz natural",
+      "D": "princípio do devido processo legal",
+      "E": "princípio do contraditório"
+    },
+    "gabarito": "C",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 36,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Processual Penal",
+    "assunto_pcto": "Prova",
+    "subtopico_pcto": "Prova testemunhal — quantidade de testemunhas",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Durante audiência de instrução e julgamento na qual se \napurava um crime de estelionato, o juiz colheu o depoimento de \napenas duas testemunhas de acusação, pois a defesa não havia \narrolado testemunhas para o ato de audiência. Nos seus \ndepoimentos, as testemunhas não confirmaram a autoria do \ndelito, entretanto, durante o interrogatório do acusado, este \nconfessou a autoria do crime. \nNessa situação hipotética, de acordo com os critérios de \nvaloração da prova previstos no CPP, o juiz deverá",
+    "opcoes": {
+      "A": "designar data para nova audiência de instrução, facultando à \nacusação a substituição das testemunhas por ela arroladas.",
+      "B": "condenar o acusado, uma vez que ele confessou o crime.",
+      "C": "interrogar novamente o acusado, com a advertência de que \neventual mudança nas suas declarações não implicará \ninfração penal.",
+      "D": "absolver o acusado, por insuficiência de provas.",
+      "E": "facultar à acusação a produção de novas provas."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 39,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Processual Penal",
+    "assunto_pcto": "Inquérito policial",
+    "subtopico_pcto": "Arquivamento de inquérito policial",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Acerca do inquérito policial, julgue os itens que se seguem. \nI \nO arquivamento de inquérito policial (IP) em virtude do \nreconhecimento de legítima defesa impede a instauração de \nnovo IP e a propositura de ação penal acerca do mesmo fato \ndelituoso. \nII A acareação e a reprodução simulada dos fatos podem ser \nrealizadas \npela \nautoridade \npolicial, \ndesde \nque \nhaja \nautorização judicial. \nIII A autoridade policial tem legitimidade para representar ao \njuízo competente acerca do sequestro de bens imóveis \nadquiridos pelo indiciado com os proventos da infração penal \nobjeto do inquérito policial por ele presidido. \nIV É vedado ao Ministério Público realizar investigações \nmediante procedimento investigatório distinto do inquérito \npolicial. \nAssinale a opção correta.",
+    "opcoes": {
+      "A": "Apenas os itens I e III estão certos.",
+      "B": "Apenas os itens I e IV estão certos.",
+      "C": "Apenas os itens II e III estão certos.",
+      "D": "Apenas os itens II e IV estão certos.",
+      "E": "Todos os itens estão certos."
+    },
+    "gabarito": "A",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 41,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "Racismo (Lei 7.716/1989)",
+    "subtopico_pcto": "Lei 7.716/1989 — atos discriminatórios",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "A Lei n.º 7.716/1989, conhecida popularmente como Lei de \nCombate ao Racismo, prevê punição para as atitudes \ndiscriminatórias ou preconceituosas relacionadas a aspectos \ncomo",
+    "opcoes": {
+      "A": "etnia e idade.",
+      "B": "gênero e idade.",
+      "C": "etnia e gênero.",
+      "D": "religião e procedência nacional.",
+      "E": "gênero e procedência nacional."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 42,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "ECA (Lei 8.069/1990)",
+    "subtopico_pcto": "Pornografia infantil e ECA",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Em cumprimento de mandado de busca e apreensão, \nverificou-se que um indivíduo detinha material com conteúdo de \npornografia infantil, bem como que haviam sido feitos diversos \nuploads transmitidos pelo computador desse indivíduo. \nConforme a jurisprudência do STJ a respeito dos crimes \ntipificados no Estatuto da Criança e do Adolescente, é correto \nafirmar que, na situação hipotética precedente, está configurado",
+    "opcoes": {
+      "A": "continuidade delitiva entre os crimes de transmissão e de \narmazenamento de conteúdo com cena de sexo explícito ou \npornográfica envolvendo criança e adolescente.",
+      "B": "crime único de transmissão de conteúdo com cena de sexo \nexplícito ou pornográfica envolvendo criança e adolescente.",
+      "C": "crime único de armazenar, por qualquer meio, conteúdo com \ncena de sexo explícito ou pornográfica envolvendo criança e \nadolescente.",
+      "D": "concurso material dos crimes de transmissão e de \narmazenamento de conteúdo com cena de sexo explícito ou \npornográfica envolvendo criança e adolescente.",
+      "E": "concurso \nformal \ndos \ncrimes \nde \ntransmissão \ne \nde \narmazenamento de conteúdo com cena de sexo explícito ou \npornográfica envolvendo criança e adolescente."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 44,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Processual Penal",
+    "assunto_pcto": "Juizados especiais criminais (Lei 9.099/1995)",
+    "subtopico_pcto": "Transação penal em crimes de trânsito",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "É cabível a transação penal nos crimes de trânsito puníveis com \npena privativa de liberdade de até dois anos, salvo quando \nI \no agente os cometer sob a influência de álcool. \nII o agente os cometer ao participar, em via pública, de corrida \nnão autorizada pela autoridade competente. \nIII o agente os cometer ao transitar a velocidade que exceda a \n50 km/h a velocidade máxima permitida para a via. \nIV o seu cometimento resultar em lesão corporal a terceiro. \nAssinale a opção correta.",
+    "opcoes": {
+      "A": "Apenas o item I está certo.",
+      "B": "Apenas os itens II e IV estão certos.",
+      "C": "Apenas os itens III e IV estão certos.",
+      "D": "Apenas os itens I, II e III estão certos.",
+      "E": "Todos os itens estão certos."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 45,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Processual Penal",
+    "assunto_pcto": "Juizados especiais criminais (Lei 9.099/1995)",
+    "subtopico_pcto": "Transação penal em ações penais privadas",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Segundo a jurisprudência do STJ, a transação penal nas ações \npenais privadas",
+    "opcoes": {
+      "A": "pode ser oferecida, apenas pelo Ministério Público, nos \ncrimes puníveis com pena privativa de liberdade inferior a \ndois anos, desde que a cumulação das penas não ultrapasse tal \nlimite.",
+      "B": "é vedada pelo ordenamento jurídico brasileiro, pois só se \nadmite transação penal nas ações penais públicas.",
+      "C": "pode ser oferecida, apenas pelo Ministério Público, nos \ncrimes puníveis com pena privativa de liberdade inferior a \ndois anos, mesmo que a cumulação das penas ultrapasse esse \nlimite.",
+      "D": "pode ser oferecida, pelo ofendido, nos crimes puníveis com \npena privativa de liberdade inferior a dois anos, desde que a \ncumulação das penas não ultrapasse tal limite.",
+      "E": "pode ser oferecida, apenas pelo ofendido, nos crimes puníveis \ncom pena privativa de liberdade inferior a dois anos, mesmo \nque a cumulação das penas ultrapasse esse limite."
+    },
+    "gabarito": "D",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 46,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "Lei de Drogas (Lei 11.343/2006)",
+    "subtopico_pcto": "Causa de diminuição de pena — art. 33",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "A Lei n.º 11.343/2006 prevê requisitos para a redução da pena \naplicável ao crime de tráfico de drogas, tipificado no art. 33 do \nreferido diploma legal. A respeito de tal previsão, a \njurisprudência do STJ estabelece que",
+    "opcoes": {
+      "A": "não se aplica a minorante quando o referido crime for \ncumulado com associação para o tráfico, pois, nessa hipótese, \nele será considerado crime hediondo.",
+      "B": "a condição de mula, por si só, garante ao agente do crime a \naplicação da minorante.",
+      "C": "a aplicação da minorante depende do preenchimento \nconcomitante de todos os requisitos legalmente estabelecidos.",
+      "D": "a pequena quantidade de droga apreendida, por si só, garante \nao agente do crime a aplicação da minorante.",
+      "E": "é incabível a substituição da pena privativa de liberdade por \nrestritiva de direitos."
+    },
+    "gabarito": "C",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 49,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "Violência doméstica contra criança/adolescente (Lei 14.344/2022)",
+    "subtopico_pcto": "Afastamento do agressor",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "De acordo com a Lei n.º 14.344/2022, que dispõe sobre \nprevenção e combate à violência doméstica e familiar contra a \ncriança e o adolescente, o afastamento do agressor do lar ou do \nlocal de convivência com a vítima poderá ser determinado",
+    "opcoes": {
+      "A": "pela autoridade judicial, apenas.",
+      "B": "por policial, quando o município não for sede de comarca e \nnão houver delegado disponível no momento da denúncia.",
+      "C": "pelo membro do Ministério Público, quando o município não \nfor sede de comarca.",
+      "D": "pela autoridade judicial ou pelo conselho tutelar, quando o \nmunicípio não for sede de comarca.",
+      "E": "pelo delegado de polícia, preferencialmente, ou pela \nautoridade judicial."
+    },
+    "gabarito": "B",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 95,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "Crimes ambientais (Lei 9.605/1998)",
+    "subtopico_pcto": "Sanções penais ambientais",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Considerando-se as sanções penais e administrativas cabíveis em \nrazão de condutas e atividades lesivas ao meio ambiente, é \ncorreto afirmar que a pena privativa de liberdade poderá ser \nsubstituída por pena restritiva de direitos em função",
+    "opcoes": {
+      "A": "da duração da pena, quando inferior a quatro anos.",
+      "B": "de colaboração do infrator com os agentes de controle \nambiental.",
+      "C": "do baixo grau de instrução do infrator.",
+      "D": "da manifestação de arrependimento do infrator pela reparação \nespontânea do dano.",
+      "E": "de limitação significativa da degradação ambiental causada."
+    },
+    "gabarito": "A",
+    "parse_ok": true
+  },
+  {
+    "grupo": 1,
+    "numero": 98,
+    "secao": "PC-CE 2025 — Delegado",
+    "disciplina_pcto": "Noções de Direito Penal",
+    "assunto_pcto": "Crimes ambientais (Lei 9.605/1998)",
+    "subtopico_pcto": "Circunstância agravante — crime ambiental",
+    "escopo": "analogo",
+    "justificativa_classificacao": "PC-CE 2025 Delegado; 5 alternativas A–E; banca e conteúdo análogos",
+    "comando": "Segundo a Lei n.º 9.605/1998, é circunstância que agrava a pena \npor crime ambiental, quando não o constitui ou o qualifica, o fato \nde o agente tê-lo praticado",
+    "opcoes": {
+      "A": "de forma a atingir espécies nativas.",
+      "B": "em colaboração com agentes encarregados da vigilância \nambiental.",
+      "C": "em período de defeso à fauna.",
+      "D": "em concurso de pessoas.",
+      "E": "após o cometimento de duas ou mais infrações ambientais."
+    },
+    "gabarito": "C",
+    "parse_ok": true
+  }
+]

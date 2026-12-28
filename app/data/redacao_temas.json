@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "aviso": "Temas de treino elaborados pela equipe; não são previsão oficial de tema."
+ },
+ "temas": [
+  {
+   "id": "t1",
+   "titulo": "Uso proporcional da força e direitos humanos na atuação policial",
+   "comando": "Redija texto dissertativo-argumentativo, em até 15 linhas, sobre o uso proporcional da força pela polícia e sua relação com os direitos humanos. Aborde, necessariamente, (1) fundamentos constitucionais e internacionais e (2) limites e controles da atuação policial.",
+   "fonte": "Tema de treino (não é previsão oficial)"
+  },
+  {
+   "id": "t2",
+   "titulo": "Câmeras corporais e transparência na atividade policial",
+   "comando": "Redija texto dissertativo-argumentativo, em até 15 linhas, sobre o uso de câmeras corporais por policiais civis. Aborde (1) efeitos para a transparência e a prova e (2) desafios de implementação e proteção de dados.",
+   "fonte": "Tema de treino inspirado em discussão pública e na prova PC-MA 2026 (não é previsão oficial)"
+  },
+  {
+   "id": "t3",
+   "titulo": "Cadeia de custódia da prova digital",
+   "comando": "Redija texto dissertativo-argumentativo, em até 15 linhas, sobre a importância da cadeia de custódia para a prova digital. Aborde (1) o conceito e os procedimentos essenciais e (2) consequências da quebra da cadeia.",
+   "fonte": "Tema de treino (não é previsão oficial)"
+  },
+  {
+   "id": "t4",
+   "titulo": "Violência doméstica e medidas protetivas de urgência",
+   "comando": "Redija texto dissertativo-argumentativo, em até 15 linhas, sobre a eficácia das medidas protetivas de urgência no enfrentamento à violência doméstica. Aborde (1) o papel da polícia e (2) a importância da rede de proteção.",
+   "fonte": "Tema de treino (não é previsão oficial)"
+  },
+  {
+   "id": "t5",
+   "titulo": "Crimes cibernéticos e proteção de dados pessoais",
+   "comando": "Redija texto dissertativo-argumentativo, em até 15 linhas, sobre o enfrentamento aos crimes cibernéticos no Brasil. Aborde (1) os desafios investigativos e (2) a tensão entre investigação e proteção de dados pessoais.",
+   "fonte": "Tema de treino (não é previsão oficial)"
+  },
+  {
+   "id": "t6",
+   "titulo": "Segurança pública na Constituição de 1988",
+   "comando": "Redija texto dissertativo-argumentativo, em até 15 linhas, sobre a segurança pública como dever do Estado e responsabilidade de todos (art. 144 da CF/1988). Aborde (1) a organização policial e (2) a integração entre os órgãos.",
+   "fonte": "Tema de treino (não é previsão oficial)"
+  },
+  {
+   "id": "t7",
+   "titulo": "Racismo, injúria racial e atuação da polícia judiciária",
+   "comando": "Redija texto dissertativo-argumentativo, em até 15 linhas, sobre o tratamento penal do racismo e da injúria racial no Brasil. Aborde (1) a evolução legislativa e (2) o papel da investigação policial.",
+   "fonte": "Tema de treino (não é previsão oficial)"
+  },
+  {
+   "id": "t8",
+   "titulo": "Prova digital, OSINT e respeito à privacidade",
+   "comando": "Redija texto dissertativo-argumentativo, em até 15 linhas, sobre o uso de fontes abertas (OSINT) na investigação policial. Aborde (1) possibilidades investigativas e (2) limites éticos e jurídicos.",
+   "fonte": "Tema de treino (não é previsão oficial)"
+  },
+  {
+   "id": "t9",
+   "titulo": "Combate à corrupção e probidade administrativa",
+   "comando": "Redija texto dissertativo-argumentativo, em até 15 linhas, sobre o enfrentamento à corrupção na administração pública. Aborde (1) instrumentos de controle e (2) o papel da polícia judiciária.",
+   "fonte": "Tema de treino (não é previsão oficial)"
+  },
+  {
+   "id": "t10",
+   "titulo": "Oficial Investigador: atribuições e limites constitucionais",
+   "comando": "Redija texto dissertativo-argumentativo, em até 15 linhas, sobre as atribuições do Oficial Investigador de Polícia Civil e seus limites constitucionais. Aborde (1) a relevância da função e (2) a observância dos direitos fundamentais.",
+   "fonte": "Tema de treino (não é previsão oficial)"
+  }
+ ]
+}

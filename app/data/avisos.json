@@ -1,0 +1,55 @@
+{
+ "atualizado_em": "2026-12-28",
+ "avisos": [
+  {
+   "id": "av-edital",
+   "titulo": "Edital nº 1 publicado",
+   "texto": "Edital nº 1 – PCTO – Oficial Investigador de Polícia Civil (Cebraspe) disponibilizado em 18/12/2026 e publicado no DOE-TO nº 7.206, de 18/12/2026 (Suplemento).",
+   "fonte": "Cebraspe / DOE-TO",
+   "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+   "data": "2026-12-18",
+   "status": "confirmado",
+   "tipo": "edital"
+  },
+  {
+   "id": "av-contrato",
+   "titulo": "Contrato nº 2555/2026 com o Cebraspe",
+   "texto": "DOE-TO nº 7.210, de 23/12/2026, publica a designação de fiscais e gestor do Contrato nº 2555/2026 (Cebraspe), objeto: 452 vagas da PC/TO.",
+   "fonte": "DOE-TO nº 7.210",
+   "url": "https://doe.to.gov.br/diario/5858/download",
+   "data": "2026-12-23",
+   "status": "confirmado",
+   "tipo": "contrato"
+  },
+  {
+   "id": "av-sem-retificacao",
+   "titulo": "Nenhuma retificação até 28/12/2026",
+   "texto": "A API do Cebraspe lista apenas o edital de abertura e a versão VLibras; as edições 5855–5858 do DOE-TO não contêm retificação do PCTO. Reconsultar semanalmente.",
+   "fonte": "API Cebraspe; DOE-TO",
+   "url": "https://apis.cebraspe.org.br/cebraspe/eventos/pc_to_26_oficial",
+   "data": "2026-12-28",
+   "status": "confirmado",
+   "tipo": "monitoramento"
+  },
+  {
+   "id": "av-inscricao",
+   "titulo": "Inscrições: 11/01 a 01/02/2027 (provável)",
+   "texto": "Período previsto no Anexo I: 11/01/2027 (10h) a 01/02/2027 (18h). Taxa R$ 220,00; pagamento final provável em 26/02/2027.",
+   "fonte": "Edital, Anexo I, p. 64",
+   "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+   "data": "2027-01-11",
+   "status": "provável",
+   "tipo": "prazo"
+  },
+  {
+   "id": "av-provas",
+   "titulo": "Provas objetiva e discursiva: 25/04/2027 (provável)",
+   "texto": "Data provável do Anexo I. A banca pode alterar por edital; acompanhe os avisos oficiais.",
+   "fonte": "Edital, Anexo I, p. 64",
+   "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+   "data": "2027-04-25",
+   "status": "provável",
+   "tipo": "prazo"
+  }
+ ]
+}

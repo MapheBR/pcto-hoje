@@ -1,0 +1,900 @@
+{
+ "gerado_em": "2026-12-28",
+ "apostila": "app/data/apostila.json",
+ "topicos": 123,
+ "urls_unicas": 33,
+ "urls_ok": 32,
+ "urls_acesso_manual": 1,
+ "urls_com_checks_ok": 30,
+ "urls_com_checks_revisar": 0,
+ "urls_sem_checks": 2,
+ "leis_recentes_ok": 6,
+ "leis_recentes_total": 6,
+ "resultados": [
+  {
+   "url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+   "topicos": [
+    "info-1",
+    "info-2",
+    "info-3",
+    "info-5",
+    "info-8",
+    "info-9",
+    "info-10",
+    "info-11",
+    "lp-1",
+    "lp-2",
+    "lp-3",
+    "lp-4",
+    "lp-5",
+    "lp-6",
+    "mrl-1",
+    "mrl-2",
+    "mrl-3",
+    "mrl-4",
+    "mrl-5",
+    "mrl-6",
+    "mrl-7",
+    "mrl-8",
+    "mrl-9",
+    "mrl-10",
+    "mrl-11",
+    "mrl-12",
+    "mrl-13",
+    "mrl-14",
+    "mrl-15",
+    "cont-2",
+    "cont-3",
+    "cont-4",
+    "cont-5",
+    "cont-6",
+    "cont-7",
+    "cont-8",
+    "cont-9",
+    "cont-10",
+    "est-1",
+    "est-2",
+    "est-3",
+    "adm-1",
+    "adm-2",
+    "adm-3",
+    "adm-4",
+    "adm-7",
+    "adm-8",
+    "adm-12",
+    "dh-1",
+    "dh-3",
+    "dh-4"
+   ],
+   "status": 200,
+   "content_type": "application/pdf",
+   "bytes": 802413,
+   "final_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+   "checks_esperados": [
+    "19.2",
+    "oficial investigador",
+    "323",
+    "25/4/2027",
+    "7.917,97"
+   ],
+   "checks_ok": [
+    "19.2",
+    "oficial investigador",
+    "323",
+    "25/4/2027",
+    "7.917,97"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+   "topicos": [
+    "info-4",
+    "info-12"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 119976,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+   "checks_esperados": [
+    "art. 9",
+    "art. 13",
+    "art. 15",
+    "1 (um) ano",
+    "6 (seis) meses"
+   ],
+   "checks_ok": [
+    "art. 9",
+    "art. 13",
+    "art. 15",
+    "1 (um) ano",
+    "6 (seis) meses"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+   "topicos": [
+    "info-6",
+    "pen-1",
+    "pen-2",
+    "pen-3",
+    "pen-4",
+    "pen-5",
+    "pen-6",
+    "pen-7"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 684080,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+   "checks_esperados": [
+    "art. 1",
+    "art. 121",
+    "art. 155",
+    "art. 154-a",
+    "art. 312"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "art. 121",
+    "art. 155",
+    "art. 154-a",
+    "art. 312"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+   "topicos": [
+    "info-7",
+    "cpp-1",
+    "cpp-2",
+    "cpp-3",
+    "cpp-4",
+    "cpp-5"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 908608,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+   "checks_esperados": [
+    "art. 158-a",
+    "art. 226",
+    "art. 310",
+    "art. 319"
+   ],
+   "checks_ok": [
+    "art. 158-a",
+    "art. 226",
+    "art. 310",
+    "art. 319"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://portaldalegislacao.presidencia.gov.br/assets/docs/manual-de-redacao.pdf",
+   "topicos": [
+    "lp-7"
+   ],
+   "status": 200,
+   "content_type": "application/pdf",
+   "bytes": 1823965,
+   "final_url": "https://portaldalegislacao.presidencia.gov.br/assets/docs/manual-de-redacao.pdf",
+   "checks_esperados": [
+    "manual de redacao",
+    "clareza",
+    "concisao"
+   ],
+   "checks_ok": [
+    "manual de redacao",
+    "clareza",
+    "concisao"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+   "topicos": [
+    "pen-8"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 50432,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+   "checks_esperados": [
+    "art. 1",
+    "hediondos",
+    "anistia",
+    "tortura",
+    "dominio social estruturado"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "hediondos",
+    "anistia",
+    "tortura",
+    "dominio social estruturado"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+   "topicos": [
+    "pen-9"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 28851,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+   "checks_esperados": [
+    "art. 1",
+    "racismo",
+    "art. 20"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "racismo",
+    "art. 20"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm",
+   "topicos": [
+    "pen-10"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 81557,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm",
+   "checks_esperados": [
+    "art. 1",
+    "abuso de autoridade",
+    "capricho"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "abuso de autoridade",
+    "capricho"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+   "topicos": [
+    "pen-11"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 9339,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+   "checks_esperados": [
+    "art. 1",
+    "tortura",
+    "inafiancavel",
+    "violencia domestica"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "tortura",
+    "inafiancavel",
+    "violencia domestica"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+   "topicos": [
+    "pen-12"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 701536,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+   "checks_esperados": [
+    "art. 2",
+    "art. 112",
+    "protecao integral"
+   ],
+   "checks_ok": [
+    "art. 2",
+    "art. 112",
+    "protecao integral"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+   "topicos": [
+    "pen-13"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 91847,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+   "checks_esperados": [
+    "art. 1",
+    "organizacao criminosa",
+    "4 (quatro) ou mais"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "organizacao criminosa",
+    "4 (quatro) ou mais"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "topicos": [
+    "pen-14"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 790341,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "checks_esperados": [
+    "art. 302",
+    "art. 306",
+    "art. 309"
+   ],
+   "checks_ok": [
+    "art. 302",
+    "art. 306",
+    "art. 309"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
+   "topicos": [
+    "pen-15"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 264515,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
+   "checks_esperados": [
+    "art. 5",
+    "art. 22",
+    "art. 24-a",
+    "violencia domestica"
+   ],
+   "checks_ok": [
+    "art. 5",
+    "art. 22",
+    "art. 24-a",
+    "violencia domestica"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+   "topicos": [
+    "pen-16"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 263766,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+   "checks_esperados": [
+    "art. 28",
+    "art. 33",
+    "art. 44"
+   ],
+   "checks_ok": [
+    "art. 28",
+    "art. 33",
+    "art. 44"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14344.htm",
+   "topicos": [
+    "pen-17"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 95073,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14344.htm",
+   "checks_esperados": [
+    "art. 1",
+    "violencia domestica",
+    "crianca"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "violencia domestica",
+    "crianca"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+   "topicos": [
+    "pen-18"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 134866,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+   "checks_esperados": [
+    "art. 3",
+    "art. 29",
+    "art. 54"
+   ],
+   "checks_ok": [
+    "art. 3",
+    "art. 29",
+    "art. 54"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+   "topicos": [
+    "pen-19"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 188863,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+   "checks_esperados": [
+    "art. 14",
+    "art. 15",
+    "art. 17"
+   ],
+   "checks_ok": [
+    "art. 14",
+    "art. 15",
+    "art. 17"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm",
+   "topicos": [
+    "pen-20"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 101979,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm",
+   "checks_esperados": [
+    "art. 1",
+    "jovem",
+    "15 (quinze) e 29"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "jovem",
+    "15 (quinze) e 29"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "topicos": [
+    "pen-21",
+    "cpp-9",
+    "const-1",
+    "const-2",
+    "const-3",
+    "const-4",
+    "const-5",
+    "const-6",
+    "const-7",
+    "const-8",
+    "const-9",
+    "const-10",
+    "adm-5",
+    "adm-6",
+    "adm-13",
+    "dh-2",
+    "dh-5"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 1963651,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "checks_esperados": [
+    "art. 5",
+    "art. 37",
+    "art. 60",
+    "art. 144",
+    "seguranca publica",
+    "art. 144-a",
+    "policias municipais"
+   ],
+   "checks_ok": [
+    "art. 5",
+    "art. 37",
+    "art. 60",
+    "art. 144",
+    "seguranca publica",
+    "art. 144-a",
+    "policias municipais"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l7960.htm",
+   "topicos": [
+    "cpp-6"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 14347,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/l7960.htm",
+   "checks_esperados": [
+    "art. 1",
+    "5 (cinco) dias",
+    "prisao temporaria"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "5 (cinco) dias",
+    "prisao temporaria"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+   "topicos": [
+    "cpp-7"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 89220,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+   "checks_esperados": [
+    "art. 61",
+    "art. 76",
+    "art. 89"
+   ],
+   "checks_ok": [
+    "art. 61",
+    "art. 76",
+    "art. 89"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12830.htm",
+   "topicos": [
+    "cpp-8"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 7540,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12830.htm",
+   "checks_esperados": [
+    "art. 2",
+    "delegado de policia",
+    "indiciamento"
+   ],
+   "checks_ok": [
+    "art. 2",
+    "delegado de policia",
+    "indiciamento"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/",
+   "topicos": [
+    "cont-1",
+    "cont-11"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 93553,
+   "final_url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/",
+   "checks_esperados": [
+    "nbc",
+    "contabilidade"
+   ],
+   "checks_ok": [
+    "nbc",
+    "contabilidade"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+   "topicos": [
+    "adm-9"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 210250,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+   "checks_esperados": [
+    "art. 1",
+    "dolo",
+    "art. 11"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "dolo",
+    "art. 11"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "topicos": [
+    "adm-10"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 74941,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "checks_esperados": [
+    "art. 2",
+    "art. 50",
+    "motivacao"
+   ],
+   "checks_ok": [
+    "art. 2",
+    "art. 50",
+    "motivacao"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+   "topicos": [
+    "adm-11"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 648146,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+   "checks_esperados": [
+    "art. 1",
+    "dialogo competitivo",
+    "pregao"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "dialogo competitivo",
+    "pregao"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d7037.htm",
+   "topicos": [
+    "dh-6"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 334384,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d7037.htm",
+   "checks_esperados": [
+    "pndh-3",
+    "educacao em direitos humanos",
+    "seguranca publica"
+   ],
+   "checks_ok": [
+    "pndh-3",
+    "educacao em direitos humanos",
+    "seguranca publica"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.al.to.leg.br/arquivos/lei_3461-2019_62254.PDF",
+   "topicos": [
+    "leg-1"
+   ],
+   "status": 200,
+   "content_type": "application/pdf",
+   "bytes": 480514,
+   "final_url": "https://www.al.to.leg.br/arquivos/lei_3461-2019_62254.PDF",
+   "checks_esperados": [
+    "art. 2",
+    "art. 4",
+    "oficial investigador"
+   ],
+   "checks_ok": [
+    "art. 2",
+    "art. 4",
+    "oficial investigador"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14735.htm",
+   "topicos": [
+    "leg-2"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 112227,
+   "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14735.htm",
+   "checks_esperados": [
+    "art. 1",
+    "art. 20",
+    "art. 27",
+    "oficial investigador"
+   ],
+   "checks_ok": [
+    "art. 1",
+    "art. 20",
+    "art. 27",
+    "oficial investigador"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.al.to.leg.br/arquivos/lei_4653-2025_74383.PDF",
+   "topicos": [
+    "leg-3"
+   ],
+   "status": 200,
+   "content_type": "application/pdf",
+   "bytes": 333604,
+   "final_url": "https://www.al.to.leg.br/arquivos/lei_4653-2025_74383.PDF",
+   "checks_esperados": [
+    "art. 2",
+    "oficial investigador de policia",
+    "1.903",
+    "art. 7"
+   ],
+   "checks_ok": [
+    "art. 2",
+    "oficial investigador de policia",
+    "1.903",
+    "art. 7"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "url": "https://www.to.gov.br/",
+   "topicos": [
+    "hg-1",
+    "hg-2",
+    "hg-4",
+    "hg-5",
+    "hg-8",
+    "hg-10",
+    "hg-13"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 31798,
+   "final_url": "https://www.to.gov.br/",
+   "checks_status": "SEM_CHECKS"
+  },
+  {
+   "url": "https://cidades.ibge.gov.br/brasil/to",
+   "topicos": [
+    "hg-3",
+    "hg-7",
+    "hg-9"
+   ],
+   "erro": "HTTP 403",
+   "status": 403,
+   "checks_status": "ACESSO_MANUAL"
+  },
+  {
+   "url": "https://www.to.gov.br/naturatins/",
+   "topicos": [
+    "hg-6",
+    "hg-11",
+    "hg-12"
+   ],
+   "status": 200,
+   "content_type": "text/html",
+   "bytes": 35775,
+   "final_url": "https://www.to.gov.br/naturatins/",
+   "checks_status": "SEM_CHECKS"
+  }
+ ],
+ "leis_recentes": [
+  {
+   "nome": "Lei 15.358/2026 — Marco Legal do Combate ao Crime Organizado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15358.htm",
+   "status": 200,
+   "checks_esperados": [
+    "dominio social estruturado",
+    "organizacao criminosa ultraviolenta",
+    "24 de marco de 2026"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "nome": "Lei 15.410/2026 — altera a Lei de Tortura",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15410.htm",
+   "status": 200,
+   "checks_esperados": [
+    "9.455",
+    "violencia domestica",
+    "tortura"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "nome": "Lei 15.245/2025 — altera a Lei 12.850/2013",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15245.htm",
+   "status": 200,
+   "checks_esperados": [
+    "12.850",
+    "21-a",
+    "organizacao criminosa"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "nome": "Lei 15.383/2026 — monitoração eletrônica na Lei Maria da Penha",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15383.htm",
+   "status": 200,
+   "checks_esperados": [
+    "11.340",
+    "monitoracao eletronica"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "nome": "Lei 15.384/2026 — violência vicária na Lei Maria da Penha",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15384.htm",
+   "status": 200,
+   "checks_esperados": [
+    "11.340",
+    "violencia vicaria"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  },
+  {
+   "nome": "Lei 15.438/2026 — altera o CPP e a Lei Maria da Penha",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15438.htm",
+   "status": 200,
+   "checks_esperados": [
+    "3.689",
+    "12 (doze) meses",
+    "11.340"
+   ],
+   "checks_falhos": [],
+   "checks_status": "OK"
+  }
+ ]
+}
