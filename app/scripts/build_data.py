@@ -233,7 +233,7 @@ DISCIPLINAS = {
             T('const-7', 'Poder Legislativo', 'Estrutura, imunidades, processo legislativo, CPI', 2, CF),
             T('const-8', 'Poder Judiciário', 'Organização, garantias, competências, Súmula Vinculante', 2, CF),
             T('const-9', 'Funções essenciais à justiça', 'MP, advocacia pública, Defensoria Pública', 2, CF),
-            T('const-10', 'Defesa do Estado e das instituições democráticas', 'Estado de defesa, estado de sítio, segurança pública (art. 144)', 3, CF),
+            T('const-10', 'Defesa do Estado e das instituições democráticas', 'Estado de defesa, estado de sítio, segurança pública (art. 144 e 144-A, com a EC 142/2026) e Susp', 3, CF),
         ],
         'materiais': [
             ('Constituição Federal de 1988', CF),
@@ -302,7 +302,7 @@ DISCIPLINAS = {
         'topicos': [
             T('leg-1', 'Lei Estadual 3.461/2019 - Estatuto dos Servidores da Polícia Civil do TO', 'Organização, cargos/carreiras, direitos, deveres, regime disciplinar, provimento, vacância', 3, LEI3461, 'Edital, item 19.2; ALETO (PDF verificado em 28/12/2026)'),
             T('leg-2', 'Lei Federal 14.735/2023 — LONPC', 'Princípios, organização das polícias civis, carreiras, atribuições, corregedoria, formação', 3, LONPC),
-            T('leg-3', 'Lei Estadual 4.653/2025 — adaptação à LONPC', 'Criação/unificação do cargo de Oficial Investigador, quadro permanente, subsídios, regras de transição', 3, LEI4653),
+            T('leg-3', 'Lei Estadual 4.653/2025 — adaptação à LONPC', 'Extinção de agente e escrivão; aproveitamento como Oficial Investigador; quadro permanente, subsídios e regras de transição', 3, LEI4653),
         ],
         'materiais': [
             ('Lei 14.735/2023 — Lei Orgânica Nacional das Polícias Civis', LONPC),

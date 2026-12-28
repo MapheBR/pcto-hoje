@@ -26,7 +26,8 @@
      "texto": "O Microsoft 365 reúne Word, Excel, PowerPoint e serviços em nuvem. No Excel, a referência relativa (A1) muda ao copiar a fórmula, enquanto a absoluta ($A$1) permanece fixa. No Word, estilos e sumário automático organizam o documento; no PowerPoint, slides, layouts e transições.",
      "pontos": [
       "Funções frequentes do Excel: SOMA, MÉDIA, SE, CONT.SE, SOMASE, PROCV, MÁXIMO, MÍNIMO e ARREDONDAR.",
-      "Word: quebra de página, cabeçalho/rodapé, controle de alterações e comentários. PowerPoint: F5 inicia a apresentação; layouts e lista de tópicos organizam o conteúdo.",
+      "Word: margens, tabulação, recuo, espaçamento, fontes, listas e colunas, tabelas, estilos e modelos, cabeçalho/rodapé, configuração de página, controle de alterações, comentários e exportação para PDF.",
+      "Excel: classificação de dados, filtros, validação de dados, tabelas dinâmicas, importação de dados e gráficos. PowerPoint: F5 inicia a apresentação; modos de visualização (normal, classificador de slides, apresentação) e integração com Word e Excel.",
       "OneDrive/SharePoint: armazenamento em nuvem, sincronização, compartilhamento e edição colaborativa com histórico de versões."
      ],
      "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
@@ -375,7 +376,7 @@
      "pontos": [
       "Condicional p → q só é falsa quando p é verdadeira e q é falsa. Bicondicional é verdadeira quando p e q têm o mesmo valor.",
       "Equivalências: p → q ≡ ¬p ∨ q ≡ ¬q → ¬p. Leis de Morgan: ¬(p ∧ q) ≡ ¬p ∨ ¬q; ¬(p ∨ q) ≡ ¬p ∧ ¬q.",
-      "Negação de \"todo\", \"algum\" e \"nenhum\" aparece na lógica de primeira ordem (tópico seguinte)."
+      "Diagramas lógicos representam proposições categóricas por conjuntos (Venn) e ajudam a testar validade e equivalências; a negação de \"todo\", \"algum\" e \"nenhum\" é detalhada na lógica de primeira ordem."
      ],
      "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
      "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
@@ -1096,7 +1097,8 @@
      "pontos": [
       "Amostragem estratificada pode ser proporcional (alocação pelo tamanho dos estratos) ou ótima de Neyman (considera tamanho e variabilidade).",
       "Amostragem sistemática pode sofrer viés se houver periodicidade nos dados; o intervalo de amostragem é N/n.",
-      "Erro amostral é a diferença entre estimativa e parâmetro; aumenta com a variabilidade e diminui com o tamanho da amostra."
+      "Erro amostral é a diferença entre estimativa e parâmetro; aumenta com a variabilidade e diminui com o tamanho da amostra.",
+      "Tamanho amostral: para estimar uma proporção, n = z²·p·(1 − p)/E² (use p = 0,5 se não houver estimativa prévia; z = valor crítico do nível de confiança; E = margem de erro); para uma média, n = (z·σ/E)². Populações finitas usam fator de correção e arredonda-se para cima."
      ],
      "fonte": "Edital nº 1 – PCTO – Oficial Investigador (Cebraspe, 2026)",
      "fonte_url": "https://cdn.cebraspe.org.br/concursos/pc_to_26_oficial/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
@@ -1415,7 +1417,7 @@
      "titulo": "Organização política e territorial",
      "texto": "O Tocantins localiza-se na Região Norte do Brasil, na zona de transição entre o Cerrado e a Amazônia. Limita-se com Bahia, Piauí, Maranhão, Pará, Mato Grosso e Goiás. Possui 139 municípios (IBGE) e área de cerca de 277,4 mil km². A capital é Palmas; outras cidades relevantes: Araguaína, Gurupi, Porto Nacional, Paraíso do Tocantins, Miracema e Guaraí.",
      "pontos": [
-      "Divisão política: 139 municípios; o estado é dividido em regiões geográficas imediatas e intermediárias pelo IBGE.",
+      "Divisão política: 139 municípios; o estado também é organizado em regiões administrativas/regionais para gestão pública e em regiões geográficas imediatas e intermediárias pelo IBGE.",
       "Localização: norte do país, na bacia do Araguaia-Tocantins; a BR-153 (Belém-Brasília) é o principal eixo rodoviário.",
       "Capital Palmas; Araguaína é o principal polo do norte e Gurupi, do sul."
      ],
@@ -1465,7 +1467,7 @@
      "pontos": [
       "População (Censo 2022): 1.511.460 habitantes; 139 municípios; densidade demográfica baixa (cerca de 5,45 hab/km²).",
       "Urbanização: Palmas, Araguaína, Gurupi e Paraíso concentram população e serviços; o interior mantém forte vínculo rural.",
-      "Migração: atração de trabalhadores para a agropecuária, construção de infraestrutura e serviços; êxodo rural e crescimento das cidades médias."
+      "Migração e estrutura etária: atração de trabalhadores para a agropecuária, construção de infraestrutura e serviços; êxodo rural, crescimento das cidades médias e mudanças na estrutura etária ao longo das últimas décadas (consulte os dados do Censo 2022 no IBGE)."
      ],
      "fonte": "IBGE — Tocantins (acesso manual)",
      "fonte_url": "https://cidades.ibge.gov.br/brasil/to"

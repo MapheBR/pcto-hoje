@@ -676,7 +676,7 @@
    ],
    "status": 200,
    "content_type": "text/html",
-   "bytes": 648146,
+   "bytes": 649705,
    "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
    "checks_esperados": [
     "art. 1",
@@ -742,7 +742,7 @@
    ],
    "status": 200,
    "content_type": "text/html",
-   "bytes": 112227,
+   "bytes": 113786,
    "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14735.htm",
    "checks_esperados": [
     "art. 1",
@@ -820,7 +820,7 @@
    ],
    "status": 200,
    "content_type": "text/html",
-   "bytes": 35775,
+   "bytes": 35641,
    "final_url": "https://www.to.gov.br/naturatins/",
    "checks_status": "SEM_CHECKS"
   }

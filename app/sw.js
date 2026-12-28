@@ -1,5 +1,5 @@
 // Service Worker — cache local-first do app PCTO Hoje.
-const CACHE = 'pcto-hoje-v23';
+const CACHE = 'pcto-hoje-v24';
 const ASSETS = [
   './', './index.html', './styles.css', './styles-extra.css',
   './js/app.js', './js/engine.js', './js/store.js', './js/icons.js',

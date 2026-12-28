@@ -14,7 +14,7 @@ cd "C:\Users\Suporte Tecnova\Desktop\PCTO"
 python -m http.server 8765 --directory app
 ```
 
-Depois acesse **http://localhost:8765/index.html** (ou dê dois cliques em `app\iniciar.bat`). Para instalar como app no Chrome/Edge: menu → "Instalar PCTO Hoje". O service worker (`pcto-hoje-v23`) mantém o app disponível offline após a primeira carga.
+Depois acesse **http://localhost:8765/index.html** (ou dê dois cliques em `app\iniciar.bat`). Para instalar como app no Chrome/Edge: menu → "Instalar PCTO Hoje". O service worker (`pcto-hoje-v24`) mantém o app disponível offline após a primeira carga.
 
 ## O que já funciona
 
@@ -70,7 +70,7 @@ Depois acesse **http://localhost:8765/index.html** (ou dê dois cliques em `app\
 - Procedência da apostila (`verificar_apostila.py`): **32/33 URLs HTTP 200** + 1 acesso manual (IBGE 403); **30 fontes com trechos-âncora OK, 0 para revisar**; 2 páginas institucionais genéricas (governo do TO e Naturatins) sem trecho-âncora; **6/6 leis de 2025/2026 OK**.
 - Materiais: 57 URLs verificadas (HTTP 200) + IBGE manual (403).
 - Navegador (desktop, cache/SW limpos): Hoje, atividade de teoria com "Abrir teoria", Apostila (12 capítulos/123 seções, chips compactos, abertura por tópico), Mapa de conteúdo com link para a apostila, Questões (156/132/24), Redação (relatório ao digitar, rubrica sem recarregar, NPD ao vivo, salvar, histórico e "Copiar texto + relatório"), Materiais e demais telas; **0 erros de console**.
-- Service worker `pcto-hoje-v23` com `data/apostila.json` no cache e instalação com `cache: 'reload'`. Quando o navegador bloqueia a cópia automática, o botão "Copiar texto + relatório" abre uma caixa com o texto selecionável para cópia manual (testado no navegador).
+- Service worker `pcto-hoje-v24` com `data/apostila.json` no cache e instalação com `cache: 'reload'`. Quando o navegador bloqueia a cópia automática, o botão "Copiar texto + relatório" abre uma caixa com o texto selecionável para cópia manual (testado no navegador).
 
 ## Próximos passos possíveis
 
